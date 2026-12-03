@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="chat_read_aloud">Leer en voz alta</string>
+    <string name="chat_read_aloud_stop">Dejar de leer</string>
+    <string name="chat_read_aloud_failed">No se puede leer: este teléfono no tiene motor de texto a voz</string>
+    <string name="chat_read_aloud_empty">No hay texto para leer</string>
+    <string name="persona_title">Personalidad y lectura</string>
+    <string name="persona_settings_sub">Cómo te habla Huanger y lectura de respuestas</string>
+    <string name="persona_new_chats">Los chats nuevos usan</string>
+    <string name="persona_default_name">Huanger (predeterminado)</string>
+    <string name="persona_default_desc">El Huanger de siempre</string>
+    <string name="persona_warm">Cálido</string>
+    <string name="persona_warm_desc">Amable y alentador</string>
+    <string name="persona_brief">Breve</string>
+    <string name="persona_brief_desc">Directo, sin rodeos</string>
+    <string name="persona_playful">Divertido</string>
+    <string name="persona_playful_desc">Animado, con alguna broma ligera</string>
+    <string name="persona_formal">Formal</string>
+    <string name="persona_formal_desc">Educado y formal</string>
+    <string name="persona_custom">Mis personalidades</string>
+    <string name="persona_add">Añadir personalidad</string>
+    <string name="persona_edit">Editar personalidad</string>
+    <string name="persona_name_hint">Nombre</string>
+    <string name="persona_prompt_hint">¿Cómo quieres que te hable Huanger? p. ej.: llámame jefe, respuestas cortas</string>
+    <string name="persona_save">Guardar</string>
+    <string name="persona_delete">Eliminar</string>
+    <string name="persona_safety_note">La personalidad solo cambia el tono y cómo Huanger se dirige a ti. Las reglas de seguridad, las confirmaciones y lo que Huanger puede hacer no cambian.</string>
+    <string name="persona_read_section">Lectura en voz alta</string>
+    <string name="persona_auto_read">Leer respuestas automáticamente</string>
+    <string name="persona_auto_read_sub">Usa el motor de voz del teléfono; no se sube nada</string>
+    <string name="persona_for_chat">Personalidad de este chat</string>
+    <string name="persona_chat_applied">Personalidad cambiada. Se aplica desde el próximo mensaje</string>
+    <string name="persona_invalid">Escribe un nombre y una descripción (hasta %1$d caracteres)</string>
+    <string name="persona_deleted">Personalidad eliminada (se usa la predeterminada)</string>
+</resources>

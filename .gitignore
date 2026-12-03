@@ -1,0 +1,38 @@
+.superpowers/
+build/
+.gradle/
+local.properties
+*.apk
+.idea/
+*.iml
+.DS_Store
+*.local.txt
+.kotlin/
+
+# 本地 Agent 工作树与历史安装包
+.claude/
+dist/
+.omc/
+
+# 给 AI 编程助手的本地规则,只留在本机
+CLAUDE.md
+
+# Computer CLI build and test artifacts
+__pycache__/
+*.py[cod]
+*.egg-info/
+
+# 闲晃签名(本机保存,勿提交)
+signing/
+
+# Local CLI environment
+.venv-cli/
+
+# React Native 的 C++ 构建中间产物(CMake)
+.cxx/
+
+# 本地工作资料，不随代码提交
+/工作目录/
+
+# 沙箱运行环境：构建时下载并核对 SHA-256（见 tools/sandbox/README.md），不提交
+app/src/main/assets/runtime/rootfs.tar.xz

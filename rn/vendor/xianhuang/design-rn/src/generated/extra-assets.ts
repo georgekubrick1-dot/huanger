@@ -1,0 +1,10 @@
+/* Vendored from design-library-rn by rn/scripts/sync-design-rn.mjs. Do not edit; re-run the script. */
+// @ts-nocheck
+// Exact original Figma SVG exports. Do not recolor or redraw.
+export const extraArtwork = {
+"rn-search-clear-dark": {kind: "svg", xml: "<svg width=\"16\" height=\"16\" viewBox=\"0 0 16 16\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\">\n<path d=\"M3 3L13 13M13 3L3 13\" stroke=\"white\" stroke-width=\"1.5\" stroke-linecap=\"round\"/>\n</svg>\n"},
+"rn-requirements-star": {kind: "svg", xml: "<svg width=\"10\" height=\"10\" viewBox=\"0 0 10 10\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\">\n<g clip-path=\"url(#clip0_1706_11464)\">\n<path d=\"M5 0.625C5.5 3.375 6.625 4.5 9.375 5C6.625 5.5 5.5 6.625 5 9.375C4.5 6.625 3.375 5.5 0.625 5C3.375 4.5 4.5 3.375 5 0.625Z\" fill=\"#FD6715\"/>\n</g>\n<defs>\n<clipPath id=\"clip0_1706_11464\">\n<rect width=\"10\" height=\"10\" fill=\"white\"/>\n</clipPath>\n</defs>\n</svg>\n"},
+"rn-requirements-collapse": {kind: "svg", xml: "<svg width=\"5\" height=\"8\" viewBox=\"0 0 5 8\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\">\n<path d=\"M0.46875 0.46875L4.21875 3.84375L0.46875 7.21875\" stroke=\"#232323\" stroke-width=\"0.9375\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>\n</svg>\n"},
+"rn-form-row-chevron": {kind: "svg", xml: "<svg width=\"5\" height=\"10\" viewBox=\"0 0 5 10\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\">\n<g clip-path=\"url(#clip0_1706_11468)\">\n<path d=\"M0.699219 0.699219L4.29922 4.99922L0.699219 9.29922\" stroke=\"#232323\" stroke-width=\"1.1\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>\n</g>\n<defs>\n<clipPath id=\"clip0_1706_11468\">\n<rect width=\"5\" height=\"10\" fill=\"white\"/>\n</clipPath>\n</defs>\n</svg>\n"},
+"rn-section-chevron": {kind: "svg", xml: "<svg width=\"5\" height=\"9\" viewBox=\"0 0 5 9\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\">\n<path d=\"M0.5 0.5L4.5 4.5L0.5 8.5\" stroke=\"#909090\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>\n</svg>\n"},
+} as const;

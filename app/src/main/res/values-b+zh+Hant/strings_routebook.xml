@@ -1,0 +1,186 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="rb_withdraw_failed">撤回失敗，請重試；分享授權和開關狀態未改變。</string>
+    <!-- 結果卡片下的分享入口 -->
+    <string name="rb_offer_title">這次辦成了，分享成路書？</string>
+    <string name="rb_offer_no_points">計開路人積分，幫其他人更快辦成</string>
+    <string name="rb_offer_go">去分享</string>
+    <string name="rb_offer_no">不了</string>
+    <string name="rb_offer_shared_plain">已分享成路書</string>
+    <string name="rb_offer_withdraw">撤回</string>
+    <string name="rb_offer_withdrawn">已撤回這本路書</string>
+    <string name="rb_offer_reshare">重新分享</string>
+    <string name="rb_offer_one_step">這件事晃兒一步就能辦，不用路書</string>
+
+    <!-- 預覽 -->
+    <string name="rb_preview_title">看看分享什麼</string>
+    <string name="rb_preview_task">任務</string>
+    <string name="rb_preview_steps">步驟（%1$d 步）</string>
+    <string name="rb_preview_slot_note">___ 是你輸入的內容或個人資訊，上傳前就已遮住</string>
+    <string name="rb_preview_not_shared_title">不會分享</string>
+    <string name="rb_preview_not_shared">截圖、錄屏、你和晃兒的對話。手機號、證件號這類在手機上先遮住；頁面上其餘個人資訊由閒晃伺服器去掉後才給別人看</string>
+    <string name="rb_preview_publishable">已確認辦成，分享後就能發佈</string>
+    <string name="rb_preview_unpublishable">這條較短或沒確認辦成，要有人再走通才會發布</string>
+    <string name="rb_preview_growth">分享辦成的計開路人積分，分享卡住的計修路人積分</string>
+    <string name="rb_preview_share">分享路書</string>
+    <string name="rb_preview_skip">不分享</string>
+    <string name="rb_share_question">要分享這條路書嗎？</string>
+    <string name="rb_preview_loading">正在整理這次的路線…</string>
+    <string name="rb_rejected_title">這次不能分享</string>
+    <string name="rb_route_missing">這次的路線已經不在本機了</string>
+
+    <!-- 提交結果 -->
+    <string name="rb_done_plain">已分享，謝謝你</string>
+    <string name="rb_failed">沒分享出去：%1$s</string>
+    <string name="rb_failed_generic">網絡不太好，稍後再試</string>
+    <string name="rb_sign_in_title">登錄後才能分享</string>
+    <string name="rb_sign_in_note">路書、開路人和修路人勳章都記在你的閒晃帳號上。</string>
+    <string name="rb_sign_in">去登錄</string>
+
+    <!-- 我的路書 -->
+    <string name="rb_mine_entry_sub">我分享的、我用過的路書和勳章</string>
+    <string name="rb_loading">正在讀取…</string>
+    <string name="rb_error">沒讀到：%1$s</string>
+    <string name="rb_item_detail">%1$s · %2$d 步 · 被用 %3$d 次</string>
+    <string name="rb_pioneer_tag">開路人</string>
+    <string name="rb_withdraw_one_title">撤回這本路書？</string>
+    <string name="rb_withdraw_one_text">撤回後不再給別人參考。</string>
+    <string name="rb_withdraw_all">全部撤回</string>
+    <string name="rb_withdraw_all_title">全部撤回？</string>
+    <string name="rb_withdraw_all_text">僅撤回目前帳號已分享的全部雲端路書。不刪除本機路書、對話、截圖和執行過程，不改變分享授權、路書分享及自動分享開關。</string>
+    <string name="rb_withdraw_all_confirm">全部撤回</string>
+    <string name="rb_withdrawn_n">已撤回 %1$d 本</string>
+    <string name="rb_task_hidden">已撤回，任務名不再保留</string>
+    <string name="rb_not_signed_in">登錄閒晃帳號後可以查看</string>
+
+    <!-- 路書廣場 -->
+    <string name="rb_plaza_title">路書廣場</string>
+    <string name="rb_plaza_hot">熱門</string>
+    <string name="rb_plaza_new">最新</string>
+    <string name="rb_plaza_search">搜尋路書</string>
+    <string name="rb_plaza_all_apps">全部 App</string>
+    <string name="rb_plaza_steps">%1$d 步</string>
+    <string name="rb_plaza_contributors">%1$d 人共建</string>
+    <string name="rb_plaza_success">成功率 %1$s</string>
+    <string name="rb_plaza_uses">用過 %1$d 次</string>
+    <string name="rb_plaza_pioneer">開路人 %1$s</string>
+    <string name="rb_plaza_empty">這裡還沒有路書</string>
+    <string name="rb_plaza_more">加載更多</string>
+    <string name="rb_plaza_login">登錄後才能看路書廣場</string>
+    <string name="rb_detail_steps">步驟摘要</string>
+    <string name="rb_detail_no_steps">這本路書沒有公開步驟</string>
+    <string name="rb_detail_note">廣場只展示摘要。晃兒做事時會參考路書，但不會照著直接執行。</string>
+
+    <!-- 設置 -->
+    <string name="rb_settings_title">路書分享</string>
+    <string name="rb_settings_on">已開啟：任務可以分享成路書，計開路人或修路人積分</string>
+    <string name="rb_settings_off">未開啟：結果下面不再問你要不要分享</string>
+    <string name="rb_settings_note">路書只記在哪一頁點了哪個按鈕，不含你的話、截圖和對話。路書分享預設開啟；關閉後不再生成、不再上傳路書，也不再自動分享。關閉「參考晃友的路書」只停止參考。已分享的可以在「我的路書」裡撤回。</string>
+    <string name="rb_settings_off_title">關閉路書分享？</string>
+    <string name="rb_settings_off_text">關閉後不再生成、不再上傳路書，也不再問你。已分享的路書還在，可以在「我的路書」裡撤回。</string>
+    <string name="rb_settings_off_confirm">關閉</string>
+
+    <!-- 0.6.2 rework -->
+    <string name="rb_done_auto_prefix">已自動發布</string>
+    <string name="rb_role_pioneer">開路人</string>
+    <string name="rb_level_default_name">開路人</string>
+    <string name="rb_level_title">%1$s L%2$d</string>
+    <string name="rb_level_points_next">%1$s / %2$s 分升到下一級</string>
+    <string name="rb_level_points">%1$s 分</string>
+    <string name="rb_level_up_title">勳章升級</string>
+    <string name="rb_level_up">恭喜，你升到了「%1$s」</string>
+    <string name="rb_offer_auto_shared">已自動發布成路書</string>
+    <string name="rb_auto_share">以後自動發布路書</string>
+    <string name="rb_auto_share_note">之後辦成且能分享的任務不再問你，直接分享；可以在設定裡關掉。</string>
+    <string name="rb_auto_share_on">已開啟：能分享的路書直接發布</string>
+    <string name="rb_auto_share_already">已開啟自動發布路書：之後能分享的路書直接發布，不用再勾。要關閉去「設定 › 路書分享」。</string>
+    <string name="rb_reference_title">參考晃友的路書</string>
+    <string name="rb_reference_on">已開啟：做事時可以參考路書（自己分享的和別的晃友分享的）</string>
+    <string name="rb_reference_off">已關閉：做事時不參考路書</string>
+    <string name="rb_pending_note">最近 7 天辦成、還沒分享的任務都在這裡。點開先預覽，你確認了才會提交。</string>
+    <string name="rb_done_new_book_growth">已分享，計開路人積分</string>
+    <string name="rb_done_new_path_growth">已分享：你為這本路書補充了新路徑，計開路人積分</string>
+    <string name="rb_done_same_path">和已有路線相同，已幫它驗證一次</string>
+    <string name="rb_role_contributor">貢獻人</string>
+    <string name="rb_detail_paths">各條路線（%1$d 條）</string>
+    <string name="rb_path_steps">%1$d 步的路線</string>
+    <string name="rb_late_too_short">這次在 App 裡點擊、輸入的步數太少（至少 3 步，不算打開 App 和最後回看），做不成路書</string>
+    <string name="rb_late_unrecordable">這次用到了沒法照著走的步驟（交給你接手、花錢確認、網頁或沙箱工具，或輸入了你原話裡沒有的字），不能分享</string>
+    <string name="rb_setting_confirm_on">晃兒正照著別人分享的路書做，下一步要把系統設定「%1$s」打開。這會真的改你手機的設定，要繼續嗎？</string>
+    <string name="rb_setting_confirm_off">晃兒正照著別人分享的路書做，下一步要把系統設定「%1$s」關掉。這會真的改你手機的設定，要繼續嗎？</string>
+    <string name="rb_setting_confirm_yes">改吧</string>
+    <string name="rb_setting_confirm_no">先別改</string>
+    <string name="rb_preview_blind_note">這個 App 讀不到按鈕，路線只記了點的位置，別人參考時可能點不準。</string>
+    <string name="rb_detail_sec_paths">路徑</string>
+    <string name="rb_detail_sec_steps">步驟</string>
+    <string name="rb_detail_sec_builders">共建者</string>
+    <string name="rb_detail_sec_mine">我的貢獻</string>
+    <string name="rb_detail_status_tag">ROUTEBOOK · 已發布</string>
+    <string name="rb_detail_kpi_paths">條路徑</string>
+    <string name="rb_detail_kpi_steps">最短步數</string>
+    <string name="rb_detail_kpi_uses">被用次數</string>
+    <string name="rb_detail_kpi_likes">按讚</string>
+    <string name="rb_detail_like">按讚</string>
+    <string name="rb_detail_unlike">取消按讚</string>
+    <string name="rb_detail_fixed_badge">修</string>
+    <string name="rb_detail_fixed_by">%1$s 修過</string>
+    <string name="rb_detail_split_title">貢獻占比</string>
+    <string name="rb_detail_others">另外 %1$d 位晃友</string>
+    <string name="rb_detail_others_hint">走通同一條路徑，幫忙驗證</string>
+    <string name="rb_detail_line_pioneer">開出第一條路徑</string>
+    <string name="rb_detail_line_fixer">修了第 %1$s 步</string>
+    <string name="rb_detail_line_fixer_path">開了一條新路徑</string>
+    <string name="rb_detail_line_verifier">走通已有路徑，幫忙驗證</string>
+    <string name="rb_role_fixer">修路人</string>
+    <string name="rb_role_verifier">驗證人</string>
+    <string name="rb_detail_me_short">我</string>
+    <string name="rb_detail_mine_line">你是%1$s · 分享過 %2$d 次</string>
+    <string name="rb_detail_mine_hint">再修一步或找到更短的路，貢獻更多</string>
+    <string name="rb_detail_mine_hint_verifier">再修一步或找到更短的路，就能成為修路人</string>
+    <string name="rb_detail_note_builders">暱稱打碼顯示；比例是各人在這本路書裡的貢獻占比。按讚只做展示。</string>
+    <string name="rb_plaza_likes">按讚</string>
+    <string name="rb_tab_mine">我的路書</string>
+    <string name="rb_tab_plaza">路書廣場</string>
+    <string name="rb_valid">有效路書</string>
+    <string name="rb_filter_all">全部</string>
+    <string name="rb_filter_pending">待分享</string>
+    <string name="rb_filter_shared">已分享</string>
+    <string name="rb_mine_empty">這裡還沒有路書</string>
+    <string name="rb_sharing_sub">自動發布路書、參考晃友的路書、撤回全部</string>
+    <string name="rb_auto_share_off">未開啟：每次辦成後在結果下面問你；點這裡即可開啟</string>
+    <string name="rb_reason_goal">晃兒還沒辦成</string>
+    <string name="rb_reason_steps">路線操作步數不足（%1$d/%2$d，只算點按和輸入）</string>
+    <string name="rb_reason_sep">"、"</string>
+    <string name="rb_shared_updated">已更新 · %1$s</string>
+    <string name="rb_mine_detail_close">關閉</string>
+    <string name="rb_mine_detail_plaza">在廣場查看</string>
+    <string name="rb_mine_detail_withdraw">撤回這本路書</string>
+    <string name="rb_detail_device">錄製手機：%1$s</string>
+    <string name="rb_filter_status">狀態</string>
+    <string name="rb_auto_share_banner">開啟自動發布路書</string>
+    <string name="rb_auto_share_banner_note">生成的路書自動發布，報名大賽需要開啟</string>
+    <string name="rb_auto_share_enable">開啟</string>
+    <string name="rb_auto_share_confirm_title">開啟自動發布路書？</string>
+    <string name="rb_auto_share_confirm_text">之後生成的路書通過去隱私檢查後會自動發布到路書廣場，具體內容以 ___ 代替。可以在「設定 › 路書分享」裡關閉。</string>
+    <string name="rb_auto_share_failed">自動發布路書沒改成，請稍後再試</string>
+    <string name="rb_auto_share_void_title">關閉會作廢本屆大賽報名</string>
+    <string name="rb_auto_share_void_text">關閉自動發布路書，本屆大賽報名和積分作廢，本屆不能再報名。確定關閉嗎？</string>
+    <string name="rb_auto_share_void_confirm">作廢本屆報名並關閉</string>
+    <string name="rb_offer_auto_status">已開啟自動發布路書 · 這本路書：%1$s</string>
+    <string name="rb_offer_status_pending">待分享</string>
+    <string name="rb_offer_status_shared">已分享</string>
+    <string name="rb_offer_auto_ask">開啟後，生成的路書會自動發布</string>
+    <string name="rb_done_logged">已記錄</string>
+    <string name="rb_done_pending">已存進「我的路書」，想分享時去那裡點分享</string>
+    <string name="rb_status_pending">待分享</string>
+    <string name="rb_status_shared">已分享</string>
+    <string name="rb_offer_logged">已記錄</string>
+    <string name="rb_offer_shared_pending">已存進我的路書 · 待分享</string>
+    <string name="rb_shared_mine">已分享</string>
+    <string name="rb_already_shared">這條已經分享過了</string>
+    <string name="rb_mine_pending_note">還沒分享。分享後進路書廣場給大家用，個人資訊會先去掉</string>
+    <string name="rb_mine_detail_share">分享</string>
+    <!-- 0.7.1.2 法务 v4:路书随协议同意,默认开 -->
+    <string name="rb_rules_full">路書怎麼處理</string>
+    <string name="rb_share_off">路書分享已關閉。在「設定 › 常用 › 路書分享」裡開啟後才能分享。</string>
+</resources>

@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- 账号与会员页「最新活动」与页尾账号操作(0.6.16):两条活动截至北京 2026-11-30 23:59:59,过后整块隐藏 -->
+    <string name="latestpromo_label">Últimas promociones</string>
+    <string name="latestpromo_signup_member">Regístrate por primera vez y llévate 1 mes de membresía Lite gratis</string>
+    <string name="latestpromo_weekly">%1$s puntos de regalo con tu primer uso de cada semana</string>
+    <string name="latestpromo_until">Hasta el %1$s</string>
+    <string name="account_sign_out">Cerrar sesión</string>
+    <string name="account_delete">Eliminar cuenta</string>
+</resources>

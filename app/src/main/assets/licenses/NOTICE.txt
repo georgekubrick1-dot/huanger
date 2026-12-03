@@ -1,0 +1,18 @@
+Huanger / 晃儿
+Modifications for 闲晃 by 爱连客智能科技（上海）有限公司.
+Source and documentation cleanup based on version 0.3.8, 2026-11-05.
+
+Retained upstream notices (Apache License 2.0):
+Mika
+Copyright 2026 wangzan101
+
+The following source files retain this original notice:
+Copyright (c) 2026 Mika authors
+- app/src/main/assets/sandbox/huanger
+- app/src/main/cpp/huangerrun/huangerrun.c
+- core/src/main/resources/skills/documents/scripts/extract_pdf.py
+- tools/sandbox/build-runtime.py
+- tools/sandbox/runtime-sources.py
+
+These notices identify the source of licensed code. They do not describe
+product branding, support contacts, or endorsement of this edition.

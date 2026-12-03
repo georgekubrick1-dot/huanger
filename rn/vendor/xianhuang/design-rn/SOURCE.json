@@ -1,0 +1,8 @@
+{
+  "repository": "design-library-rn",
+  "package": "@xianhuang/design-rn",
+  "version": "0.5.0",
+  "commit": "13cd240c82bca3930f892b7b94524c32595fcad2",
+  "files": "src/** (不含 expo-blur.tsx;src/v2 的 webp 原样复制)",
+  "assets": "src 里 require 的 assets/source/*.png → assets/*.webp(勋章大图缩到 288)"
+}

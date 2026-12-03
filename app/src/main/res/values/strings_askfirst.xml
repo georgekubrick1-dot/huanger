@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- 先问用户关卡(ADR 0030):系统权限框的允许、系统开关、删提醒的决策卡和设置页「以后都允许的事」 -->
+    <string name="askfirst_once">Allow this once</string>
+    <string name="askfirst_deny">Don\'t allow</string>
+    <string name="askfirst_always_permission">Allow Huanger smart permissions</string>
+    <string name="askfirst_always_toggle">Always let Huanger change the %1$s switch</string>
+    <string name="askfirst_always_delete">Always let Huanger delete reminders</string>
+    <string name="askfirst_title_permission">Allow %1$s to use %2$s?</string>
+    <string name="askfirst_title_toggle">Change the system switch “%1$s”?</string>
+    <string name="askfirst_title_delete">Delete these reminders?</string>
+    <string name="askfirst_detail_permission">Huanger is about to tap allow on the system permission prompt. The permission is for %1$s, not for Huanger itself; when Huanger needs a permission of its own, the system shows a separate prompt with Huanger’s name. App: %1$s. Permission: %2$s. Huanger asks you the first time it meets this kind of prompt.</string>
+    <string name="askfirst_detail_toggle">Huanger is about to change the system switch “%1$s” (%2$s). This really changes your phone\'s settings.</string>
+    <string name="askfirst_detail_delete">To be deleted:\n%1$s</string>
+    <string name="askfirst_detail_delete_unknown">Huanger is about to delete a reminder, alarm or plan. Once deleted it won\'t remind you again.</string>
+    <string name="askfirst_app_unknown">this app</string>
+    <string name="askfirst_where_qs">Quick settings</string>
+    <string name="askfirst_where_settings">Settings</string>
+    <string name="askfirst_where_command">system command</string>
+    <string name="askfirst_note">Only this kind of step is asked about. “Always allow” and “Allow Huanger smart permissions” can be turned off in Safety center › App permissions.</string>
+    <string name="askfirst_cat_location">location</string>
+    <string name="askfirst_cat_camera">camera</string>
+    <string name="askfirst_cat_microphone">microphone</string>
+    <string name="askfirst_cat_contacts">contacts</string>
+    <string name="askfirst_cat_photos">photos and files</string>
+    <string name="askfirst_cat_notifications">notifications</string>
+    <string name="askfirst_cat_phone">phone</string>
+    <string name="askfirst_cat_sms">SMS</string>
+    <string name="askfirst_cat_calendar">calendar</string>
+    <string name="askfirst_cat_nearby">nearby devices</string>
+    <string name="askfirst_cat_any">other</string>
+    <string name="askfirst_cat_bluetooth">Bluetooth</string>
+    <string name="askfirst_cat_wifi">WLAN</string>
+    <string name="askfirst_cat_nfc">NFC</string>
+    <string name="askfirst_cat_airplane">airplane mode</string>
+    <string name="askfirst_cat_mobile_data">mobile data</string>
+    <string name="askfirst_cat_hotspot">hotspot</string>
+    <string name="askfirst_cat_accessibility">accessibility</string>
+    <string name="askfirst_cat_overlay">display over other apps</string>
+    <string name="askfirst_cat_default_app">default apps</string>
+    <string name="askfirst_cat_install_unknown">install unknown apps</string>
+    <string name="askfirst_cat_battery">battery and background</string>
+    <string name="askfirst_cat_developer">developer options</string>
+    <string name="askfirst_cat_permission">app permissions</string>
+    <string name="askfirst_cat_delete_reminder">Delete reminders, alarms and plans</string>
+    <string name="askfirst_kind_permission">Tap allow for %1$s permission</string>
+    <string name="askfirst_kind_toggle">Change the %1$s switch</string>
+    <string name="askfirst_settings_sub">System permissions, switches and reminder deletion you no longer need to confirm</string>
+    <string name="askfirst_settings_intro">The first time Huanger taps allow on a system permission prompt, changes a system switch or deletes a reminder, it asks you first. When shopping, Huanger does everything up to the payment page by itself and hands paying to you. Kinds you chose “Always allow” for are listed here and stay on this phone (with Cloud sync on, they sync end-to-end encrypted); revoke one and Huanger asks again next time.</string>
+    <string name="askfirst_settings_empty">Nothing yet. Huanger asks every time.</string>
+    <string name="askfirst_settings_revoke">Revoke</string>
+    <string name="askfirst_settings_revoke_all">Revoke all</string>
+    <string name="askfirst_settings_since">Allowed since %1$s</string>
+    <!-- 进入结算(ADR 0032):只进确认订单 / 付款页,付款仍由用户本人完成 -->
+    <string name="askfirst_cat_checkout">Go to checkout (older setting; Huanger no longer asks for this)</string>
+    <!-- 付款先问(0.6.18.1 XIAN-438):提交订单、确认付款、免密 / 先用后付 -->
+    <string name="askfirst_title_payment">Place the order in %1$s: “%2$s”?</string>
+    <string name="askfirst_detail_payment">Tapping this can charge your money right away (password-free payment or pay-later charge without a payment page). Huanger only taps it after you allow it, every time.</string>
+    <string name="askfirst_detail_payment_reorder">This is a reorder, but the spec this time does not match (or could not be read from) your last order. Check before allowing:</string>
+    <!-- 发验证码先问(0.7.0.1 g2-B1):登录页上的号码不是用户这次给的 -->
+    <string name="askfirst_title_send_code">Send a verification code in %1$s: “%2$s”?</string>
+    <string name="askfirst_detail_send_code">The number on this sign-in page is not one you gave Huanger this time. Tapping this texts a code to it, which can\'t be undone. Allow only if it\'s your number and you want Huanger to sign in.</string>
+    <string name="askfirst_title_login">Sign in to %1$s: “%2$s”?</string>
+    <string name="askfirst_detail_login">This signs in to an account in %1$s or agrees to its user agreement and privacy policy for you (one-tap or phone-number login uses this phone\'s number). Huanger won\'t do it unless you allow it. After you allow, Huanger can finish signing in to this app in this task.</string>
+    <string name="askfirst_title_data_grant">Tap “%2$s” on %1$s\'s authorization prompt?</string>
+    <string name="askfirst_detail_data_grant">This lets %1$s hand your data (orders, phone number, location and the like) to another service, or turns on its push messages, on your behalf. Huanger won\'t tap it unless you allow it, and asks every time.</string>
+    <string name="askfirst_detail_payment_repeat">This task already paid once (%1$s). Pay once more?</string>
+    <string name="askfirst_detail_payment_repeat_unknown">This task already paid once. Pay once more?</string>
+</resources>

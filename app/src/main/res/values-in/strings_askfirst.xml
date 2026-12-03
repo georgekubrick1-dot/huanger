@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- 先问用户关卡(ADR 0030):系统权限框的允许、系统开关、删提醒的决策卡和设置页「以后都允许的事」 -->
+    <string name="askfirst_once">Izinkan kali ini</string>
+    <string name="askfirst_deny">Jangan izinkan</string>
+    <string name="askfirst_always_permission">Izinkan izin pintar Huanger</string>
+    <string name="askfirst_always_toggle">Selalu izinkan Huanger mengubah sakelar %1$s</string>
+    <string name="askfirst_always_delete">Selalu izinkan Huanger menghapus pengingat</string>
+    <string name="askfirst_title_permission">Izinkan %1$s memakai %2$s?</string>
+    <string name="askfirst_title_toggle">Ubah sakelar sistem “%1$s”?</string>
+    <string name="askfirst_title_delete">Hapus pengingat ini?</string>
+    <string name="askfirst_detail_permission">Huanger akan mengetuk izinkan di dialog izin sistem. Aplikasi: %1$s. Izin: %2$s. Huanger bertanya dulu saat pertama kali.</string>
+    <string name="askfirst_detail_toggle">Huanger akan mengubah sakelar sistem “%1$s” (%2$s). Ini benar-benar mengubah setelan ponselmu.</string>
+    <string name="askfirst_detail_delete">Yang akan dihapus:\n%1$s</string>
+    <string name="askfirst_detail_delete_unknown">Huanger akan menghapus pengingat, alarm, atau rencana. Setelah dihapus tidak akan mengingatkan lagi.</string>
+    <string name="askfirst_app_unknown">aplikasi ini</string>
+    <string name="askfirst_where_qs">Setelan cepat</string>
+    <string name="askfirst_where_settings">Setelan</string>
+    <string name="askfirst_where_command">perintah sistem</string>
+    <string name="askfirst_note">Hanya jenis ini yang ditanyakan. “Selalu izinkan” dan “Izinkan izin pintar Huanger” bisa dimatikan di Pusat keamanan › Izin aplikasi.</string>
+    <string name="askfirst_cat_location">lokasi</string>
+    <string name="askfirst_cat_camera">kamera</string>
+    <string name="askfirst_cat_microphone">mikrofon</string>
+    <string name="askfirst_cat_contacts">kontak</string>
+    <string name="askfirst_cat_photos">foto dan file</string>
+    <string name="askfirst_cat_notifications">notifikasi</string>
+    <string name="askfirst_cat_phone">telepon</string>
+    <string name="askfirst_cat_sms">SMS</string>
+    <string name="askfirst_cat_calendar">kalender</string>
+    <string name="askfirst_cat_nearby">perangkat sekitar</string>
+    <string name="askfirst_cat_any">lainnya</string>
+    <string name="askfirst_cat_bluetooth">Bluetooth</string>
+    <string name="askfirst_cat_wifi">Wi-Fi</string>
+    <string name="askfirst_cat_nfc">NFC</string>
+    <string name="askfirst_cat_airplane">mode pesawat</string>
+    <string name="askfirst_cat_mobile_data">data seluler</string>
+    <string name="askfirst_cat_hotspot">hotspot</string>
+    <string name="askfirst_cat_accessibility">aksesibilitas</string>
+    <string name="askfirst_cat_overlay">tampil di atas aplikasi lain</string>
+    <string name="askfirst_cat_default_app">aplikasi default</string>
+    <string name="askfirst_cat_install_unknown">instal aplikasi tak dikenal</string>
+    <string name="askfirst_cat_battery">baterai dan latar belakang</string>
+    <string name="askfirst_cat_developer">opsi developer</string>
+    <string name="askfirst_cat_permission">izin aplikasi</string>
+    <string name="askfirst_cat_delete_reminder">Hapus pengingat, alarm, dan rencana</string>
+    <string name="askfirst_kind_permission">Beri izin %1$s</string>
+    <string name="askfirst_kind_toggle">Ubah sakelar %1$s</string>
+    <string name="askfirst_settings_sub">Izin sistem, sakelar, dan penghapusan pengingat yang tak perlu dikonfirmasi lagi</string>
+    <string name="askfirst_settings_intro">Huanger bertanya dulu saat pertama kali memberi izin sistem, mengubah sakelar sistem, atau menghapus pengingat. Jenis yang kamu pilih “Selalu izinkan” tampil di sini dan tersimpan di ponsel ini (jika sinkronisasi cloud aktif, disinkronkan terenkripsi end-to-end); cabut dan Huanger akan bertanya lagi.</string>
+    <string name="askfirst_settings_empty">Belum ada. Huanger selalu bertanya.</string>
+    <string name="askfirst_settings_revoke">Cabut</string>
+    <string name="askfirst_settings_revoke_all">Cabut semua</string>
+    <string name="askfirst_settings_since">Sejak %1$s</string>
+    <!-- 进入结算(ADR 0032):只进确认订单 / 付款页,付款仍由用户本人完成 -->
+    <string name="askfirst_cat_checkout">Masuk ke halaman pembayaran (bayar tetap oleh kamu)</string>
+    <!-- 付款先问(0.6.18.1 XIAN-438):提交订单、确认付款、免密 / 先用后付 -->
+    <string name="askfirst_title_payment">Buat pesanan di %1$s: “%2$s”?</string>
+    <string name="askfirst_detail_payment">Mengetuk ini bisa langsung memotong uang Anda (bayar tanpa sandi atau bayar nanti tanpa halaman pembayaran). Huanger hanya mengetuknya setelah Anda izinkan, setiap kali.</string>
+    <string name="askfirst_detail_payment_reorder">Ini pembelian ulang, tetapi varian kali ini tidak cocok dengan pesanan terakhir (atau tidak terbaca). Periksa dulu sebelum mengizinkan:</string>
+    <!-- 发验证码先问(0.7.0.1 g2-B1):登录页上的号码不是用户这次给的 -->
+    <string name="askfirst_title_send_code">Kirim kode verifikasi di %1$s: “%2$s”?</string>
+    <string name="askfirst_detail_send_code">Nomor di halaman masuk ini bukan nomor yang Anda berikan ke Huanger kali ini. Mengetuk ini mengirim SMS berisi kode ke nomor itu dan tidak bisa dibatalkan. Izinkan hanya jika itu nomor Anda dan Anda ingin Huanger masuk.</string>
+    <string name="askfirst_title_login">Masuk ke %1$s: “%2$s”?</string>
+    <string name="askfirst_detail_login">Ini masuk ke akun di %1$s atau menyetujui perjanjian pengguna dan kebijakan privasinya atas nama Anda (masuk sekali ketuk atau dengan nomor memakai nomor ponsel ini). Huanger tidak akan melakukannya tanpa izin Anda. Setelah diizinkan, Huanger bisa menyelesaikan proses masuk di aplikasi ini untuk tugas ini.</string>
+    <string name="askfirst_title_data_grant">Ketuk “%2$s” pada permintaan izin di %1$s?</string>
+    <string name="askfirst_detail_data_grant">Ini menyetujui atas nama Anda agar %1$s menyerahkan data Anda (pesanan, nomor ponsel, lokasi, dan sejenisnya) ke layanan lain, atau mengaktifkan notifikasi push-nya. Huanger tidak akan mengetuknya tanpa izin Anda dan selalu bertanya.</string>
+    <string name="askfirst_detail_payment_repeat">Tugas ini sudah membayar sekali (%1$s). Bayar sekali lagi?</string>
+    <string name="askfirst_detail_payment_repeat_unknown">Tugas ini sudah membayar sekali. Bayar sekali lagi?</string>
+</resources>

@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 新版本提醒(app.release)的系统通知与 App 内提示 -->
+<resources>
+    <string name="release_channel">إشعارات التحديث</string>
+    <string name="release_channel_desc">يُعلمك عند صدور إصدار جديد من Xianhuang</string>
+    <string name="release_notify_title">‏Xianhuang %1$s متاح</string>
+    <string name="release_notify_body">اضغط لرؤية الجديد والتحديث</string>
+    <string name="release_notify_force">هذا الإصدار لم يعد مدعومًا. حدّث التطبيق لمتابعة الاستخدام.</string>
+    <!-- 0.6.17 版本更新浮层 -->
+    <string name="release_sheet_current">الحالي %1$s</string>
+    <string name="release_sheet_whats_new">الجديد</string>
+    <string name="release_sheet_no_notes">إصلاحات وتحسينات.</string>
+    <string name="release_sheet_checking">جارٍ تجهيز التحديث…</string>
+    <string name="release_sheet_update_now">حدّث الآن</string>
+    <string name="release_sheet_later">لاحقًا</string>
+    <string name="release_sheet_downloading">جارٍ التنزيل</string>
+    <string name="release_sheet_paused">متوقف مؤقتًا، سيُستأنف تلقائيًا</string>
+    <string name="release_sheet_install_now">ثبّت الآن</string>
+    <string name="release_sheet_retry">نزّل مجددًا</string>
+    <string name="release_sheet_up_to_date_body">لديك بالفعل %1$s أو أحدث.</string>
+    <string name="release_sheet_done">حسنًا</string>
+    <string name="release_sheet_open_site">التنزيل من الموقع</string>
+    <string name="release_sheet_notify_off">فعّل الإشعارات لتعرف بالإصدارات الجديدة فورًا</string>
+    <string name="release_sheet_title">إصدار جديد %1$s</string>
+    <string name="release_sheet_size">حزمة التثبيت %1$s</string>
+    <string name="release_headsup_title">اجعل تنبيهات التحديث تظهر منبثقة</string>
+    <string name="release_headsup_body">عند صدور إصدار جديد يظهر تنبيه منبثق أعلى الشاشة حتى لا يفوتك.</string>
+</resources>

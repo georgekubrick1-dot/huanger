@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- 包名迁移(ai.xianhuang.agent → xianhuang.mobile) -->
+    <string name="migrate_update_title">Move to the new Xianhuang</string>
+    <string name="migrate_install_hint">Xianhuang has a new package name. The new version installs as a separate app; open it and sign in once it is installed. Chats saved on this phone do not carry over.</string>
+    <string name="migrate_ready_title">The new Xianhuang is installed</string>
+    <string name="migrate_ready_body">Open the new Xianhuang and sign in with the same account. This old version gets no more updates; uninstall it so two copies do not compete for accessibility and notifications. Chats saved on this phone do not carry over.</string>
+    <string name="migrate_open_new">Open new version</string>
+    <string name="migrate_uninstall_old">Uninstall old version</string>
+    <string name="migrate_offer_title">A new Xianhuang is available</string>
+    <string name="migrate_offer_body">The new Xianhuang has a new package name, so it installs once as a separate app. Download it now?</string>
+    <string name="migrate_offer_go">Download</string>
+    <string name="legacy_left_title">Uninstall the old Xianhuang</string>
+    <string name="legacy_left_body">The old Xianhuang is still installed and gets no more updates. Uninstall it so two copies do not compete for accessibility and notifications. Its chats do not carry over.</string>
+</resources>

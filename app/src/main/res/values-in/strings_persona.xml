@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="chat_read_aloud">Bacakan</string>
+    <string name="chat_read_aloud_stop">Berhenti membacakan</string>
+    <string name="chat_read_aloud_failed">Tidak bisa membacakan: ponsel ini tidak punya mesin teks ke suara</string>
+    <string name="chat_read_aloud_empty">Tidak ada teks untuk dibacakan</string>
+    <string name="persona_title">Persona &amp; bacakan</string>
+    <string name="persona_settings_sub">Cara Huanger bicara denganmu dan membacakan balasan</string>
+    <string name="persona_new_chats">Chat baru memakai</string>
+    <string name="persona_default_name">Huanger (bawaan)</string>
+    <string name="persona_default_desc">Huanger seperti biasa</string>
+    <string name="persona_warm">Hangat</string>
+    <string name="persona_warm_desc">Lembut dan menyemangati</string>
+    <string name="persona_brief">Ringkas</string>
+    <string name="persona_brief_desc">Langsung ke inti, tanpa basa-basi</string>
+    <string name="persona_playful">Ceria</string>
+    <string name="persona_playful_desc">Riang, sesekali bercanda ringan</string>
+    <string name="persona_formal">Formal</string>
+    <string name="persona_formal_desc">Sopan dan formal</string>
+    <string name="persona_custom">Persona saya</string>
+    <string name="persona_add">Tambah persona</string>
+    <string name="persona_edit">Ubah persona</string>
+    <string name="persona_name_hint">Nama</string>
+    <string name="persona_prompt_hint">Bagaimana Huanger sebaiknya bicara denganmu? mis.: panggil aku bos, balas singkat</string>
+    <string name="persona_save">Simpan</string>
+    <string name="persona_delete">Hapus</string>
+    <string name="persona_safety_note">Persona hanya mengubah nada dan sapaan. Aturan keamanan, konfirmasi, dan apa yang bisa dilakukan Huanger tetap sama.</string>
+    <string name="persona_read_section">Bacakan</string>
+    <string name="persona_auto_read">Bacakan balasan otomatis</string>
+    <string name="persona_auto_read_sub">Memakai mesin suara ponsel; tidak ada yang diunggah</string>
+    <string name="persona_for_chat">Persona chat ini</string>
+    <string name="persona_chat_applied">Persona diganti. Berlaku mulai pesan berikutnya</string>
+    <string name="persona_invalid">Isi nama dan deskripsi (maksimal %1$d karakter)</string>
+    <string name="persona_deleted">Persona dihapus (memakai bawaan)</string>
+</resources>

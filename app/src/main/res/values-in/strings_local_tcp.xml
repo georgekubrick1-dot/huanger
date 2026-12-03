@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="phone_local_tcp_title">Hubungkan port ADB lokal yang sudah diaktifkan</string>
+    <string name="phone_local_tcp_body">Gunakan hanya setelah ADB TCP di ponsel ini diaktifkan melalui perangkat lain. Masukkan port tersebut, lalu izinkan kunci debugging aplikasi ini pada dialog di ponsel. Hanya ponsel ini yang dihubungkan; alamat jarak jauh tidak diterima. ADB klasik tidak terenkripsi: gunakan jaringan tepercaya dan nonaktifkan setelah selesai. Setelah ponsel dimulai ulang, aktivasi mungkin diperlukan lagi.</string>
+    <string name="phone_local_tcp_note">Aplikasi menghubungkan kembali port TCP lokal yang dipilih. Jika port tertutup setelah mulai ulang, aktifkan lagi dari luar. Android 10 dapat menampilkan aplikasi di layar sekunder, tetapi versi ini tidak dapat mengotomatiskannya dengan aman karena jendela aksesibilitas lintas layar memerlukan Android 11. Chat, web, dan sandbox tetap tersedia.</string>
+    <string name="phone_local_tcp_port">Port TCP lokal yang sudah diaktifkan</string>
+    <string name="phone_local_tcp_connect">Hubungkan port lokal</string>
+    <string name="phone_local_tcp_rejected">Pastikan port masih aktif, debugging USB menyala, dan kunci debugging aplikasi ini diizinkan. Lalu coba lagi di sini. Kode penyandingan nirkabel tidak diperlukan.</string>
+    <string name="phone_local_tcp_ready">Asisten lokal terhubung</string>
+    <string name="phone_local_tcp_use_wireless">Hapus koneksi lokal dan gunakan penyandingan nirkabel</string>
+    <string name="phone_local_tcp_disconnect">Lupakan koneksi lokal</string>
+    <string name="phone_local_tcp_disconnect_body">Menghentikan asisten serta menghapus port dan kunci debugging yang disimpan aplikasi ini. Ini tidak menutup port ADB TCP sistem; nonaktifkan debugging secara terpisah setelah selesai.</string>
+</resources>

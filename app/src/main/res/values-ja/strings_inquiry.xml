@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 0.7.2.7 询问卡、首次用到手机操作时的询问卡、应用访问授权决策卡 -->
+<resources>
+    <string name="inquiry_kind">確認</string>
+    <string name="inquiry_done">回答済み</string>
+    <string name="phone_ask_title">スマホのアプリを代わりに操作するには、スマホ操作をオンにする必要があります</string>
+    <string name="phone_ask_a11y">ユーザー補助：Huangerが自分の仮想画面で画面を読み取り、タップや入力をします。</string>
+    <string name="phone_ask_adb">ワイヤレスデバッグ（ADB）：内蔵ヘルパーを起動し、アプリをその仮想画面で開けるようにします。</string>
+    <string name="phone_ask_wifi">ワイヤレスデバッグの設定中はWi-Fiへの接続が必要です。これはAndroidの仕様で、データをアップロードするものではありません。設定後は接続し続ける必要はありません。</string>
+    <string name="phone_ask_safety">安全センターの4つの保護：</string>
+    <string name="phone_ask_open">スマホ操作をオンにする</string>
+    <string name="phone_ask_skip">今回は使わない</string>
+    <string name="phone_ask_skipped">ユーザーは今回スマホ操作をオンにしないことを選びました。</string>
+    <string name="appaccess_ask_new">「%1$s」へのアクセスはまだ許可されていないため、Huangerは読み取りも操作もできません。許可しますか？</string>
+    <string name="appaccess_ask_allow_one">このアプリを許可</string>
+    <string name="appaccess_ask_allow_all">すべてのアプリを許可</string>
+    <string name="appaccess_ask_cancel">キャンセル</string>
+    <string name="appaccess_default_deny">新しいアプリは先に確認</string>
+    <string name="appaccess_default_deny_sub">許可していないアプリは既定でオフ。使う前にHuangerが確認します。</string>
+</resources>

@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 比价结果卡 PriceCompareCard 左上角价格标签图标的外框(Figma 5229:23237 task-price-32 SVG 原坐标,颜色由代码 tint:浅色 #232323、深色 #E5E5E5)。 -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="32dp" android:height="35dp" android:viewportWidth="32" android:viewportHeight="35">
+    <path android:strokeColor="#FF000000" android:strokeWidth="1.36" android:strokeLineCap="round" android:strokeLineJoin="round"
+        android:pathData="M5.04,15.56 L13.67,5.96 C14.64,4.89 15.61,4.41 17.16,4.41 H25.12 C27.15,4.41 28.12,5.48 28.12,7.51 V15.75 C28.12,17.21 27.73,18.18 26.76,19.15 L17.26,28.75 C15.71,30.4 14.16,30.4 12.51,28.85 L5.04,21.38 C3.39,19.73 3.39,17.21 5.04,15.56 Z" />
+</vector>

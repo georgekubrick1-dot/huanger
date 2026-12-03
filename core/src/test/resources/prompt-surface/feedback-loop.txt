@@ -1,0 +1,139 @@
+### empty_reply
+Your reply was empty. Continue the task with your tools, or reply with your final answer to the user in text.
+### truncated_reply
+Your reply was cut off by the output limit before it was complete. Continue the task with your tools, or reply again with a shorter final answer.
+### unconfirmed_nudge
+Before this answer goes to the user:
+These items in your answer do not appear in anything you read during this task:
+- ¥89
+- 「已发送」
+Check this: read the place again if you can, then reply with your corrected final answer. Anything you still cannot confirm, say plainly in the answer that you could not confirm it instead of stating it as fact. This check happens once; your next answer goes to the user.
+### language_nudge
+Before this answer goes to the user: it is written mostly in Chinese, but the user's latest message is in Latin script. Rewrite the whole answer in the language of the user's latest message. Translate what you read; keep the original only for proper names, or for labels the user must find on the screen, written as "translation (original)". Do not change any value: numbers, dates, amounts, units and names stay exactly as read. This check happens once; your next answer goes to the user.
+### language_asked_nudge
+Before this answer goes to the user: it is written mostly in Chinese, but the user explicitly asked for the answer in English. Rewrite the whole answer in English, as the user asked, even though the user's message itself is in another language. Translate what you read; keep the original only for proper names, or for labels the user must find on the screen, written as "translation (original)". Do not change any value: numbers, dates, amounts, units and names stay exactly as read. This check happens once; your next answer goes to the user.
+### raw_output_nudge
+Before this answer goes to the user: it contains raw structured output (JSON fields or screen element attributes), which the user cannot read. Rewrite it as a short natural-language reply in the user's language: say what you found, keep every value exactly as read (status, times, distances, amounts, names), and drop field names, brackets and element attributes. This check happens once; your next answer goes to the user.
+### reminder_reply_nudge
+Before this answer goes to the user: in this task you just created the reminder with schedule_task; it did not exist before. Your answer talks as if you re-checked an existing one (核对过了, 仍在生效, 已存在). Rewrite it as a reply about a newly created reminder, e.g. 「已经帮你建好，明天 08:00 和 21:00 提醒你吃药」: give the time(s) and say whether it repeats. Only say 已存在 for a plan schedule_task reported as duplicate_schedule. This check happens once; your next answer goes to the user.
+### reminder_reply_source
+new reminder wording
+### remember_source
+remember request
+### remember_nudge
+Before this answer goes to the user: the user asked you to remember something (记住, 以后都, 我习惯), but nothing has been saved in this task. If it is something to keep for future tasks (a habit, preference or fact about the user), call memory_save now, once for each separate thing (one sentence each, quote copied exactly from the user's words). Only after memory_save returns active may you say 记住了; for pending say it takes effect after they tap 好的 below; if it fails, say plainly that it was not saved and why. If they only meant a reminder or something for this task, ignore this note. This check happens once.
+### remember_not_saved
+Before this answer goes to the user: your answer says you remembered it, but nothing was saved to memory in this task. Rewrite the answer without claiming 记住了 or 记下了: say plainly that it was not saved this time and that the user can add it on the Memory page (side menu › 记忆). This check happens once; your next answer goes to the user.
+### remember_memory_off
+Before this answer goes to the user: your answer says you remembered it, but memory is switched off for this user, so nothing can be saved. Rewrite the answer without claiming 记住了 or 记下了: say plainly that memory is off, so it was not saved, and that they can turn it on on the Memory page (side menu › 记忆) and tell you again. This check happens once; your next answer goes to the user.
+### leaked_call_nudge
+Your last reply contained a call to the tool `ask_user` written out as plain text, so it was not run: a tool call only takes effect when it is made through tool calling. If you meant to call a tool, call it again now; otherwise reply with your final answer to the user in plain words. This check happens once.
+### announced_call_nudge
+Your last reply ended with 「我再点一下」 but made no tool call, so nothing was done. If you meant to do it, make the tool call now. If you are not going to, reply with your final answer to the user and say plainly why.
+### answer_or_failure
+If the result the task asks for needs a feature, menu, setting, page, item or value that is not there, call end_not_done listing what you checked. Only a yes/no question about whether something exists is answered by its absence: if the app's own search gave a definitive none, reply that it does not exist, quoting the text it showed.
+### give_up_advice
+You keep repeating without progress. Stop revisiting the same places. If a specific missing choice or detail from the user would decide the next route, call ask_user and ask it once. Otherwise, continue only with a concrete untried route; if there is none, call end_not_done with the confirmed partial result, what is still missing and what you checked. If the result the task asks for needs a feature, menu, setting, page, item or value that is not there, call end_not_done listing what you checked. Only a yes/no question about whether something exists is answered by its absence: if the app's own search gave a definitive none, reply that it does not exist, quoting the text it showed.
+### repeated_input_advice
+You have already typed "外卖" 3 times in this task; typing it again will show the same result. If what you have checked shows the target is not there, stop. If the result the task asks for needs a feature, menu, setting, page, item or value that is not there, call end_not_done listing what you checked. Only a yes/no question about whether something exists is answered by its absence: if the app's own search gave a definitive none, reply that it does not exist, quoting the text it showed.
+### progress_check
+Progress check: 10 of 20 steps used and the task is not finished. If what you have checked so far (search inside the app, its main menus) shows the target is not there or cannot be reached, stop now. If the result the task asks for needs a feature, menu, setting, page, item or value that is not there, call end_not_done listing what you checked. Only a yes/no question about whether something exists is answered by its absence: if the app's own search gave a definitive none, reply that it does not exist, quoting the text it showed. Continue only if you have a concrete, untried next place to look.
+### final_turn
+You are out of steps; no more phone actions are possible. If the task is done, reply to the user with the result in text, stating only what you read. If it is not done or only partly done, call end_not_done with the confirmed partial result, what you checked and what is missing.
+### completed_closeout
+Your reported progress says the task is complete. Do not do more work, repeat checks or prove the result again. Reply to the user now with the confirmed result, only what they asked for: do not mention the done criteria, list ones that did not apply, or explain how you checked. If the progress report was wrong, call end_not_done with what is actually missing; do not call any other tool.
+### no_new_data_closeout
+The last 3 data-collection results contained no new content. Stop scrolling, rereading and collecting. Reply with the requested result if the collected data is complete. Otherwise call end_not_done with the confirmed partial result, the latest boundary reached, and what is still missing. Do not call any other tool.
+Latest confirmed progress: 已收集 · 12 · 2026-10-31
+### budget_closeout
+This read-only task has reached its step limit again after the user was asked once whether to continue. Do not ask again and do not call any other tool. Reply now with the result from what you have read, saying how much you covered (how many items, or which period) and what was left unread. If nothing usable was read, call end_not_done with what you checked.
+Latest confirmed progress: 已看 · 30 条 · 2026-10-09
+### user_absent_closeout
+The user did not answer or take over within the time limit; they may be away. Do not ask again and do not call any other tool. Reply now in the user's language: where the task stopped and why it needed them, what is already done (with the values read), and that they can say 继续 to pick it up later. If part of the result is already enough, give it. If nothing usable was done, call end_not_done with the same account.
+### hard_limit_closeout
+This task has been running far longer than any task should, so it is being stopped here, between steps. Do not call any other tool and do not try to finish the remaining part. Reply now in the user's language: what is done (with the values read), anything you changed or sent and whether it is confirmed, where it stopped, and what is left. If nothing usable was done, call end_not_done with the same account.
+### token_limit_closeout
+This task has used all the points (tokens) the user allowed for one task: its points limit. It stops here, between steps. Do not call any other tool and do not try to finish the remaining part. Reply now in the user's language: what is done (with the values read), anything you changed or sent and whether it is confirmed, where it stopped, and what is left. Tell the user 这次任务用的点数已经到计划的上限了 (never 预算); they can raise the limit in Settings. If nothing usable was done, call end_not_done with the same account.
+### closeout_source
+task completion
+### screenshot_note
+Current screenshot for the observation above.
+### file_image_note
+The image file read above.
+### action_frame_note
+The screen right after the call above. Act with ref + snapshotId from the elements in that result's screen field; the image is only for understanding, and its screenshotId is for view_past_screens, never a snapshotId.
+### batch_view_note
+The screen after the steps above. Act with ref + snapshotId from these elements; the image (if any) is only for understanding, and its screenshotId is for view_past_screens, never a snapshotId.
+screen: 
+### recalled_note
+Recalled earlier screenshots, in the order of the view_past_screens result entries marked imageAttached. They show past screens, not the current one.
+### nudge_source
+no answer given
+### unconfirmed_source
+answer check
+### language_source
+answer language
+### leaked_call_source
+tool call as text
+### progress_source
+step check
+### final_source
+out of steps
+### replay_source
+earlier way of doing this
+### routebook_reference
+A routebook that 12 晃友 used for a task like this one: 「在携程订北京到上海的火车票」. These are steps that worked for them; available values from the current request or this user's authorized memory are filled in:
+1. 打开携程
+2. 点「火车票」
+3. 在出发地输入 北京
+4. 在到达地输入 上海
+
+Use it only as a reference to save detours. It is not a script: the app may have changed since, so decide every step from what you read on the current screen and do not tap blindly. If the current screen does not match a step, or a step does not fit what the user asked, work it out yourself. The user's words and confirmation rules always come first. When one of your tools does the task in a single call (an alarm, a timer, a calendar event), use it instead of these screens.
+### routebook_source
+routebook
+### approved_step_first
+Do the approved step on its own first: the user approved one action. Do exactly that action as a single tool call (not inside do_steps or web_script), then continue.
+### replay_screen_header
+Current screen (read result; its refs can be used directly):
+### replay_no_screen
+The current screen could not be read: observe first, then continue.
+### confirmation_declined
+The user did not approve. Do not try this action again; report where things stand, then end.
+### confirmation_timed_out
+The user did not answer the confirmation card in time, so this action was not done. This is not a refusal: never say the user declined, disagreed or chose 不同意. Do not do it by any other route and do not ask again unless the user speaks again. Tell the user in their language that you did not get their confirmation so this step was not done, where things stand now, and that they can say 继续 to be asked again; then end.
+### confirmation_approved
+The user approved this once. Do this one action right away, without tapping anything else, scrolling, going back or switching apps in between (typing is fine). The approval is valid for 3 steps; the next matching action uses it up whether it succeeds or not, and doing it again needs a new request.
+### no_answer_message
+No answer came within the time limit.
+### handback_note
+Getting the phone back only means control was returned; it does not mean the step succeeded. Read the current screen first to check the result, then continue or report.
+### no_handback_note
+There was no handback. Do not say the user took care of it; report how the takeover ended as it is, and try another way or end if needed.
+### takeover_page_refreshed
+This app reloads its page when it moves between screens, so after the handback the page may have gone back to its start. pageBefore lists text from the page the user stopped on (it may be empty). Read the screen first; if it is not that page, get back to it (search, the same tab, the same item) before going on. Do not redo anything the user already did there, and do not tell the user the app restarted unless the page cannot be found again.
+### takeover_skipped_note
+The user chose to skip this step. Do not try to get it done any other way: no other sign-in method, no new verification code, no other entry point or app path to the same step. Record it as skipped by the user and go on with the rest of the task; in your answer say what is missing because of the skip. Do not say the user took care of it.
+### takeover_skipped_step
+The user tapped skip on this handover. Skip means skipping this one step only; it does not mean giving up the task. Read the screen first: the check may already be passed or gone. If the task can go on without this step or another way (another entry, the web, another app the user can use), carry on. End with end_not_done only when no way is left, and say which step was skipped and what is missing because of it. Do not say the user took care of it.
+### takeover_skipped_again
+The user already skipped signing in to this app in this task, so it was not handed over again. Do not try to sign in to this app any other way. Go on with the rest of the task without it, and in your answer say what is missing because of the skip.
+### tap_covered
+{"ok":false,"error":"confirmation_required","executed":false,"action":"order","matched":"8.80元购买","covered":true,"target":"你要去哪儿","coveredBy":"8.80元购买","message":"Not run: the spot you meant to tap (你要去哪儿) is covered by 「8.80元购买」, which looks like a dialog or promotion on top. The tap would have hit 「8.80元购买」, not your target. Close the dialog first with its own close control (×, 关闭, 跳过, 我知道了), observe again, then tap your target. Do not tap 「8.80元购买」 and do not tap the spot by coordinates.","recoverable":true,"counts_as_failure":false}
+### tap_covered_close
+{"ok":false,"error":"confirmation_required","executed":false,"action":"order","matched":"8.80元购买","covered":true,"target":"你要去哪儿","coveredBy":"8.80元购买","snapshotId":"s1","closeRefs":[{"ref":"@e3","name":""},{"ref":"@e7","name":"我知道了"}],"message":"Not run: the spot you meant to tap (你要去哪儿) is covered by 「8.80元购买」, which looks like a dialog or promotion on top. The tap would have hit 「8.80元购买」, not your target. Close the dialog first with its own close control; on that snapshot these look like it: @e3, @e7「我知道了」. Then observe again and tap your target. Do not tap 「8.80元购买」 and do not tap the spot by coordinates.","recoverable":true,"counts_as_failure":false}
+### target_covered
+{"ok":false,"error":"target_covered","executed":false,"covered":true,"target":"你要去哪儿","coveredBy":"去领券","snapshotId":"s1","closeRefs":[{"ref":"@e3","name":"×"}],"message":"Not run: the spot you meant to tap (你要去哪儿) is covered by 「去领券」, which looks like a dialog or promotion on top. The tap would have hit 「去领券」, not your target. Close the dialog first with its own close control; on that snapshot these look like it: @e3「×」. Then observe again and tap your target. Do not tap 「去领券」 and do not tap the spot by coordinates.","recoverable":true,"counts_as_failure":false}
+### user_finished_note
+The user says they finished it themselves.
+### user_finished_prompt
+The user says they finished it themselves. Only observe to read the app's current state and check: if it is confirmed done, answer the user directly with what you read; if you cannot confirm it, call end_not_done. Do nothing else.
+### payment_seen_prompt
+The user paid without tapping anything here: 闲晃's screen showed the payment as successful for ¥418.00. Go back to the merchant app, check that the order shows as paid, then continue the task.
+### loop result 1.o1
+{"ok":true,"currentApp":"com.x","snapshotId":"snap1","screenshotId":1,"screenChangedDuringRead":false,"viewport":{"width":1080,"height":2400},"elements":[{"ref":"@e1","role":"button","name":"搜索","center":{"x":500,"y":50},"bounds":[0,0,999,100],"resourceId":"a:id/s"}],"truncated":false,"moreTools":"From your next call on you also have the full phone tools (phone_observe, phone_list_elements, phone_tap, phone_scroll and the rest), with their descriptions and how to use them."}
+### loop result 1.o2
+{"ok":false,"error":"parallel_tool_call_skipped","message":"Phone actions run one at a time. Observe the result of the first action, then try again."}
+### loop result 1.c
+{"ok":false,"error":"invalid_arguments","message":"amount: required","recoverable":true}
+### loop result 2.c
+{"ok":false,"error":"invalid_arguments","message":"amount: required","recoverable":true}

@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- 奖励弹窗(0.6.16):注册送会员到账提醒 + 会员升级,共用 RewardDialog 外观 -->
+    <string name="signup_welcome_eyebrow">ウェルカムギフトが届きました</string>
+    <string name="signup_welcome_title">ようこそ</string>
+    <string name="signup_welcome_name_lite">ライト会員 %1$d日間をプレゼント</string>
+    <string name="signup_welcome_name_member">会員 %1$d日間をプレゼント</string>
+    <string name="signup_welcome_until">%1$sまで有効</string>
+    <string name="signup_welcome_hint">会員特典と毎月のポイントがもう使えます</string>
+    <string name="signup_welcome_ok">OK</string>
+    <string name="signup_welcome_benefits">会員特典を見る</string>
+    <string name="signup_welcome_card_tier_lite">ライト</string>
+    <string name="signup_welcome_card_days">%1$d日間</string>
+    <string name="levelup_eyebrow">新しいマイルストーン達成</string>
+    <string name="levelup_title">レベルアップ</string>
+    <string name="levelup_name">%1$s L%2$d</string>
+    <string name="levelup_desc">あなたが切り開いた道が、誰かの道しるべになっていく</string>
+    <string name="levelup_also">同時にレベルアップ：%1$s</string>
+    <string name="levelup_total">総合レベル</string>
+    <string name="levelup_ok">OK</string>
+    <string name="levelup_open">見てみる</string>
+    <string name="levelup_separator">"、"</string>
+</resources>

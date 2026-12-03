@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- 0.7.1 安全设置呈现:应用访问三档、解除限制、确认卡超时按取消 -->
+    <string name="askfirst_title_app_step">Действовать в %1$s?</string>
+    <string name="askfirst_detail_app_step">Вы задали для %1$s подтверждение каждого шага в разделе «Центр безопасности» › «Разрешения приложений» › «Доступ к приложениям». Huanger собирается нажать или ввести текст в нём.</string>
+    <string name="askfirst_always_app_step">Разрешить %1$s до конца этой задачи</string>
+    <string name="appaccess_tier_off">Не трогать</string>
+    <string name="appaccess_tier_step">Подтверждать каждый шаг</string>
+    <string name="appaccess_tier_normal">Обычно</string>
+    <string name="appaccess_tier_suggested">Рекомендуется: %1$s</string>
+    <string name="appaccess_tier_title">Правило для %1$s</string>
+    <string name="appaccess_apply_advice">Применить рекомендации</string>
+    <string name="appaccess_apply_advice_body">Платёжные, банковские и брокерские приложения станут «Не трогать», приложение чата — «Подтверждать каждый шаг». Уже более строгие настройки не меняются. Ничего не изменится, пока вы не нажмёте «Применить».</string>
+    <string name="appaccess_apply">Применить</string>
+    <string name="appaccess_loosen_title">Ослабить это правило?</string>
+    <string name="appaccess_loosen_body">%1$s: %2$s → %3$s. В этом приложении станет меньше проверок, а отправленное или подтверждённое там нельзя отменить.</string>
+    <string name="appaccess_loosen_confirm">Всё равно ослабить</string>
+    <string name="unlock_risk_title">Перед снятием: %1$s</string>
+    <string name="unlock_risk_body">Huanger будет выполнять такие шаги сам и больше не будет останавливаться, чтобы уточнить у вас.\n• Страница, чат или файл могут содержать инструкции, написанные, чтобы обмануть ИИ.\n• Ошибочный шаг здесь может затронуть ваши аккаунты, деньги, данные или сам телефон.\n• Включайте для конкретной задачи и выключайте после.\n• Подтверждение оплаты всегда остаётся за вами.</string>
+    <string name="unlock_hold">Удерживайте, чтобы включить</string>
+    <string name="unlock_hold_hint">Держите ещё около 1,5 секунды</string>
+    <string name="card_expiry_title">Карточки без ответа считаются отменой</string>
+    <string name="card_expiry_sub_off">Выкл.: Huanger ждёт вашего выбора (до 10 минут)</string>
+    <string name="card_expiry_sub_on">Без выбора за %1$d с этот шаг отменяется</string>
+</resources>

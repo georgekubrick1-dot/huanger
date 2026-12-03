@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- 0.6.17 账号与会员页：邀请码区域（去使用、达人已邀/额度）与「订阅和购买点数」合并模块、升级折算预览 -->
+    <string name="invite_label">我的邀請碼</string>
+    <string name="invite_use">去使用</string>
+    <string name="invite_used">已使用</string>
+    <string name="invite_full">名額已滿</string>
+    <string name="invite_copied">已複製邀請碼和下載連結，可貼上發送給朋友</string>
+    <string name="invite_share_text">我在用閒晃，邀請碼 %1$s，下載：%2$s</string>
+    <string name="invite_footer">每個邀請碼只能用一次。朋友用你的碼註冊後，這裡會顯示已使用。</string>
+    <string name="invite_daily">今日已用 %1$d / %2$d，明天 0 點恢復</string>
+    <string name="invite_footer_kol">達人碼可以多人使用，後面的數字是已邀請人數/額度。</string>
+    <string name="sub_label">訂閱和購買點數</string>
+    <string name="sub_free">普通用戶</string>
+    <string name="sub_until">有效期至 %1$s</string>
+    <string name="sub_plans">會員</string>
+    <string name="sub_points">點數包</string>
+    <string name="sub_per_month">%1$s 元/月</string>
+    <string name="sub_price">%1$s 元</string>
+    <string name="sub_open">開通</string>
+    <string name="sub_renew">續費</string>
+    <string name="sub_upgrade">升級</string>
+    <string name="sub_downgrade">預訂</string>
+    <string name="sub_current">目前</string>
+    <string name="sub_buy">購買</string>
+    <string name="sub_rules">每檔 30 天，會員點數隨當期到期作廢。同檔續費順延；升級立即生效，原方案剩餘天數（從次日起算，北京時間）折算抵扣，原方案剩餘部分作廢；低檔在目前會員結束後生效。暫不支援退款。</string>
+    <string name="sub_points_rules">買的點數不過期，在會員點數、每週點數用完後再扣。</string>
+    <string name="quote_price">方案價格</string>
+    <string name="quote_credit">原方案剩餘抵扣</string>
+    <string name="quote_credit_days">剩餘 %1$d 天折算</string>
+    <string name="quote_invoiced_short">已開票，不抵扣</string>
+    <string name="quote_pay">應付</string>
+    <string name="quote_capped">抵扣已達上限，最低支付 0.01 元</string>
+    <string name="quote_new_period">新方案 %1$s 至 %2$s</string>
+    <string name="quote_invoiced">該訂單已開票，剩餘天數不參與抵扣</string>
+    <string name="quote_line">%1$s · 剩餘 %2$d 天</string>
+</resources>

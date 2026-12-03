@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="realtime_channel">Conexión de mensajes</string>
+    <string name="realtime_channel_desc">Mantiene la conexión abierta para recibir mensajes nuevos con la app en segundo plano</string>
+    <string name="realtime_notif_title">Recibiendo mensajes</string>
+    <string name="realtime_notif_body">Conectado para recibir mensajes privados nuevos</string>
+    <string name="im_channel">Mensajes privados</string>
+    <string name="im_channel_desc">Mensajes privados nuevos de otras personas</string>
+    <string name="im_send_failed">No se pudo enviar. Toca para reintentar</string>
+    <string name="im_peer_unavailable">Este usuario no está disponible. No puedes enviarle mensajes ahora</string>
+    <string name="im_conversation_closed">Esta conversación está cerrada</string>
+</resources>

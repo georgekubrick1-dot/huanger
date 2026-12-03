@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="chat_read_aloud_on">읽어주기: 켜짐</string>
+    <string name="chat_read_aloud_off">읽어주기: 꺼짐</string>
+    <string name="chat_history">기록</string>
+    <string name="history_title">기록</string>
+    <string name="history_new_topic">새 대화</string>
+    <string name="history_new_topic_hint">새로 시작: 이전 대화 내용은 빼고, 메모리·스킬·도구는 그대로 사용합니다</string>
+    <string name="history_empty">아직 주제가 없습니다</string>
+    <string name="history_topics_count">주제 %1$d개</string>
+    <string name="history_delete_topic">이 주제 삭제</string>
+    <string name="history_delete_topic_title">이 주제를 삭제할까요?</string>
+    <string name="history_delete_topic_body">“%1$s”의 대화가 이 휴대폰에서 삭제됩니다. 채팅의 나머지는 그대로 남습니다.</string>
+    <string name="history_select">선택</string>
+    <string name="history_select_all">전체 선택</string>
+    <string name="history_select_none">선택 해제</string>
+    <string name="history_selected">%1$d개 선택됨</string>
+    <string name="history_delete_selected">삭제 (%1$d)</string>
+    <string name="history_select_running">작업 진행 중이에요. 먼저 멈춰 주세요</string>
+    <string name="history_search_hint">대화 검색</string>
+    <string name="history_search_results">검색 결과</string>
+    <string name="history_search_empty">“%1$s”에 해당하는 대화가 없습니다</string>
+    <string name="history_search_empty_hint">제목과 대화에 표시된 메시지만 검색합니다</string>
+    <string name="history_searching">검색 중…</string>
+    <string name="history_search_clear">검색 지우기</string>
+    <string name="history_search_truncated">처음 %1$d개 결과만 표시합니다</string>
+</resources>

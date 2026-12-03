@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 0.6.17 生成安排时申请安排提醒的悬浮(横幅)通知 -->
+<resources>
+    <string name="channel_agenda">日程提醒</string>
+    <string name="notif_agenda_when">日程到點時</string>
+    <string name="agenda_headsup_title">讓日程提醒彈出來</string>
+    <string name="agenda_headsup_body">日程到點時在螢幕頂部彈出提醒，不會錯過。</string>
+    <string name="agenda_headsup_hint_permission">點「去開啟」，再允許閒晃傳送通知。</string>
+    <string name="agenda_headsup_hint_app">點「去開啟」，開啟閒晃的「允許通知」。</string>
+    <string name="agenda_headsup_hint_channel">點「去開啟」，開啟「%2$s」的「%1$s」。</string>
+    <string name="agenda_headsup_hint_brand">點「去開啟」，在閒晃的通知設定裡開啟「%1$s」。</string>
+    <string name="agenda_headsup_go">去開啟</string>
+    <string name="agenda_headsup_later">以後再說</string>
+    <string name="headsup_switch_xiaomi">懸浮通知</string>
+    <string name="headsup_switch_huawei">橫幅通知</string>
+    <string name="headsup_switch_oppo">橫幅通知</string>
+    <string name="headsup_switch_vivo">懸浮通知</string>
+    <string name="headsup_switch_samsung">彈出式通知</string>
+    <string name="headsup_switch_other">在螢幕上彈出</string>
+</resources>

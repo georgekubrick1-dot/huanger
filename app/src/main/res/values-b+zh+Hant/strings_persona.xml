@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="chat_read_aloud">朗讀</string>
+    <string name="chat_read_aloud_stop">停止朗讀</string>
+    <string name="chat_read_aloud_failed">無法朗讀：這台手機沒有可用的語音引擎</string>
+    <string name="chat_read_aloud_empty">沒有可朗讀的文字</string>
+    <string name="persona_title">人格與朗讀</string>
+    <string name="persona_settings_sub">晃兒跟你說話的風格、朗讀回覆</string>
+    <string name="persona_new_chats">新對話使用</string>
+    <string name="persona_default_name">晃兒（預設）</string>
+    <string name="persona_default_desc">平時的晃兒</string>
+    <string name="persona_warm">溫柔</string>
+    <string name="persona_warm_desc">溫和、多鼓勵</string>
+    <string name="persona_brief">簡潔</string>
+    <string name="persona_brief_desc">直接說結果，不寒暄</string>
+    <string name="persona_playful">活潑</string>
+    <string name="persona_playful_desc">輕鬆，偶爾開個小玩笑</string>
+    <string name="persona_formal">正式</string>
+    <string name="persona_formal_desc">禮貌、正式</string>
+    <string name="persona_custom">我的人格</string>
+    <string name="persona_add">新建人格</string>
+    <string name="persona_edit">編輯人格</string>
+    <string name="persona_name_hint">名字</string>
+    <string name="persona_prompt_hint">希望晃兒怎麼跟你說話？比如：叫我老闆，回覆短一點</string>
+    <string name="persona_save">儲存</string>
+    <string name="persona_delete">刪除</string>
+    <string name="persona_safety_note">人格只改語氣和對你的稱呼，不會改變安全規則、確認步驟和晃兒能做的事。</string>
+    <string name="persona_read_section">朗讀</string>
+    <string name="persona_auto_read">自動朗讀回覆</string>
+    <string name="persona_auto_read_sub">用手機內建的語音引擎，不上傳</string>
+    <string name="persona_for_chat">這個對話的人格</string>
+    <string name="persona_chat_applied">已換人格，從下一句開始生效</string>
+    <string name="persona_invalid">請填寫名字和說明（最多 %1$d 個字）</string>
+    <string name="persona_deleted">已刪除的人格（按預設）</string>
+</resources>

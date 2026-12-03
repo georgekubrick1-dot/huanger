@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- 奖励弹窗(0.6.16):注册送会员到账提醒 + 会员升级,共用 RewardDialog 外观 -->
+    <string name="signup_welcome_eyebrow">웰컴 선물이 도착했어요</string>
+    <string name="signup_welcome_title">환영해요</string>
+    <string name="signup_welcome_name_lite">라이트 멤버십 %1$d일을 드렸어요</string>
+    <string name="signup_welcome_name_member">멤버십 %1$d일을 드렸어요</string>
+    <string name="signup_welcome_until">%1$s까지 유효</string>
+    <string name="signup_welcome_hint">멤버십 혜택과 월간 포인트를 바로 쓸 수 있어요</string>
+    <string name="signup_welcome_ok">확인</string>
+    <string name="signup_welcome_benefits">멤버십 혜택 보기</string>
+    <string name="signup_welcome_card_tier_lite">라이트</string>
+    <string name="signup_welcome_card_days">%1$d일</string>
+    <string name="levelup_eyebrow">새로운 마일스톤 달성</string>
+    <string name="levelup_title">레벨 업!</string>
+    <string name="levelup_name">%1$s L%2$d</string>
+    <string name="levelup_desc">당신이 걸어온 길이 누군가의 방향이 되고 있어요</string>
+    <string name="levelup_also">함께 레벨 업: %1$s</string>
+    <string name="levelup_total">전체 레벨</string>
+    <string name="levelup_ok">좋아요</string>
+    <string name="levelup_open">보러 가기</string>
+    <string name="levelup_separator">", "</string>
+</resources>

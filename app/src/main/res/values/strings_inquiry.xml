@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 0.7.2.7 询问卡、首次用到手机操作时的询问卡、应用访问授权决策卡 -->
+<resources>
+    <string name="inquiry_kind">Ask</string>
+    <string name="inquiry_done">Replied</string>
+    <string name="phone_ask_title">To operate phone apps for you, Huanger needs phone control turned on</string>
+    <string name="phone_ask_a11y">Accessibility: lets Huanger read the screen and tap or type in apps on its own virtual screen.</string>
+    <string name="phone_ask_adb">Wireless debugging (ADB): starts Huanger\'s built-in helper so apps can open on that virtual screen.</string>
+    <string name="phone_ask_wifi">Wireless debugging needs a Wi-Fi connection while you set it up. That\'s an Android system rule, not an upload of your data, and you don\'t need to stay connected afterwards.</string>
+    <string name="phone_ask_safety">Safety center protects you in four ways:</string>
+    <string name="phone_ask_open">Turn on phone control</string>
+    <string name="phone_ask_skip">Not this time</string>
+    <string name="phone_ask_skipped">The user chose not to turn on phone control this time.</string>
+    <string name="appaccess_ask_new">Huanger hasn\'t been given access to “%1$s” yet, so it can\'t read or operate it. Allow it?</string>
+    <string name="appaccess_ask_allow_one">Allow this app</string>
+    <string name="appaccess_ask_allow_all">Allow all apps</string>
+    <string name="appaccess_ask_cancel">Cancel</string>
+    <string name="appaccess_default_deny">New apps need my OK first</string>
+    <string name="appaccess_default_deny_sub">Apps you haven\'t allowed are off by default; Huanger asks before using one.</string>
+</resources>

@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 录制路书(docs/dev/route-recording.md) -->
+<resources>
+    <string name="rb_recorded_share">Поделиться</string>
+    <string name="rb_done_recorded">Записанный маршрут опубликован</string>
+    <string name="rec_entry">Записать маршрутную книгу</string>
+    <string name="rec_entry_note">Покажите один раз сами, чтобы создать маршрутную книгу</string>
+    <string name="rec_entry_go">Записать</string>
+    <string name="rec_none">Нигде</string>
+    <string name="rec_edit">Изменить</string>
+    <string name="rec_start">Начать запись</string>
+    <string name="rec_notice_busy">Выполняется задача. Запишите после её завершения</string>
+    <string name="rec_kickoff">Хочу использовать «Запись маршрута» в Xianhuang: один раз показать задачу вручную на втором экране и сделать маршрут</string>
+    <string name="rec_confirm_card">Подтвердите, что записать:\nПриложение: %1$s\nЦель: %2$s\nГотово, когда: %3$s\nОстановиться для подтверждения: %4$s\nПриложение откроется на втором экране Xianhuang, и вы будете управлять им сами. Введённый текст, пароли и коды не сохраняются. Когда закончите, нажмите «Запись готова» в левом верхнем углу, чтобы завершить запись.</string>
+    <string name="rec_confirm_card_foreground">Подтвердите, что записать:\nПриложение: %1$s\nЦель: %2$s\nГотово, когда: %3$s\nОстановиться для подтверждения: %4$s\nПриложение откроется на экране телефона, и вы будете управлять им сами. Введённый текст, пароли и коды не сохраняются. Когда закончите, нажмите «Запись готова» в левом верхнем углу, чтобы завершить запись.</string>
+    <string name="rec_offer_title">Запись готова. Поделиться как маршрутом?</string>
+    <string name="rec_save_skill">Сохранить точки подтверждения как мой навык</string>
+    <string name="rec_save_skill_note">Черновик навыка попадёт в «Ожидают»; он используется только после вашего одобрения</string>
+    <string name="rec_save_skill_done">Добавлено в «Ожидают» на странице навыков; используется только после вашего одобрения</string>
+    <string name="rec_too_short_title">Продолжить запись?</string>
+    <string name="rec_too_short_body">Записано шагов: %1$d, а для маршрута нужно не меньше %2$d. Если закончить сейчас, маршрут не будет создан. Запись — это ваш собственный показ, а не передача управления Huanger.</string>
+    <string name="rec_too_short_keep">Продолжить</string>
+    <string name="rec_too_short_finish">Всё равно закончить</string>
+</resources>

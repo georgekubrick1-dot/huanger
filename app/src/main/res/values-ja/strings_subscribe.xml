@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- 0.6.17 账号与会员页：邀请码区域（去使用、达人已邀/额度）与「订阅和购买点数」合并模块、升级折算预览 -->
+    <string name="invite_label">招待コード</string>
+    <string name="invite_use">使う</string>
+    <string name="invite_used">使用済み</string>
+    <string name="invite_full">上限に達しました</string>
+    <string name="invite_copied">招待コードとダウンロードリンクをコピーしました。友だちに貼り付けて送れます</string>
+    <string name="invite_share_text">Xianhuang を使っています。招待コード %1$s、ダウンロード：%2$s</string>
+    <string name="invite_footer">各コードは1回だけ使えます。友だちが登録すると「使用済み」になります。</string>
+    <string name="invite_daily">本日の使用 %1$d / %2$d。北京時間 0 時に回復します</string>
+    <string name="invite_footer_kol">クリエイターコードは複数人が使えます。数字は招待人数/上限です。</string>
+    <string name="sub_label">サブスクとポイント購入</string>
+    <string name="sub_free">無料プラン</string>
+    <string name="sub_until">%1$s まで有効</string>
+    <string name="sub_plans">メンバー</string>
+    <string name="sub_points">ポイントパック</string>
+    <string name="sub_per_month">月 ¥%1$s</string>
+    <string name="sub_price">¥%1$s</string>
+    <string name="sub_open">申し込む</string>
+    <string name="sub_renew">更新</string>
+    <string name="sub_upgrade">アップグレード</string>
+    <string name="sub_downgrade">予約</string>
+    <string name="sub_current">現在</string>
+    <string name="sub_buy">購入</string>
+    <string name="sub_rules">各プランは30日間で、メンバーポイントは期間終了で失効します。同じプランは延長されます。アップグレードはすぐ有効になり、現在のプランの残り日数（翌日から、北京時間）が差し引かれ、残りは終了します。下位プランは現在の期間の後に始まります。返金はできません。</string>
+    <string name="sub_points_rules">購入したポイントは失効せず、メンバー・週ポイントの後に使われます。</string>
+    <string name="quote_price">プラン価格</string>
+    <string name="quote_credit">残り日数の差し引き</string>
+    <string name="quote_credit_days">残り %1$d 日分</string>
+    <string name="quote_invoiced_short">請求書発行済み・差し引きなし</string>
+    <string name="quote_pay">お支払い</string>
+    <string name="quote_capped">差し引きは上限に達しました。最低支払額は ¥0.01 です。</string>
+    <string name="quote_new_period">新プラン：%1$s〜%2$s</string>
+    <string name="quote_invoiced">この注文は領収書発行済みのため、残り日数は差し引かれません。</string>
+    <string name="quote_line">%1$s・残り %2$d 日</string>
+</resources>

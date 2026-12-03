@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 0.6.17 生成安排时申请安排提醒的悬浮(横幅)通知 -->
+<resources>
+    <string name="channel_agenda">Напоминания о планах</string>
+    <string name="notif_agenda_when">Когда наступает время запланированного</string>
+    <string name="agenda_headsup_title">Пусть напоминания о планах всплывают</string>
+    <string name="agenda_headsup_body">Когда наступает время запланированного, напоминание всплывает вверху экрана, и вы его не пропустите.</string>
+    <string name="agenda_headsup_hint_permission">Нажмите «Включить» и разрешите Xianhuang отправлять уведомления.</string>
+    <string name="agenda_headsup_hint_app">Нажмите «Включить» и включите «Разрешить уведомления» для Xianhuang.</string>
+    <string name="agenda_headsup_hint_channel">Нажмите «Включить» и включите «%1$s» для «%2$s».</string>
+    <string name="agenda_headsup_hint_brand">Нажмите «Включить» и включите «%1$s» в настройках уведомлений Xianhuang.</string>
+    <string name="agenda_headsup_go">Включить</string>
+    <string name="agenda_headsup_later">Не сейчас</string>
+    <string name="headsup_switch_xiaomi">Плавающие уведомления</string>
+    <string name="headsup_switch_huawei">Баннеры</string>
+    <string name="headsup_switch_oppo">Баннерные уведомления</string>
+    <string name="headsup_switch_vivo">Плавающие уведомления</string>
+    <string name="headsup_switch_samsung">Всплывающие уведомления</string>
+    <string name="headsup_switch_other">Показывать поверх экрана</string>
+</resources>

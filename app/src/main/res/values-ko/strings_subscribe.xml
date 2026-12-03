@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- 0.6.17 账号与会员页：邀请码区域（去使用、达人已邀/额度）与「订阅和购买点数」合并模块、升级折算预览 -->
+    <string name="invite_label">내 초대 코드</string>
+    <string name="invite_use">사용하기</string>
+    <string name="invite_used">사용됨</string>
+    <string name="invite_full">정원 마감</string>
+    <string name="invite_copied">초대 코드와 다운로드 링크를 복사했어요. 친구에게 붙여넣어 보내세요</string>
+    <string name="invite_share_text">Xianhuang을 쓰고 있어요. 초대 코드 %1$s, 다운로드: %2$s</string>
+    <string name="invite_footer">코드는 한 번만 쓸 수 있어요. 친구가 가입하면 사용됨으로 표시돼요.</string>
+    <string name="invite_daily">오늘 사용 %1$d / %2$d. 베이징 시간 0시에 초기화돼요.</string>
+    <string name="invite_footer_kol">크리에이터 코드는 여러 명이 쓸 수 있어요. 숫자는 초대 인원/한도예요.</string>
+    <string name="sub_label">구독 및 포인트 구매</string>
+    <string name="sub_free">무료 사용자</string>
+    <string name="sub_until">%1$s까지 유효</string>
+    <string name="sub_plans">멤버십</string>
+    <string name="sub_points">포인트 팩</string>
+    <string name="sub_per_month">월 ¥%1$s</string>
+    <string name="sub_price">¥%1$s</string>
+    <string name="sub_open">가입</string>
+    <string name="sub_renew">갱신</string>
+    <string name="sub_upgrade">업그레이드</string>
+    <string name="sub_downgrade">예약</string>
+    <string name="sub_current">현재</string>
+    <string name="sub_buy">구매</string>
+    <string name="sub_rules">각 플랜은 30일이며 멤버 포인트는 기간이 끝나면 소멸돼요. 같은 플랜은 연장돼요. 업그레이드는 즉시 적용되고, 현재 플랜의 남은 일수(다음 날부터, 베이징 시간)를 차감하며 남은 기간은 종료돼요. 하위 플랜은 현재 기간이 끝난 뒤 시작돼요. 환불은 지원하지 않아요.</string>
+    <string name="sub_points_rules">구매한 포인트는 만료되지 않으며 멤버·주간 포인트 다음에 사용돼요.</string>
+    <string name="quote_price">플랜 가격</string>
+    <string name="quote_credit">남은 기간 차감</string>
+    <string name="quote_credit_days">남은 %1$d일 차감</string>
+    <string name="quote_invoiced_short">세금계산서 발행됨 · 차감 없음</string>
+    <string name="quote_pay">결제 금액</string>
+    <string name="quote_capped">차감 한도에 도달했어요. 최소 결제 금액은 ¥0.01이에요.</string>
+    <string name="quote_new_period">새 플랜: %1$s ~ %2$s</string>
+    <string name="quote_invoiced">이 주문은 영수증이 발행되어 남은 일수는 차감되지 않아요.</string>
+    <string name="quote_line">%1$s · %2$d일 남음</string>
+</resources>

@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="phone_local_tcp_title">有効化済みのローカル ADB ポートに接続</string>
+    <string name="phone_local_tcp_body">別のデバイスでこのスマートフォンの ADB TCP を有効化した場合にのみ使用します。そのポートを入力し、スマートフォンのデバッグ許可画面でこのアプリの鍵を許可してください。接続先はこのスマートフォンのみで、リモートアドレスは指定できません。従来の ADB は暗号化されません。信頼できるネットワークで使用し、終了後は無効にしてください。再起動後は再度有効化が必要な場合があります。</string>
+    <string name="phone_local_tcp_note">選択したローカル TCP ポートに再接続します。再起動後にポートが閉じた場合は、外部から再度有効化してください。Android 10 でも副画面にアプリを表示できますが、画面をまたぐユーザー補助ウィンドウには Android 11 が必要なため、このビルドでは副画面を安全に自動操作できません。チャット、ウェブ、サンドボックスは引き続き使えます。</string>
+    <string name="phone_local_tcp_port">有効化済みのローカル TCP ポート</string>
+    <string name="phone_local_tcp_connect">ローカルポートに接続</string>
+    <string name="phone_local_tcp_rejected">ポートが有効で、USB デバッグがオンになっており、このアプリのデバッグ鍵が許可されていることを確認してから、ここで再試行してください。ワイヤレスペア設定コードは不要です。</string>
+    <string name="phone_local_tcp_ready">ローカルヘルパーに接続済み</string>
+    <string name="phone_local_tcp_use_wireless">ローカル接続を消去してワイヤレスペア設定を使う</string>
+    <string name="phone_local_tcp_disconnect">ローカル接続を削除</string>
+    <string name="phone_local_tcp_disconnect_body">ヘルパーを停止し、このアプリが保存したポートとデバッグ鍵を削除します。システムの ADB TCP ポートは閉じません。終了後は別途デバッグを無効にしてください。</string>
+</resources>

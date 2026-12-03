@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- 先问用户关卡(ADR 0030):系统权限框的允许、系统开关、删提醒的决策卡和设置页「以后都允许的事」 -->
+    <string name="askfirst_once">今回だけ許可</string>
+    <string name="askfirst_deny">許可しない</string>
+    <string name="askfirst_always_permission">晃児にスマート許可を任せる</string>
+    <string name="askfirst_always_toggle">今後は%1$sのスイッチをHuangerが切り替えてよい</string>
+    <string name="askfirst_always_delete">今後はHuangerがリマインダーを削除してよい</string>
+    <string name="askfirst_title_permission">%1$sに%2$sの使用を許可しますか？</string>
+    <string name="askfirst_title_toggle">システムのスイッチ「%1$s」を切り替えますか？</string>
+    <string name="askfirst_title_delete">これらのリマインダーを削除しますか？</string>
+    <string name="askfirst_detail_permission">Huangerは次にシステムの権限ダイアログで許可をタップします。アプリ：%1$s、権限：%2$s。この種類は初回に確認します。</string>
+    <string name="askfirst_detail_toggle">Huangerは次にシステムのスイッチ「%1$s」（%2$s）を切り替えます。端末の設定が実際に変わります。</string>
+    <string name="askfirst_detail_delete">削除するもの：\n%1$s</string>
+    <string name="askfirst_detail_delete_unknown">Huangerは次にリマインダー・アラーム・予定を削除します。削除すると通知されなくなります。</string>
+    <string name="askfirst_app_unknown">このアプリ</string>
+    <string name="askfirst_where_qs">クイック設定</string>
+    <string name="askfirst_where_settings">設定</string>
+    <string name="askfirst_where_command">システムコマンド</string>
+    <string name="askfirst_note">この種類だけ確認します。「今後も許可」「晃児にスマート許可を任せる」は 安全センター › アプリの権限 でオフにできます。</string>
+    <string name="askfirst_cat_location">位置情報</string>
+    <string name="askfirst_cat_camera">カメラ</string>
+    <string name="askfirst_cat_microphone">マイク</string>
+    <string name="askfirst_cat_contacts">連絡先</string>
+    <string name="askfirst_cat_photos">写真とファイル</string>
+    <string name="askfirst_cat_notifications">通知</string>
+    <string name="askfirst_cat_phone">電話</string>
+    <string name="askfirst_cat_sms">SMS</string>
+    <string name="askfirst_cat_calendar">カレンダー</string>
+    <string name="askfirst_cat_nearby">付近のデバイス</string>
+    <string name="askfirst_cat_any">その他</string>
+    <string name="askfirst_cat_bluetooth">Bluetooth</string>
+    <string name="askfirst_cat_wifi">Wi-Fi</string>
+    <string name="askfirst_cat_nfc">NFC</string>
+    <string name="askfirst_cat_airplane">機内モード</string>
+    <string name="askfirst_cat_mobile_data">モバイルデータ</string>
+    <string name="askfirst_cat_hotspot">テザリング</string>
+    <string name="askfirst_cat_accessibility">ユーザー補助</string>
+    <string name="askfirst_cat_overlay">他のアプリの上に重ねて表示</string>
+    <string name="askfirst_cat_default_app">デフォルトのアプリ</string>
+    <string name="askfirst_cat_install_unknown">不明なアプリのインストール</string>
+    <string name="askfirst_cat_battery">バッテリーとバックグラウンド</string>
+    <string name="askfirst_cat_developer">開発者向けオプション</string>
+    <string name="askfirst_cat_permission">アプリの権限</string>
+    <string name="askfirst_cat_delete_reminder">リマインダー・アラーム・予定の削除</string>
+    <string name="askfirst_kind_permission">%1$sの権限を許可</string>
+    <string name="askfirst_kind_toggle">%1$sのスイッチを切り替え</string>
+    <string name="askfirst_settings_sub">確認不要にしたシステム権限・スイッチ・リマインダー削除</string>
+    <string name="askfirst_settings_intro">Huangerはシステム権限の許可、システムスイッチの切り替え、リマインダーの削除を初めて行う前に確認します。「今後は許可」を選んだ種類がここに表示され、この端末に保存されます(クラウド同期をオンにするとエンドツーエンド暗号化で同期)。取り消すと次回また確認します。</string>
+    <string name="askfirst_settings_empty">まだありません。毎回確認します。</string>
+    <string name="askfirst_settings_revoke">取り消す</string>
+    <string name="askfirst_settings_revoke_all">すべて取り消す</string>
+    <string name="askfirst_settings_since">%1$s から確認なし</string>
+    <!-- 进入结算(ADR 0032):只进确认订单 / 付款页,付款仍由用户本人完成 -->
+    <string name="askfirst_cat_checkout">会計／支払いページへ進む（支払いはあなた自身）</string>
+    <!-- 付款先问(0.6.18.1 XIAN-438):提交订单、确认付款、免密 / 先用后付 -->
+    <string name="askfirst_title_payment">%1$sで「%2$s」しますか？</string>
+    <string name="askfirst_detail_payment">押すとすぐに引き落とされる場合があります（パスワード不要の支払い・後払い）。毎回あなたの許可があってからHuangerが押します。</string>
+    <string name="askfirst_detail_payment_reorder">前回の注文の再購入ですが、今回の仕様が前回と一致しません（または前回の仕様を読み取れません）。確認してから許可してください：</string>
+    <!-- 发验证码先问(0.7.0.1 g2-B1):登录页上的号码不是用户这次给的 -->
+    <string name="askfirst_title_send_code">%1$sで「%2$s」しますか？</string>
+    <string name="askfirst_detail_send_code">このログイン画面の番号は、今回あなたがHuangerに伝えた番号ではありません。押すとこの番号に認証コードのSMSが送られ、取り消せません。あなたの番号で、Huangerにログインしてほしい場合だけ許可してください。</string>
+    <string name="askfirst_title_login">%1$sで「%2$s」しますか？</string>
+    <string name="askfirst_detail_login">この操作は%1$sのアカウントにログインするか、利用規約とプライバシーポリシーにあなたの代わりに同意します（ワンタップ・本機番号ログインはこの端末の番号をそのまま使います）。許可されるまでHuangerは押しません。許可すると、今回のタスクではこのアプリのログインを最後まで進められます。</string>
+    <string name="askfirst_title_data_grant">%1$sの許可ダイアログで「%2$s」をタップしますか？</string>
+    <string name="askfirst_detail_data_grant">この操作は、%1$sがあなたのデータ（注文、電話番号、位置情報など）を別のサービスに渡すこと、またはプッシュ通知を有効にすることに、あなたの代わりに同意します。許可するまでHuangerはタップしません。毎回確認します。</string>
+    <string name="askfirst_detail_payment_repeat">今回はすでに1回支払っています（%1$s）。もう1回支払いますか？</string>
+    <string name="askfirst_detail_payment_repeat_unknown">今回はすでに1回支払っています。もう1回支払いますか？</string>
+</resources>

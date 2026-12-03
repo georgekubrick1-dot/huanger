@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="phone_local_tcp_title">الاتصال بمنفذ ADB محلي مفعّل</string>
+    <string name="phone_local_tcp_body">استخدم هذا فقط بعد تفعيل ADB TCP على هذا الهاتف بواسطة جهاز آخر. أدخل المنفذ، ثم اسمح بمفتاح تصحيح الأخطاء لهذا التطبيق في نافذة التفويض على الهاتف. يتم الاتصال بهذا الهاتف فقط، ولا تُقبل عناوين بعيدة. اتصال ADB التقليدي غير مشفّر: استخدم شبكة موثوقة وعطّله عند الانتهاء. قد تحتاج إلى تفعيله مجددًا بعد إعادة التشغيل.</string>
+    <string name="phone_local_tcp_note">يعيد التطبيق الاتصال بمنفذ TCP المحلي المحدد. إذا أُغلق بعد إعادة التشغيل، فعّله مجددًا من الخارج. يمكن لـ Android 10 عرض التطبيقات على شاشة ثانوية، لكن هذا الإصدار لا يستطيع أتمتة تشغيلها بأمان لأن نوافذ تسهيل الاستخدام عبر الشاشات تتطلب Android 11. تظل الدردشة والويب وبيئة العزل متاحة.</string>
+    <string name="phone_local_tcp_port">منفذ TCP المحلي المفعّل</string>
+    <string name="phone_local_tcp_connect">الاتصال بالمنفذ المحلي</string>
+    <string name="phone_local_tcp_rejected">تأكد من أن المنفذ لا يزال مفعّلًا، وأن تصحيح أخطاء USB مفعّل، وأن مفتاح هذا التطبيق مسموح به. ثم أعد المحاولة هنا. لا تحتاج إلى رمز اقتران لاسلكي.</string>
+    <string name="phone_local_tcp_ready">المساعد المحلي متصل</string>
+    <string name="phone_local_tcp_use_wireless">مسح الاتصال المحلي واستخدام الاقتران اللاسلكي</string>
+    <string name="phone_local_tcp_disconnect">نسيان الاتصال المحلي</string>
+    <string name="phone_local_tcp_disconnect_body">يوقف المساعد ويحذف المنفذ ومفتاح تصحيح الأخطاء المحفوظين لهذا التطبيق. لا يؤدي ذلك إلى إغلاق منفذ ADB TCP في النظام؛ عطّل تصحيح الأخطاء بشكل منفصل عند الانتهاء.</string>
+</resources>

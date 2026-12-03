@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Opt-in target debug overlay, selected only by -PagendaFixtureInstrumentation.
+     Boot/update broadcasts must not instantiate production phone services in the plain-Application fixture. -->
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools">
+    <application>
+        <receiver
+            android:name="ai.xianhuang.agent.setup.BootRestoreReceiver"
+            android:enabled="false"
+            tools:replace="android:enabled" />
+    </application>
+</manifest>

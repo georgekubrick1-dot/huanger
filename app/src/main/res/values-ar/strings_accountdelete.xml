@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- 注销最终确认里的权益作废提醒(0.6.17,后端 ADR 0054);拼法见 AccountDeleteCopy -->
+    <string name="account_delete_final_title">حذف الحساب؟</string>
+    <string name="account_delete_checking">جارٍ التحقق من عضويتك ونقاطك…</string>
+    <string name="account_delete_generic">بعد الحذف، ستُلغى عضويتك وجميع نقاطك وهدية المستخدم الجديد ولا يمكن استعادتها. لن تُسترد الطلبات المدفوعة.</string>
+    <string name="account_delete_item_member">%1$s (متبقٍ %2$d يومًا)</string>
+    <string name="account_delete_member_fallback">العضوية</string>
+    <string name="account_delete_item_points">جميع النقاط البالغة %1$s</string>
+    <string name="account_delete_item_gift">هدية المستخدم الجديد</string>
+    <string name="account_delete_separator">"، "</string>
+    <string name="account_delete_forfeit_one">بعد الحذف، ستُلغى %1$s ولا يمكن استعادتها.</string>
+    <string name="account_delete_forfeit_many">بعد الحذف، ستُلغى كلها: %1$s، ولا يمكن استعادتها.</string>
+    <string name="account_delete_purchased">منها %1$s نقطة مشتراة.</string>
+    <string name="account_delete_no_refund">لن تُسترد الطلبات المدفوعة.</string>
+    <string name="account_delete_nothing">ليست لديك عضوية أو نقاط حاليًا، لذلك لن يُلغى شيء.</string>
+    <string name="account_delete_rejoin">التسجيل مجددًا بنفس رقم الهاتف لن يمنحك هدية المستخدم الجديد مرة أخرى.</string>
+    <string name="account_delete_final_tail">سيُحذف حسابك وبياناتك السحابية نهائيًا بعد 7 أيام.</string>
+    <string name="account_delete_confirm_forfeit">التخلي عن المزايا والحذف</string>
+    <string name="account_delete_confirm">حذف الحساب</string>
+</resources>

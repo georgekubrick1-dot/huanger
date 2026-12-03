@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="picker_today">今日</string>
+    <string name="picker_tomorrow">明日</string>
+    <string name="picker_month_day">%1$d月%2$d日</string>
+    <string name="picker_year_month_day">%1$d年%2$d月%3$d日</string>
+    <string name="picker_answer">%1$s（%2$s）%3$s</string>
+    <string name="picker_confirm">OK</string>
+    <string name="picker_pick_time">時間を選ぶ</string>
+    <string name="picker_title">時間を選ぶ</string>
+    <string name="picker_date">日付</string>
+    <string name="picker_hour">時</string>
+    <string name="picker_minute">分</string>
+</resources>

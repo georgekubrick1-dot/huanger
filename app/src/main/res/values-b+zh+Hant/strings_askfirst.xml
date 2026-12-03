@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- 先问用户关卡(ADR 0030):系统权限框的允许、系统开关、删提醒的决策卡和设置页「以后都允许的事」 -->
+    <string name="askfirst_once">允許這一次</string>
+    <string name="askfirst_deny">不允許</string>
+    <string name="askfirst_always_permission">允許晃兒智慧授權</string>
+    <string name="askfirst_always_toggle">以後都允許晃兒撥%1$s開關</string>
+    <string name="askfirst_always_delete">以後都允許晃兒刪提醒</string>
+    <string name="askfirst_title_permission">要讓晃兒替你允許%1$s使用%2$s嗎？</string>
+    <string name="askfirst_title_toggle">要撥系統開關「%1$s」嗎？</string>
+    <string name="askfirst_title_delete">要刪掉這些提醒嗎？</string>
+    <string name="askfirst_detail_permission">晃兒下一步要在系統授權框裡點允許。授權對象是%1$s，不是閒晃本身；閒晃自己需要權限時，系統會另外彈出寫著「閒晃」的授權框。App：%1$s；權限：%2$s。第一次遇到這類授權會先問你。</string>
+    <string name="askfirst_detail_toggle">晃兒下一步要撥系統開關「%1$s」（%2$s）。這會真的改你手機的設定。</string>
+    <string name="askfirst_detail_delete">要刪的：\n%1$s</string>
+    <string name="askfirst_detail_delete_unknown">晃兒下一步要刪除提醒、鬧鐘或安排，刪了就不會再提醒。</string>
+    <string name="askfirst_app_unknown">這個 App</string>
+    <string name="askfirst_where_qs">快速設定</string>
+    <string name="askfirst_where_settings">系統設定</string>
+    <string name="askfirst_where_command">系統命令</string>
+    <string name="askfirst_note">只問這一類。「以後都允許」「允許晃兒智慧授權」可在 安全中心 › 應用權限 關掉。</string>
+    <string name="askfirst_cat_location">定位</string>
+    <string name="askfirst_cat_camera">相機</string>
+    <string name="askfirst_cat_microphone">麥克風</string>
+    <string name="askfirst_cat_contacts">通訊錄</string>
+    <string name="askfirst_cat_photos">照片和檔案</string>
+    <string name="askfirst_cat_notifications">通知</string>
+    <string name="askfirst_cat_phone">電話</string>
+    <string name="askfirst_cat_sms">簡訊</string>
+    <string name="askfirst_cat_calendar">日曆</string>
+    <string name="askfirst_cat_nearby">附近的裝置</string>
+    <string name="askfirst_cat_any">其他</string>
+    <string name="askfirst_cat_bluetooth">藍牙</string>
+    <string name="askfirst_cat_wifi">WLAN</string>
+    <string name="askfirst_cat_nfc">NFC</string>
+    <string name="askfirst_cat_airplane">飛航模式</string>
+    <string name="askfirst_cat_mobile_data">行動數據</string>
+    <string name="askfirst_cat_hotspot">熱點</string>
+    <string name="askfirst_cat_accessibility">無障礙</string>
+    <string name="askfirst_cat_overlay">懸浮窗</string>
+    <string name="askfirst_cat_default_app">預設應用程式</string>
+    <string name="askfirst_cat_install_unknown">安裝不明應用程式</string>
+    <string name="askfirst_cat_battery">電池與背景</string>
+    <string name="askfirst_cat_developer">開發人員選項</string>
+    <string name="askfirst_cat_permission">應用程式權限</string>
+    <string name="askfirst_cat_delete_reminder">刪提醒、鬧鐘和安排</string>
+    <string name="askfirst_kind_permission">替我點%1$s權限</string>
+    <string name="askfirst_kind_toggle">撥%1$s開關</string>
+    <string name="askfirst_settings_sub">系統授權、系統開關和刪提醒裡不用再問你的</string>
+    <string name="askfirst_settings_intro">晃兒第一次在系統授權框裡點允許、撥系統開關或刪提醒前都會先問你。幫你下單時，付款頁之前的步驟晃兒自己做完，付款由你本人完成。選過「以後都允許」的類別列在這裡，只存在這台手機上（開了雲端同步會隨同步加密上雲）；撤銷後下次又會先問。</string>
+    <string name="askfirst_settings_empty">還沒有。晃兒每次都會先問你。</string>
+    <string name="askfirst_settings_revoke">撤銷</string>
+    <string name="askfirst_settings_revoke_all">全部撤銷</string>
+    <string name="askfirst_settings_since">%1$s 起不再問</string>
+    <!-- 进入结算(ADR 0032):只进确认订单 / 付款页,付款仍由用户本人完成 -->
+    <string name="askfirst_cat_checkout">進入結算（舊設定，現在已不再詢問）</string>
+    <!-- 付款先问(0.6.18.1 XIAN-438):提交订单、确认付款、免密 / 先用后付 -->
+    <string name="askfirst_title_payment">要在%1$s「%2$s」嗎？</string>
+    <string name="askfirst_detail_payment">點下去可能直接扣款（免密支付、先用後付不會再出付款頁）。每一筆都要你允許了，晃兒才點。</string>
+    <string name="askfirst_detail_payment_reorder">這是再買上次那一單，但這次的規格和上次對不上（或沒讀到上次的規格），請核對後再允許：</string>
+    <!-- 发验证码先问(0.7.0.1 g2-B1):登录页上的号码不是用户这次给的 -->
+    <string name="askfirst_title_send_code">要在%1$s「%2$s」嗎？</string>
+    <string name="askfirst_detail_send_code">登入頁上的號碼不是你這次告訴晃兒的。點下去會給這個號發簡訊驗證碼，發了收不回。是你自己的號、也想讓晃兒登入，再允許。</string>
+    <string name="askfirst_title_login">要在%1$s「%2$s」嗎？</string>
+    <string name="askfirst_detail_login">這一步會替你登入%1$s的帳號，或替你同意它的使用者協議和隱私政策（一鍵登入、本機號碼登入會直接用這台手機的號碼）。你允許前晃兒不會點。允許後，本次任務裡晃兒可以在這個 App 裡把登入做完。</string>
+    <string name="askfirst_title_data_grant">要在%1$s的授權彈框上點「%2$s」嗎？</string>
+    <string name="askfirst_detail_data_grant">這一步會替你同意%1$s把你的資料（訂單、手機號碼、位置等）交給別的服務，或開通它的訊息推送。你允許前晃兒不會點，每一次都會問你。</string>
+    <string name="askfirst_detail_payment_repeat">這次已經付過一筆 %1$s，確定再付一筆嗎？</string>
+    <string name="askfirst_detail_payment_repeat_unknown">這次已經付過一筆，確定再付一筆嗎？</string>
+</resources>

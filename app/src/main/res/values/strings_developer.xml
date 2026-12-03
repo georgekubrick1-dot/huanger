@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="dev_adaptive">Read elements first, images when needed</string>
+    <string name="dev_adaptive_sub">Skips sending images when the UI tree is enough; adds one when it isn’t</string>
+    <string name="dev_inline">Return screen changes after actions</string>
+    <string name="dev_inline_sub">Glances at the screen after each action, saving a separate read</string>
+    <string name="dev_batch">Do several steps when sure</string>
+    <string name="dev_batch_sub">Does certain steps in one go without stopping to ask the model</string>
+    <string name="dev_deep_links">Open the target page directly</string>
+    <string name="dev_deep_links_sub">Uses links to jump straight to pages inside apps instead of tapping through</string>
+    <string name="dev_light">Easy steps go to the light model</string>
+    <string name="dev_light_sub">The faster light model does easy steps; the main model keeps the hard ones</string>
+    <string name="dev_replay">Repeat what worked last time</string>
+    <string name="dev_replay_sub">Replays saved routes for things done before; hands back to the model if they don’t match</string>
+    <string name="dev_replay_auto">Follow server list</string>
+    <string name="dev_replay_auto_sub">Replay only for apps the server has cleared (default)</string>
+    <string name="dev_replay_on">Replay for all apps</string>
+    <string name="dev_replay_off">Never replay</string>
+    <string name="dev_replay_off_sub">Turn off replay on this phone, even for cleared apps</string>
+    <string name="dev_parallel">Run chats in parallel</string>
+    <string name="dev_parallel_sub">Tasks from different chats each get a virtual screen and run together</string>
+    <string name="dev_compaction">Structured summaries for long tasks</string>
+    <string name="dev_compaction_sub">When many steps need compressing, notes goal, facts, progress and next step</string>
+    <string name="dev_rn_biz">Business pages in React Native</string>
+    <string name="dev_rn_biz_sub">Pages already moved to React Native use the new version; turn off to go back to the old pages</string>
+    <string name="dev_rn_gallery">Business page component gallery</string>
+    <string name="dev_rn_gallery_sub">All shared React Native components in light and dark, for screenshot checks</string>
+    <string name="dev_note">These switches affect how and how fast Xianhuang works. Usually leave them at the defaults.</string>
+    <string name="dev_grounding">Vision grounding verified</string>
+    <string name="dev_grounding_sub">Turn on once vision model %1$s has been tested to locate things accurately; when off, the positions it marks need other evidence before Xianhuang taps them.</string>
+    <string name="dev_speed">Speed</string>
+    <string name="dev_experiments">Experiments</string>
+    <string name="dev_run_log">Run records</string>
+    <string name="dev_decision">Decision model</string>
+    <string name="dev_decision_off">Off</string>
+    <string name="dev_decision_off_sub">Not used; every judgement goes to the large model</string>
+    <string name="dev_decision_shadow">Shadow</string>
+    <string name="dev_decision_shadow_sub">The large model still decides; the decision model is asked alongside and both answers are recorded for comparison</string>
+    <string name="dev_decision_on">On</string>
+    <string name="dev_decision_on_sub">When the decision model is confident its answer is used directly; otherwise the large model decides</string>
+</resources>

@@ -1,0 +1,18 @@
+<resources>
+    <string name="devreport_sending">جارٍ الإرسال…</string>
+    <string name="devreport_already">تم الإبلاغ من هذا الجهاز مسبقًا</string>
+    <string name="devreport_again_sub">هناك تقدّم جديد منذ آخر بلاغ، ويمكنك الإبلاغ مرة أخرى</string>
+    <string name="devreport_success_copied">تم استلام البلاغ ونسخ معرّف المحادثة: %1$s</string>
+    <string name="devreport_success_copy_failed">تم استلام البلاغ لكن تعذّر النسخ. معرّف المحادثة: %1$s</string>
+    <string name="devreport_copy_failed">تعذّر نسخ معرّف المحادثة</string>
+    <string name="devreport_partial">تم رفع السجل ولم يتم تأكيد تسجيل البلاغ. أعد المحاولة يدويًا: %1$s</string>
+    <string name="feedback_received">تم استلام الملاحظات. شكرًا</string>
+    <string name="feedback_failed">تعذّر الإرسال. أعد المحاولة: %1$s</string>
+    <string name="feedback_title">إرسال ملاحظات إلى Xianhuang</string>
+    <string name="feedback_hint">ما المشكلة أو ماذا تريد من Xianhuang أن يفعل؟</string>
+    <string name="feedback_send">إرسال</string>
+    <string name="devreport_again_confirm_title">سبق الإبلاغ عن هذه المحادثة. هل تريد الإبلاغ مرة أخرى؟</string>
+    <string name="devreport_again_confirm_body">سيُرسل كبلاغ جديد بمعرّف جديد، ويبقى البلاغ السابق كما هو. يمكنك إضافة ملاحظة أدناه.</string>
+    <string name="devreport_again_description_hint">أضف ملاحظة (اختياري): ما الذي يجب فحصه هذه المرة</string>
+    <string name="devreport_again_ok">أبلغ مرة أخرى</string>
+</resources>

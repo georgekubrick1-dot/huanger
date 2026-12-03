@@ -1,0 +1,18 @@
+<resources>
+    <string name="devreport_sending">正在提交，请稍候…</string>
+    <string name="devreport_already">本机已上报过此对话</string>
+    <string name="devreport_again_sub">有新进展，可再次上报</string>
+    <string name="devreport_success_copied">上报成功（已接收），已复制当前会话 ID：%1$s</string>
+    <string name="devreport_success_copy_failed">上报成功（已接收），复制失败。当前会话 ID：%1$s</string>
+    <string name="devreport_copy_failed">复制会话 ID 失败</string>
+    <string name="devreport_partial">记录已上传，上报登记未确认；可主动重试补登记：%1$s</string>
+    <string name="feedback_received">反馈已接收，谢谢</string>
+    <string name="feedback_failed">没发出去，请重试：%1$s</string>
+    <string name="feedback_title">给闲晃写反馈</string>
+    <string name="feedback_hint">遇到了什么问题，或者希望闲晃帮你做什么？</string>
+    <string name="feedback_send">发送</string>
+    <string name="devreport_again_confirm_title">这段对话已上报过，要再报一次吗？</string>
+    <string name="devreport_again_confirm_body">会作为新的一条上报，生成新的上报号，之前那条保留不变。可以在下面填补充说明。</string>
+    <string name="devreport_again_description_hint">补充说明（选填）：这次想让开发者看什么</string>
+    <string name="devreport_again_ok">再报一次</string>
+</resources>

@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 录制路书(docs/dev/route-recording.md) -->
+<resources>
+    <string name="rb_recorded_share">مشاركة</string>
+    <string name="rb_done_recorded">تمت مشاركة الدليل المسجَّل</string>
+    <string name="rec_entry">تسجيل كتاب مسار</string>
+    <string name="rec_entry_note">نفّذ المهمة بنفسك مرة لإنشاء كتاب مسار</string>
+    <string name="rec_entry_go">سجّل</string>
+    <string name="rec_none">لا شيء</string>
+    <string name="rec_edit">تعديل</string>
+    <string name="rec_start">ابدأ التسجيل</string>
+    <string name="rec_notice_busy">هناك مهمة قيد التشغيل. سجّل بعد انتهائها</string>
+    <string name="rec_kickoff">أريد استخدام «تسجيل دفتر مسار» في Xianhuang: أعرض المهمة مرة واحدة بيدي على الشاشة الثانية لإنشاء دفتر مسار</string>
+    <string name="rec_confirm_card">تأكيد ما سيُسجَّل:\nالتطبيق: %1$s\nالمطلوب: %2$s\nيكتمل عند: %3$s\nالتوقف للتأكيد عند: %4$s\nسيُفتح التطبيق على الشاشة الثانية في Xianhuang وتشغّله بنفسك هناك. لا يُحفظ ما تكتبه ولا كلمات المرور أو الرموز. عند الانتهاء اضغط «انتهى التسجيل» أعلى اليسار لإنهاء التسجيل.</string>
+    <string name="rec_confirm_card_foreground">تأكيد ما سيُسجَّل:\nالتطبيق: %1$s\nالمطلوب: %2$s\nيكتمل عند: %3$s\nالتوقف للتأكيد عند: %4$s\nسيُفتح التطبيق على شاشة هاتفك وتشغّله بنفسك هناك. لا يُحفظ ما تكتبه ولا كلمات المرور أو الرموز. عند الانتهاء اضغط «انتهى التسجيل» أعلى اليسار لإنهاء التسجيل.</string>
+    <string name="rec_offer_title">انتهى التسجيل. هل تشاركه كدفتر مسار؟</string>
+    <string name="rec_save_skill">احفظ نقاط التأكيد كمهارة خاصة بي</string>
+    <string name="rec_save_skill_note">تُنشأ مسودة مهارة في «قيد الانتظار»؛ لا تُستخدم إلا بعد موافقتك</string>
+    <string name="rec_save_skill_done">أُضيفت إلى «قيد الانتظار» في صفحة المهارات؛ لا تُستخدم إلا بعد موافقتك</string>
+    <string name="rec_too_short_title">هل تتابع التسجيل؟</string>
+    <string name="rec_too_short_body">سُجّلت %1$d خطوات فقط، ويحتاج دليل المسار إلى %2$d خطوات على الأقل. إذا أنهيت الآن فلن يُنشأ. التسجيل يعني أن تعرض المهمة بنفسك، لا أن تسلّمها إلى Huanger.</string>
+    <string name="rec_too_short_keep">تابع التسجيل</string>
+    <string name="rec_too_short_finish">إنهاء على أي حال</string>
+</resources>

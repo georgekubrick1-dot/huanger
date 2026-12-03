@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="phone_local_tcp_title">连接已激活的本机 ADB 端口</string>
+    <string name="phone_local_tcp_body">仅用于已经由其他设备激活本机 ADB TCP 的情况。填写激活时使用的端口，再在手机的调试授权弹窗中允许闲晃的密钥。只连接这台手机，不接受远程地址。经典 ADB 不加密，请使用可信网络，用完关闭；重启后可能需要重新激活。</string>
+    <string name="phone_local_tcp_note">闲晃会重连选定的本机 TCP 端口；若重启后端口关闭，需要从外部重新激活。安卓 10 可以显示副屏 App，但本版本不能安全地自动操作副屏，因为跨屏无障碍窗口需要安卓 11。聊天、网页和沙箱照常可用。</string>
+    <string name="phone_local_tcp_port">已激活的本机 TCP 端口</string>
+    <string name="phone_local_tcp_connect">连接本机端口</string>
+    <string name="phone_local_tcp_rejected">请确认端口仍已激活、USB 调试开着，并允许闲晃的调试密钥，再在这里重试。不需要无线配对码。</string>
+    <string name="phone_local_tcp_ready">本机助手已连接</string>
+    <string name="phone_local_tcp_use_wireless">清除本机连接，改用无线配对</string>
+    <string name="phone_local_tcp_disconnect">忘记本机连接</string>
+    <string name="phone_local_tcp_disconnect_body">停止助手，删除闲晃保存的端口和调试密钥。这不会关闭系统的 ADB TCP 端口；用完请另行关闭调试。</string>
+</resources>

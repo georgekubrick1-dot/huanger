@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- 0.6.17 账号与会员页：邀请码区域（去使用、达人已邀/额度）与「订阅和购买点数」合并模块、升级折算预览 -->
+    <string name="invite_label">My invite codes</string>
+    <string name="invite_use">Use</string>
+    <string name="invite_used">Used</string>
+    <string name="invite_full">Full</string>
+    <string name="invite_copied">Invite code and download link copied. Paste them to a friend.</string>
+    <string name="invite_share_text">I’m using Xianhuang. Invite code %1$s. Download: %2$s</string>
+    <string name="invite_footer">Each code works once. When a friend signs up with it, it shows as used.</string>
+    <string name="invite_daily">Used today: %1$d / %2$d. Resets at midnight (Beijing time).</string>
+    <string name="invite_footer_kol">Creator codes can be used by many people. The numbers show people invited / quota.</string>
+    <string name="sub_label">Subscription and points</string>
+    <string name="sub_free">Free plan</string>
+    <string name="sub_until">Valid until %1$s</string>
+    <string name="sub_plans">Membership</string>
+    <string name="sub_points">Points packs</string>
+    <string name="sub_per_month">¥%1$s/month</string>
+    <string name="sub_price">¥%1$s</string>
+    <string name="sub_open">Get</string>
+    <string name="sub_renew">Renew</string>
+    <string name="sub_upgrade">Upgrade</string>
+    <string name="sub_downgrade">Pre-order</string>
+    <string name="sub_current">Current</string>
+    <string name="sub_buy">Buy</string>
+    <string name="sub_rules">Each plan lasts 30 days and its member points expire with it. Renewing the same plan extends it. Upgrading takes effect now: the days left on your current plan (counted from tomorrow, Beijing time) are credited, and the rest of the old plan ends. A lower plan starts after the current one ends. No refunds.</string>
+    <string name="sub_points_rules">Bought points never expire and are used after member and weekly points.</string>
+    <string name="quote_price">Plan price</string>
+    <string name="quote_credit">Credit for days left</string>
+    <string name="quote_credit_days">%1$d days left, credited</string>
+    <string name="quote_invoiced_short">Invoiced, no credit</string>
+    <string name="quote_pay">To pay</string>
+    <string name="quote_capped">Credit is capped; the minimum payment is ¥0.01.</string>
+    <string name="quote_new_period">New plan: %1$s – %2$s</string>
+    <string name="quote_invoiced">This order has been invoiced; its remaining days are not credited.</string>
+    <string name="quote_line">%1$s · %2$d days left</string>
+    <string name="invite_kol_count" translatable="false">%1$d/%2$d</string>
+</resources>

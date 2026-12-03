@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="realtime_channel">消息连接</string>
+    <string name="realtime_channel_desc">在后台保持连接，新消息才能及时收到</string>
+    <string name="realtime_notif_title">正在接收消息</string>
+    <string name="realtime_notif_body">保持连接以接收新的私聊</string>
+    <string name="im_channel">私聊</string>
+    <string name="im_channel_desc">别人发给你的私聊</string>
+    <string name="im_send_failed">发送失败，点击重试</string>
+    <string name="im_peer_unavailable">对方账号不可用，暂时不能发消息</string>
+    <string name="im_conversation_closed">这个会话已关闭</string>
+</resources>

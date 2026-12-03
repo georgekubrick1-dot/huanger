@@ -1,0 +1,1 @@
+Start a countdown timer in the phone's clock app through the standard Android timer action, without opening its screens; use it instead of the clock app's timer page. Give the length in seconds (10 minutes = 600). The result says which app took it (handledBy). Only if it fails (not_supported), start the timer in the clock app's own screens, and tell the user why.

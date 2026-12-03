@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 录制路书(docs/dev/route-recording.md) -->
+<resources>
+    <string name="rb_recorded_share">Compartir</string>
+    <string name="rb_done_recorded">Guía grabada compartida</string>
+    <string name="rec_entry">Grabar un libro de ruta</string>
+    <string name="rec_entry_note">Hazlo tú una vez para crear un libro de ruta</string>
+    <string name="rec_entry_go">Grabar</string>
+    <string name="rec_none">Ninguno</string>
+    <string name="rec_edit">Cambiar</string>
+    <string name="rec_start">Empezar a grabar</string>
+    <string name="rec_notice_busy">Hay una tarea en curso. Graba cuando termine</string>
+    <string name="rec_kickoff">Quiero usar «Grabar ruta» de Xianhuang: hacer la tarea una vez a mano en la segunda pantalla para crear una ruta</string>
+    <string name="rec_confirm_card">Confirma qué grabar:\nApp: %1$s\nObjetivo: %2$s\nTerminado cuando: %3$s\nParar para confirmar en: %4$s\nLa app se abrirá en la pantalla secundaria de Xianhuang y la usarás tú mismo allí. No se guarda lo que escribas ni contraseñas ni códigos. Al terminar, toca «Terminé de grabar» arriba a la izquierda para acabar la grabación.</string>
+    <string name="rec_confirm_card_foreground">Confirma qué grabar:\nApp: %1$s\nObjetivo: %2$s\nTerminado cuando: %3$s\nParar para confirmar en: %4$s\nLa app se abrirá en la pantalla de tu teléfono y la usarás tú mismo allí. No se guarda lo que escribas ni contraseñas ni códigos. Al terminar, toca «Terminé de grabar» arriba a la izquierda para acabar la grabación.</string>
+    <string name="rec_offer_title">Grabación lista. ¿La compartes como ruta?</string>
+    <string name="rec_save_skill">Guardar los puntos de confirmación como mi habilidad</string>
+    <string name="rec_save_skill_note">Crea un borrador en «Pendientes»; solo se usa si lo aceptas</string>
+    <string name="rec_save_skill_done">Añadida a «Pendientes» en Habilidades; solo se usa si la aceptas</string>
+    <string name="rec_too_short_title">¿Seguir grabando?</string>
+    <string name="rec_too_short_body">Solo se han grabado %1$d pasos; una guía necesita al menos %2$d. Si terminas ahora no se creará. Grabar es mostrarlo tú mismo, no pasárselo a Huanger.</string>
+    <string name="rec_too_short_keep">Seguir grabando</string>
+    <string name="rec_too_short_finish">Terminar igualmente</string>
+</resources>

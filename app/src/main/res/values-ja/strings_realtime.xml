@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="realtime_channel">メッセージ接続</string>
+    <string name="realtime_channel_desc">バックグラウンドでも接続を保ち、新着メッセージを受け取ります</string>
+    <string name="realtime_notif_title">メッセージを受信中</string>
+    <string name="realtime_notif_body">新しい個人メッセージを受け取るため接続しています</string>
+    <string name="im_channel">個人メッセージ</string>
+    <string name="im_channel_desc">ほかの人からの個人メッセージ</string>
+    <string name="im_send_failed">送信できませんでした。タップして再試行</string>
+    <string name="im_peer_unavailable">このユーザーは利用できません。今はメッセージを送れません</string>
+    <string name="im_conversation_closed">この会話は終了しています</string>
+</resources>

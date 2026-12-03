@@ -1,0 +1,18 @@
+<resources>
+    <string name="devreport_sending">送信中…</string>
+    <string name="devreport_already">この端末から報告済みです</string>
+    <string name="devreport_again_sub">前回の報告後に進展があります。再度報告できます</string>
+    <string name="devreport_success_copied">報告を受信しました。会話 ID をコピーしました：%1$s</string>
+    <string name="devreport_success_copy_failed">報告を受信しましたが、コピーに失敗しました。会話 ID：%1$s</string>
+    <string name="devreport_copy_failed">会話 ID をコピーできませんでした</string>
+    <string name="devreport_partial">記録はアップロード済みですが報告登録は未確認です。手動で再試行してください：%1$s</string>
+    <string name="feedback_received">フィードバックを受信しました。ありがとうございます</string>
+    <string name="feedback_failed">送信できませんでした。再試行してください：%1$s</string>
+    <string name="feedback_title">閑晃にフィードバック</string>
+    <string name="feedback_hint">問題や希望する機能を教えてください</string>
+    <string name="feedback_send">送信</string>
+    <string name="devreport_again_confirm_title">この会話はすでに報告済みです。もう一度報告しますか？</string>
+    <string name="devreport_again_confirm_body">新しい報告として送信され、新しい報告 ID が発行されます。以前の報告はそのまま残ります。下に補足を書けます。</string>
+    <string name="devreport_again_description_hint">補足（任意）：今回見てほしい点</string>
+    <string name="devreport_again_ok">もう一度報告</string>
+</resources>

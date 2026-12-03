@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- 0.6.17 账号与会员页：邀请码区域（去使用、达人已邀/额度）与「订阅和购买点数」合并模块、升级折算预览 -->
+    <string name="invite_label">Mis códigos de invitación</string>
+    <string name="invite_use">Usar</string>
+    <string name="invite_used">Usado</string>
+    <string name="invite_full">Completo</string>
+    <string name="invite_copied">Código y enlace de descarga copiados. Pégalos para enviarlos a un amigo.</string>
+    <string name="invite_share_text">Uso Xianhuang. Código de invitación %1$s. Descarga: %2$s</string>
+    <string name="invite_footer">Cada código sirve una vez. Cuando un amigo se registra con él, aparece como usado.</string>
+    <string name="invite_daily">Usados hoy: %1$d / %2$d. Se reinicia a medianoche (hora de Pekín).</string>
+    <string name="invite_footer_kol">Los códigos de creador sirven para varias personas. Los números son invitados / cupo.</string>
+    <string name="sub_label">Suscripción y puntos</string>
+    <string name="sub_free">Plan gratuito</string>
+    <string name="sub_until">Válido hasta %1$s</string>
+    <string name="sub_plans">Membresía</string>
+    <string name="sub_points">Paquetes de puntos</string>
+    <string name="sub_per_month">¥%1$s/mes</string>
+    <string name="sub_price">¥%1$s</string>
+    <string name="sub_open">Activar</string>
+    <string name="sub_renew">Renovar</string>
+    <string name="sub_upgrade">Mejorar</string>
+    <string name="sub_downgrade">Reservar</string>
+    <string name="sub_current">Actual</string>
+    <string name="sub_buy">Comprar</string>
+    <string name="sub_rules">Cada plan dura 30 días y sus puntos de miembro caducan con él. Renovar el mismo plan lo amplía. Mejorar se aplica ya: los días restantes del plan actual (desde mañana, hora de Pekín) se descuentan y el resto del plan anterior termina. Un plan inferior empieza cuando acaba el actual. Sin reembolsos.</string>
+    <string name="sub_points_rules">Los puntos comprados no caducan y se usan después de los de miembro y semanales.</string>
+    <string name="quote_price">Precio del plan</string>
+    <string name="quote_credit">Descuento por días restantes</string>
+    <string name="quote_credit_days">%1$d días restantes descontados</string>
+    <string name="quote_invoiced_short">Facturado, sin descuento</string>
+    <string name="quote_pay">A pagar</string>
+    <string name="quote_capped">El descuento llegó al tope; el pago mínimo es ¥0.01.</string>
+    <string name="quote_new_period">Nuevo plan: %1$s – %2$s</string>
+    <string name="quote_invoiced">Este pedido ya está facturado; sus días restantes no se descuentan.</string>
+    <string name="quote_line">%1$s · quedan %2$d días</string>
+</resources>

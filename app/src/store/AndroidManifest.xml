@@ -1,0 +1,105 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  应用商店精简包(-Pstore,只叠在 release 上):只留手机号登录和基本对话。
+  这里把主清单和依赖库带进来的其余权限、组件、queries 全部去掉,最终只剩 INTERNET、ACCESS_NETWORK_STATE。
+  对应的入口和后台服务由代码按 BuildConfig.STORE 关掉(见 docs/dev/store-build.md)。
+-->
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools">
+
+    <uses-permission android:name="android.permission.RECORD_AUDIO" tools:node="remove" />
+    <uses-permission android:name="android.permission.REQUEST_INSTALL_PACKAGES" tools:node="remove" />
+    <uses-permission android:name="android.permission.FOREGROUND_SERVICE" tools:node="remove" />
+    <uses-permission android:name="android.permission.FOREGROUND_SERVICE_SPECIAL_USE" tools:node="remove" />
+    <uses-permission android:name="android.permission.FOREGROUND_SERVICE_DATA_SYNC" tools:node="remove" />
+    <uses-permission android:name="android.permission.FOREGROUND_SERVICE_MEDIA_PROJECTION" tools:node="remove" />
+    <uses-permission android:name="android.permission.POST_NOTIFICATIONS" tools:node="remove" />
+    <uses-permission android:name="android.permission.WAKE_LOCK" tools:node="remove" />
+    <uses-permission android:name="android.permission.SCHEDULE_EXACT_ALARM" tools:node="remove" />
+    <uses-permission android:name="android.permission.READ_CALENDAR" tools:node="remove" />
+    <uses-permission android:name="android.permission.WRITE_CALENDAR" tools:node="remove" />
+    <uses-permission android:name="com.android.alarm.permission.SET_ALARM" tools:node="remove" />
+    <uses-permission android:name="android.permission.USE_BIOMETRIC" tools:node="remove" />
+    <uses-permission android:name="android.permission.USE_FINGERPRINT" tools:node="remove" />
+    <uses-permission android:name="android.permission.ACCESS_FINE_LOCATION" tools:node="remove" />
+    <uses-permission android:name="android.permission.ACCESS_COARSE_LOCATION" tools:node="remove" />
+    <uses-permission android:name="android.permission.RECEIVE_BOOT_COMPLETED" tools:node="remove" />
+    <uses-permission android:name="android.permission.READ_MEDIA_IMAGES" tools:node="remove" />
+    <uses-permission android:name="android.permission.READ_MEDIA_VISUAL_USER_SELECTED" tools:node="remove" />
+    <uses-permission android:name="android.permission.READ_EXTERNAL_STORAGE" tools:node="remove" />
+    <uses-permission android:name="android.permission.READ_SMS" tools:node="remove" />
+    <uses-permission android:name="android.permission.WRITE_EXTERNAL_STORAGE" tools:node="remove" />
+    <uses-permission android:name="android.permission.WRITE_SECURE_SETTINGS" tools:node="remove" />
+    <uses-permission android:name="android.permission.ACCESS_WIFI_STATE" tools:node="remove" />
+    <uses-permission android:name="android.permission.CHANGE_NETWORK_STATE" tools:node="remove" />
+    <uses-permission android:name="android.permission.SYSTEM_ALERT_WINDOW" tools:node="remove" />
+    <uses-permission android:name="android.permission.MODIFY_AUDIO_SETTINGS" tools:node="remove" />
+    <uses-permission android:name="android.permission.READ_PHONE_STATE" tools:node="remove" />
+    <uses-permission android:name="android.permission.CAMERA" tools:node="remove" />
+    <!-- 只有录音按钮用(MicVibration,已捕获 SecurityException);商店包没有语音。 -->
+    <uses-permission android:name="android.permission.VIBRATE" tools:node="remove" />
+
+    <uses-feature android:name="android.hardware.location" tools:node="remove" />
+    <uses-feature android:name="android.hardware.microphone" tools:node="remove" />
+
+    <!-- 不再查任何别的 App(列出可启动 App、微信、支付宝、语音引擎、日历、闹钟……) -->
+    <queries tools:node="remove" />
+
+    <application>
+        <!-- 不接收别的 App 分享进来的内容(商店包没有附件):先去掉主清单的全部 intent-filter,再把桌面入口和
+             连接应用授权完「回到闲晃」的自定义 scheme(只把界面拉回前台,不带数据)加回来 -->
+        <activity android:name=".ui.MainActivity">
+            <intent-filter tools:node="removeAll" />
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+            <intent-filter>
+                <action android:name="android.intent.action.VIEW" />
+                <category android:name="android.intent.category.DEFAULT" />
+                <category android:name="android.intent.category.BROWSABLE" />
+                <data android:scheme="${applicationId}.connect" />
+            </intent-filter>
+        </activity>
+
+        <activity android:name=".takeover.TakeoverActivity" tools:node="remove" />
+        <activity android:name=".location.LocationPermissionActivity" tools:node="remove" />
+        <activity android:name=".settings.SmsPermissionActivity" tools:node="remove" />
+        <activity android:name=".ui.viewer.FileViewerActivity" tools:node="remove" />
+        <activity android:name=".web.WebTakeoverActivity" tools:node="remove" />
+        <activity android:name=".selfcheck.SelfCheckTargetActivity" tools:node="remove" />
+        <service android:name=".a11y.HuangerAccessibilityService" tools:node="remove" />
+        <service android:name=".proactive.NoticeListenerService" tools:node="remove" />
+        <activity android:name=".cap.phone.a11y.ScreenCaptureActivity" tools:node="remove" />
+        <service android:name=".cap.phone.a11y.ScreenCaptureService" tools:node="remove" />
+        <service android:name=".mcp.McpService" tools:node="remove" />
+        <service android:name=".realtime.RealtimeService" tools:node="remove" />
+        <service android:name=".settings.ChatGptSignInService" tools:node="remove" />
+        <service android:name=".sandbox.SandboxService" tools:node="remove" />
+        <provider android:name=".web.WebFilesProvider" tools:node="remove" />
+        <provider android:name=".chat.AttachFilesProvider" tools:node="remove" />
+        <provider android:name=".about.UpdateFilesProvider" tools:node="remove" />
+        <receiver android:name=".setup.PairingCodeReceiver" tools:node="remove" />
+        <provider android:name=".shell.HelperHandoffProvider" tools:node="remove" />
+        <receiver android:name=".setup.BootRestoreReceiver" tools:node="remove" />
+        <receiver android:name=".task.TriggerAlarmReceiver" tools:node="remove" />
+
+        <!-- 微信登录、微信支付、一键登录、支付宝:商店包都不带 -->
+        <activity android:name="${wxEntry}" tools:node="remove" />
+        <activity android:name="${wxPayEntry}" tools:node="remove" />
+        <activity android:name="com.alipay.sdk.app.H5PayActivity" tools:node="remove" />
+        <activity android:name="com.alipay.sdk.app.H5AuthActivity" tools:node="remove" />
+        <activity android:name="com.alipay.sdk.app.PayResultActivity" tools:node="remove" />
+        <activity android:name="com.alipay.sdk.app.AlipayResultActivity" tools:node="remove" />
+        <activity android:name="com.alipay.sdk.app.H5OpenAuthActivity" tools:node="remove" />
+        <activity android:name="com.alipay.sdk.app.APayEntranceActivity" tools:node="remove" />
+
+        <!-- ML Kit 文字识别(只给手机操作读屏用)与它带的谷歌上报组件 -->
+        <service android:name="com.google.mlkit.common.internal.MlKitComponentDiscoveryService" tools:node="remove" />
+        <provider android:name="com.google.mlkit.common.internal.MlKitInitProvider" tools:node="remove" />
+        <activity android:name="com.google.android.gms.common.api.GoogleApiActivity" tools:node="remove" />
+        <service android:name="com.google.android.datatransport.runtime.backends.TransportBackendDiscovery" tools:node="remove" />
+        <service android:name="com.google.android.datatransport.runtime.scheduling.jobscheduling.JobInfoSchedulerService" tools:node="remove" />
+        <receiver android:name="com.google.android.datatransport.runtime.scheduling.jobscheduling.AlarmManagerSchedulerBroadcastReceiver" tools:node="remove" />
+    </application>
+</manifest>

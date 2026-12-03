@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="confirm_note">كل إجراء ينفق المال يتطلب موافقتك في كل مرة.</string>
+    <string name="confirm_note_cancel">الإلغاء لا يكلّف شيئًا لكنه لا يمكن التراجع عنه، لذا أسألك هذه المرة.</string>
+    <string name="confirm_note_delete">الحذف لا يمكن التراجع عنه، لذا أسألك هذه المرة.</string>
+    <string name="confirm_pay">الدفع</string>
+    <string name="confirm_delete">حذف</string>
+    <string name="confirm_order">إتمام الطلب</string>
+    <string name="confirm_ride">طلب سيارة</string>
+    <string name="confirm_cancel_order">إلغاء الطلب</string>
+    <string name="confirm_submit">إرسال</string>
+    <string name="confirm_other">إجراء آخر</string>
+    <string name="confirm_title">يتطلب موافقتك: %1$s</string>
+    <string name="confirm_in_app">في %1$s</string>
+    <string name="confirm_target">إلى: %1$s</string>
+    <string name="confirm_content">المحتوى: %1$s</string>
+    <string name="confirm_price_change">في %1$s كان %2$s، والآن %3$s (%4$s)</string>
+</resources>

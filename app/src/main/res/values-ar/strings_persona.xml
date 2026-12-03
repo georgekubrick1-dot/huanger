@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="chat_read_aloud">قراءة بصوت عالٍ</string>
+    <string name="chat_read_aloud_stop">إيقاف القراءة</string>
+    <string name="chat_read_aloud_failed">تعذّرت القراءة: لا يوجد محرك تحويل نص إلى كلام على هذا الهاتف</string>
+    <string name="chat_read_aloud_empty">لا يوجد نص للقراءة</string>
+    <string name="persona_title">الشخصية والقراءة بصوت عالٍ</string>
+    <string name="persona_settings_sub">طريقة حديث Huanger معك وقراءة الردود</string>
+    <string name="persona_new_chats">تستخدم المحادثات الجديدة</string>
+    <string name="persona_default_name">Huanger (افتراضي)</string>
+    <string name="persona_default_desc">Huanger المعتاد</string>
+    <string name="persona_warm">ودود</string>
+    <string name="persona_warm_desc">لطيف ومشجّع</string>
+    <string name="persona_brief">موجز</string>
+    <string name="persona_brief_desc">إلى صلب الموضوع بلا مجاملات</string>
+    <string name="persona_playful">مرح</string>
+    <string name="persona_playful_desc">حيوي مع مزحة خفيفة أحيانًا</string>
+    <string name="persona_formal">رسمي</string>
+    <string name="persona_formal_desc">مهذّب ورسمي</string>
+    <string name="persona_custom">شخصياتي</string>
+    <string name="persona_add">إضافة شخصية</string>
+    <string name="persona_edit">تعديل الشخصية</string>
+    <string name="persona_name_hint">الاسم</string>
+    <string name="persona_prompt_hint">كيف تريد أن يتحدث Huanger معك؟ مثلًا: نادني بالمدير، ردود قصيرة</string>
+    <string name="persona_save">حفظ</string>
+    <string name="persona_delete">حذف</string>
+    <string name="persona_safety_note">الشخصية تغيّر النبرة وطريقة المخاطبة فقط. قواعد الأمان والتأكيدات وما يستطيع Huanger فعله تبقى كما هي.</string>
+    <string name="persona_read_section">القراءة بصوت عالٍ</string>
+    <string name="persona_auto_read">قراءة الردود تلقائيًا</string>
+    <string name="persona_auto_read_sub">يستخدم محرك الكلام في الهاتف ولا يرفع شيئًا</string>
+    <string name="persona_for_chat">شخصية هذه المحادثة</string>
+    <string name="persona_chat_applied">تم تغيير الشخصية. تُطبّق من الرسالة التالية</string>
+    <string name="persona_invalid">أدخل اسمًا ووصفًا (حتى %1$d حرفًا)</string>
+    <string name="persona_deleted">شخصية محذوفة (يُستخدم الافتراضي)</string>
+</resources>

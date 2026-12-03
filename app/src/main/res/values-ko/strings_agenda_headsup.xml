@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 0.6.17 生成安排时申请安排提醒的悬浮(横幅)通知 -->
+<resources>
+    <string name="channel_agenda">일정 알림</string>
+    <string name="notif_agenda_when">일정 시간이 되었을 때</string>
+    <string name="agenda_headsup_title">일정 알림을 팝업으로 표시</string>
+    <string name="agenda_headsup_body">일정 시간이 되면 화면 상단에 알림이 팝업으로 떠서 놓치지 않습니다.</string>
+    <string name="agenda_headsup_hint_permission">‘켜기’를 누른 뒤 Xianhuang의 알림을 허용하세요.</string>
+    <string name="agenda_headsup_hint_app">‘켜기’를 누른 뒤 Xianhuang의 ‘알림 허용’을 켜세요.</string>
+    <string name="agenda_headsup_hint_channel">‘켜기’를 누른 뒤 ‘%2$s’의 ‘%1$s’을(를) 켜세요.</string>
+    <string name="agenda_headsup_hint_brand">‘켜기’를 누른 뒤 Xianhuang 알림 설정에서 ‘%1$s’을(를) 켜세요.</string>
+    <string name="agenda_headsup_go">켜기</string>
+    <string name="agenda_headsup_later">나중에</string>
+    <string name="headsup_switch_xiaomi">플로팅 알림</string>
+    <string name="headsup_switch_huawei">배너 알림</string>
+    <string name="headsup_switch_oppo">배너 알림</string>
+    <string name="headsup_switch_vivo">플로팅 알림</string>
+    <string name="headsup_switch_samsung">팝업 알림</string>
+    <string name="headsup_switch_other">화면에 팝업 표시</string>
+</resources>

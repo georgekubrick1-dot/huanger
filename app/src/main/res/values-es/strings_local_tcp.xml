@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="phone_local_tcp_title">Conectar un puerto ADB local activado</string>
+    <string name="phone_local_tcp_body">Úsalo solo si has activado ADB TCP en este teléfono desde otro dispositivo. Introduce ese puerto y autoriza la clave de depuración de esta app en el teléfono. Solo se conecta a este teléfono; no se admiten direcciones remotas. El ADB clásico no cifra la conexión: usa una red de confianza y desactívalo al terminar. Tras reiniciar, puede que debas activarlo de nuevo.</string>
+    <string name="phone_local_tcp_note">La app vuelve a conectarse al puerto TCP local seleccionado. Si se cierra tras reiniciar, actívalo de nuevo desde fuera. Android 10 puede mostrar apps en una pantalla secundaria, pero esta versión no puede automatizarla de forma segura porque las ventanas de accesibilidad entre pantallas requieren Android 11. El chat, la web y el entorno aislado siguen disponibles.</string>
+    <string name="phone_local_tcp_port">Puerto TCP local activado</string>
+    <string name="phone_local_tcp_connect">Conectar al puerto local</string>
+    <string name="phone_local_tcp_rejected">Comprueba que el puerto sigue activado, la depuración USB está habilitada y la clave de esta app está autorizada. Luego vuelve a intentarlo aquí. No necesitas un código de vinculación inalámbrica.</string>
+    <string name="phone_local_tcp_ready">Asistente local conectado</string>
+    <string name="phone_local_tcp_use_wireless">Borrar conexión local y usar vinculación inalámbrica</string>
+    <string name="phone_local_tcp_disconnect">Olvidar conexión local</string>
+    <string name="phone_local_tcp_disconnect_body">Detiene el asistente y borra el puerto y la clave de depuración guardados por esta app. No cierra el puerto ADB TCP del sistema; desactiva la depuración por separado al terminar.</string>
+</resources>

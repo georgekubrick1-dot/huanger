@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 付款卡和副屏付款验证提示(0.7.2.0 用户 11-21)。 -->
+<resources>
+    <string name="pay_card_kind">결제 카드</string>
+    <string name="pay_card_title">%1$s에서 이 금액을 결제할까요?</string>
+    <string name="pay_card_app">앱</string>
+    <string name="pay_card_merchant">가맹점</string>
+    <string name="pay_card_items">상품</string>
+    <string name="pay_card_amount">금액</string>
+    <string name="pay_card_method">결제 수단</string>
+    <string name="pay_card_method_unknown">화면에 표시 없음</string>
+    <string name="pay_card_paid_before">이번 작업에서 이미 한 번 결제했어요(%1$s)</string>
+    <string name="pay_card_confirm">결제 확인</string>
+    <string name="pay_card_deny">결제 안 함</string>
+    <string name="pay_card_note">확인하신 뒤에만 결제를 눌러요. 답이 없으면 결제하지 않아요.</string>
+    <string name="pay_on_pip_hint">여기에서 결제 비밀번호를 입력하거나 지문을 인증하세요</string>
+    <string name="pay_on_pip_done">완료</string>
+    <string name="pay_on_pip_cancel">취소</string>
+</resources>

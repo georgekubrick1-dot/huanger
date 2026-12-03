@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- 包名迁移(ai.xianhuang.agent → xianhuang.mobile) -->
+    <string name="migrate_update_title">Pindah ke Xianhuang baru</string>
+    <string name="migrate_install_hint">Xianhuang punya nama paket baru. Versi baru dipasang sebagai aplikasi terpisah; buka dan masuk setelah terpasang. Obrolan yang tersimpan di ponsel ini tidak ikut pindah.</string>
+    <string name="migrate_ready_title">Xianhuang baru sudah terpasang</string>
+    <string name="migrate_ready_body">Buka Xianhuang baru dan masuk dengan akun yang sama. Versi lama ini tidak lagi diperbarui; copot agar dua salinan tidak berebut aksesibilitas dan notifikasi. Obrolan yang tersimpan di ponsel ini tidak ikut pindah.</string>
+    <string name="migrate_open_new">Buka versi baru</string>
+    <string name="migrate_uninstall_old">Copot versi lama</string>
+    <string name="migrate_offer_title">Xianhuang baru tersedia</string>
+    <string name="migrate_offer_body">Xianhuang baru punya nama paket lain, jadi perlu dipasang sekali sebagai aplikasi terpisah. Unduh sekarang?</string>
+    <string name="migrate_offer_go">Unduh</string>
+    <string name="legacy_left_title">Copot Xianhuang lama</string>
+    <string name="legacy_left_body">Xianhuang lama masih terpasang dan tidak lagi diperbarui. Copot agar dua salinan tidak berebut aksesibilitas dan notifikasi. Obrolannya tidak ikut pindah.</string>
+</resources>

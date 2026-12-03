@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="phone_local_tcp_title">Connect an activated local ADB port</string>
+    <string name="phone_local_tcp_body">Use this only after you have activated ADB TCP on this phone with another device. Enter that port, then approve this app’s debugging key on the phone. Only this phone is connected; no remote address is accepted. Classic ADB is unencrypted: use a trusted network and disable it when finished. After a reboot you may need to activate it again.</string>
+    <string name="phone_local_tcp_note">This app reconnects to the selected local TCP port. If it stops listening after a reboot, activate it again externally. Android 10 can display apps on a secondary screen, but this build cannot safely automate that screen because cross-display accessibility windows require Android 11. Chat, web and sandbox remain available.</string>
+    <string name="phone_local_tcp_port">Activated local TCP port</string>
+    <string name="phone_local_tcp_connect">Connect local port</string>
+    <string name="phone_local_tcp_rejected">Check that the port is still activated, USB debugging is enabled, and this app’s debugging key is allowed. Then retry here. Do not use a wireless-pairing code.</string>
+    <string name="phone_local_tcp_ready">Local helper connected</string>
+    <string name="phone_local_tcp_use_wireless">Clear local connection and use wireless pairing</string>
+    <string name="phone_local_tcp_disconnect">Forget local connection</string>
+    <string name="phone_local_tcp_disconnect_body">Stop the helper and delete this app’s saved port and debugging key. This does not close the system ADB TCP port; disable debugging separately when finished.</string>
+</resources>

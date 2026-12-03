@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="confirm_note">돈이 나가는 일은 매번 확인을 받아요.</string>
+    <string name="confirm_note_cancel">취소는 돈이 들지 않지만 되돌릴 수 없어서 이번 한 번 확인할게요.</string>
+    <string name="confirm_note_delete">삭제하면 되돌릴 수 없어서 이번 한 번 확인할게요.</string>
+    <string name="confirm_pay">결제</string>
+    <string name="confirm_delete">삭제</string>
+    <string name="confirm_order">주문하기</string>
+    <string name="confirm_ride">택시 부르기</string>
+    <string name="confirm_cancel_order">주문 취소</string>
+    <string name="confirm_submit">제출</string>
+    <string name="confirm_other">기타 동작</string>
+    <string name="confirm_title">확인이 필요해요: %1$s</string>
+    <string name="confirm_in_app">%1$s에서</string>
+    <string name="confirm_target">받는 사람: %1$s</string>
+    <string name="confirm_content">내용: %1$s</string>
+    <string name="confirm_price_change">아까 %1$s에는 %2$s, 지금은 %3$s (%4$s)</string>
+</resources>

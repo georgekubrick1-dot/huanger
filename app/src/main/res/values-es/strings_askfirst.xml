@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- 先问用户关卡(ADR 0030):系统权限框的允许、系统开关、删提醒的决策卡和设置页「以后都允许的事」 -->
+    <string name="askfirst_once">Permitir esta vez</string>
+    <string name="askfirst_deny">No permitir</string>
+    <string name="askfirst_always_permission">Permitir permisos inteligentes de Huanger</string>
+    <string name="askfirst_always_toggle">Permitir siempre que Huanger cambie el interruptor de %1$s</string>
+    <string name="askfirst_always_delete">Permitir siempre que Huanger borre recordatorios</string>
+    <string name="askfirst_title_permission">¿Permitir que %1$s use %2$s?</string>
+    <string name="askfirst_title_toggle">¿Cambiar el interruptor del sistema «%1$s»?</string>
+    <string name="askfirst_title_delete">¿Borrar estos recordatorios?</string>
+    <string name="askfirst_detail_permission">Huanger va a pulsar permitir en el aviso de permisos del sistema. App: %1$s. Permiso: %2$s. Te pregunta la primera vez que ve este tipo.</string>
+    <string name="askfirst_detail_toggle">Huanger va a cambiar el interruptor del sistema «%1$s» (%2$s). Esto cambia de verdad los ajustes de tu teléfono.</string>
+    <string name="askfirst_detail_delete">Se borrará:\n%1$s</string>
+    <string name="askfirst_detail_delete_unknown">Huanger va a borrar un recordatorio, alarma o plan. Después no volverá a avisarte.</string>
+    <string name="askfirst_app_unknown">esta app</string>
+    <string name="askfirst_where_qs">Ajustes rápidos</string>
+    <string name="askfirst_where_settings">Ajustes</string>
+    <string name="askfirst_where_command">comando del sistema</string>
+    <string name="askfirst_note">Solo se pregunta por este tipo. «Permitir siempre» y «Permitir permisos inteligentes de Huanger» se desactivan en Centro de seguridad › Permisos de apps.</string>
+    <string name="askfirst_cat_location">ubicación</string>
+    <string name="askfirst_cat_camera">cámara</string>
+    <string name="askfirst_cat_microphone">micrófono</string>
+    <string name="askfirst_cat_contacts">contactos</string>
+    <string name="askfirst_cat_photos">fotos y archivos</string>
+    <string name="askfirst_cat_notifications">notificaciones</string>
+    <string name="askfirst_cat_phone">teléfono</string>
+    <string name="askfirst_cat_sms">SMS</string>
+    <string name="askfirst_cat_calendar">calendario</string>
+    <string name="askfirst_cat_nearby">dispositivos cercanos</string>
+    <string name="askfirst_cat_any">otros</string>
+    <string name="askfirst_cat_bluetooth">Bluetooth</string>
+    <string name="askfirst_cat_wifi">Wi-Fi</string>
+    <string name="askfirst_cat_nfc">NFC</string>
+    <string name="askfirst_cat_airplane">modo avión</string>
+    <string name="askfirst_cat_mobile_data">datos móviles</string>
+    <string name="askfirst_cat_hotspot">punto de acceso</string>
+    <string name="askfirst_cat_accessibility">accesibilidad</string>
+    <string name="askfirst_cat_overlay">mostrar sobre otras apps</string>
+    <string name="askfirst_cat_default_app">apps predeterminadas</string>
+    <string name="askfirst_cat_install_unknown">instalar apps desconocidas</string>
+    <string name="askfirst_cat_battery">batería y segundo plano</string>
+    <string name="askfirst_cat_developer">opciones de desarrollador</string>
+    <string name="askfirst_cat_permission">permisos de apps</string>
+    <string name="askfirst_cat_delete_reminder">Borrar recordatorios, alarmas y planes</string>
+    <string name="askfirst_kind_permission">Conceder permiso de %1$s</string>
+    <string name="askfirst_kind_toggle">Cambiar el interruptor de %1$s</string>
+    <string name="askfirst_settings_sub">Permisos, interruptores y borrado de recordatorios que ya no confirmas</string>
+    <string name="askfirst_settings_intro">La primera vez que Huanger concede un permiso del sistema, cambia un interruptor o borra un recordatorio, te pregunta. Los tipos con «Permitir siempre» aparecen aquí y se guardan en este teléfono (con la sincronización en la nube activada, se sincronizan cifrados de extremo a extremo); si revocas uno, volverá a preguntar.</string>
+    <string name="askfirst_settings_empty">Nada todavía. Huanger pregunta cada vez.</string>
+    <string name="askfirst_settings_revoke">Revocar</string>
+    <string name="askfirst_settings_revoke_all">Revocar todo</string>
+    <string name="askfirst_settings_since">Desde %1$s</string>
+    <!-- 进入结算(ADR 0032):只进确认订单 / 付款页,付款仍由用户本人完成 -->
+    <string name="askfirst_cat_checkout">Ir a la página de pago (el pago lo haces tú)</string>
+    <!-- 付款先问(0.6.18.1 XIAN-438):提交订单、确认付款、免密 / 先用后付 -->
+    <string name="askfirst_title_payment">¿Hacer el pedido en %1$s: «%2$s»?</string>
+    <string name="askfirst_detail_payment">Al tocarlo se te puede cobrar al instante (pago sin contraseña o pago posterior sin página de pago). Huanger solo lo toca si lo permites, cada vez.</string>
+    <string name="askfirst_detail_payment_reorder">Es una recompra, pero la variante no coincide con tu último pedido (o no se pudo leer). Revísalo antes de permitir:</string>
+    <!-- 发验证码先问(0.7.0.1 g2-B1):登录页上的号码不是用户这次给的 -->
+    <string name="askfirst_title_send_code">¿Enviar un código de verificación en %1$s: «%2$s»?</string>
+    <string name="askfirst_detail_send_code">El número de esta página de inicio de sesión no es uno que le hayas dado a Huanger esta vez. Al tocarlo se envía un SMS con un código a ese número, y no se puede deshacer. Permítelo solo si es tu número y quieres que Huanger inicie sesión.</string>
+    <string name="askfirst_title_login">¿Iniciar sesión en %1$s: «%2$s»?</string>
+    <string name="askfirst_detail_login">Esto inicia sesión en una cuenta de %1$s o acepta por ti sus condiciones de uso y su política de privacidad (el inicio con un toque o con el número usa el número de este teléfono). Huanger no lo hará si no lo permites. Si lo permites, Huanger podrá terminar de iniciar sesión en esta app durante esta tarea.</string>
+    <string name="askfirst_title_data_grant">¿Tocar «%2$s» en la solicitud de autorización de %1$s?</string>
+    <string name="askfirst_detail_data_grant">Esto acepta por ti que %1$s entregue tus datos (pedidos, número de teléfono, ubicación y similares) a otro servicio, o activa sus notificaciones push. Huanger no lo tocará si no lo permites y pregunta cada vez.</string>
+    <string name="askfirst_detail_payment_repeat">En esta tarea ya pagaste una vez (%1$s). ¿Pagar otra vez?</string>
+    <string name="askfirst_detail_payment_repeat_unknown">En esta tarea ya pagaste una vez. ¿Pagar otra vez?</string>
+</resources>

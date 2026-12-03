@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 0.7.2.7 询问卡、首次用到手机操作时的询问卡、应用访问授权决策卡 -->
+<resources>
+    <string name="inquiry_kind">سؤال</string>
+    <string name="inquiry_done">تم الرد</string>
+    <string name="phone_ask_title">لكي يشغّل Huanger تطبيقات الهاتف عنك، يجب تفعيل التحكم بالهاتف</string>
+    <string name="phone_ask_a11y">إمكانية الوصول: تتيح لـ Huanger قراءة الشاشة والنقر والكتابة في التطبيقات على شاشته الافتراضية.</string>
+    <string name="phone_ask_adb">تصحيح الأخطاء اللاسلكي (ADB): يشغّل المساعد المدمج كي تُفتح التطبيقات على تلك الشاشة الافتراضية.</string>
+    <string name="phone_ask_wifi">يتطلب التصحيح اللاسلكي الاتصال بشبكة Wi-Fi أثناء الإعداد. هذا قيد من نظام Android وليس رفعًا لبياناتك، ولا تحتاج إلى البقاء متصلًا بعد ذلك.</string>
+    <string name="phone_ask_safety">يحميك مركز الأمان بأربع طرق:</string>
+    <string name="phone_ask_open">تفعيل التحكم بالهاتف</string>
+    <string name="phone_ask_skip">ليس هذه المرة</string>
+    <string name="phone_ask_skipped">اختار المستخدم عدم تفعيل التحكم بالهاتف هذه المرة.</string>
+    <string name="appaccess_ask_new">لم يُمنح Huanger بعد إذن الوصول إلى «%1$s»، لذلك لا يستطيع قراءته أو تشغيله. هل تسمح له؟</string>
+    <string name="appaccess_ask_allow_one">السماح لهذا التطبيق</string>
+    <string name="appaccess_ask_allow_all">السماح لكل التطبيقات</string>
+    <string name="appaccess_ask_cancel">إلغاء</string>
+    <string name="appaccess_default_deny">اسألني قبل التطبيقات الجديدة</string>
+    <string name="appaccess_default_deny_sub">التطبيقات التي لم تسمح بها مغلقة افتراضيًا؛ يسألك Huanger قبل استخدامها.</string>
+</resources>

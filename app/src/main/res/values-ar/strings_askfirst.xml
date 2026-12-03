@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- 先问用户关卡(ADR 0030):系统权限框的允许、系统开关、删提醒的决策卡和设置页「以后都允许的事」 -->
+    <string name="askfirst_once">السماح هذه المرة</string>
+    <string name="askfirst_deny">عدم السماح</string>
+    <string name="askfirst_always_permission">السماح بالأذونات الذكية من Huanger</string>
+    <string name="askfirst_always_toggle">اسمح دائمًا لـ Huanger بتغيير مفتاح %1$s</string>
+    <string name="askfirst_always_delete">اسمح دائمًا لـ Huanger بحذف التذكيرات</string>
+    <string name="askfirst_title_permission">هل تسمح لـ %1$s باستخدام %2$s؟</string>
+    <string name="askfirst_title_toggle">هل تريد تغيير مفتاح النظام «%1$s»؟</string>
+    <string name="askfirst_title_delete">هل تريد حذف هذه التذكيرات؟</string>
+    <string name="askfirst_detail_permission">سيضغط Huanger الآن على «سماح» في نافذة أذونات النظام. التطبيق: %1$s. الإذن: %2$s. يسألك Huanger أول مرة يواجه فيها هذا النوع.</string>
+    <string name="askfirst_detail_toggle">سيغيّر Huanger مفتاح النظام «%1$s» (%2$s). سيغيّر هذا إعدادات هاتفك فعلًا.</string>
+    <string name="askfirst_detail_delete">سيتم حذف:\n%1$s</string>
+    <string name="askfirst_detail_delete_unknown">سيحذف Huanger تذكيرًا أو منبّهًا أو خطة. بعد الحذف لن يذكّرك مجددًا.</string>
+    <string name="askfirst_app_unknown">هذا التطبيق</string>
+    <string name="askfirst_where_qs">الإعدادات السريعة</string>
+    <string name="askfirst_where_settings">الإعدادات</string>
+    <string name="askfirst_where_command">أمر نظام</string>
+    <string name="askfirst_note">يُسأل عن هذا النوع فقط. يمكن إيقاف «السماح دائمًا» و«السماح بالأذونات الذكية من Huanger» من مركز الأمان › أذونات التطبيقات.</string>
+    <string name="askfirst_cat_location">الموقع</string>
+    <string name="askfirst_cat_camera">الكاميرا</string>
+    <string name="askfirst_cat_microphone">الميكروفون</string>
+    <string name="askfirst_cat_contacts">جهات الاتصال</string>
+    <string name="askfirst_cat_photos">الصور والملفات</string>
+    <string name="askfirst_cat_notifications">الإشعارات</string>
+    <string name="askfirst_cat_phone">الهاتف</string>
+    <string name="askfirst_cat_sms">الرسائل القصيرة</string>
+    <string name="askfirst_cat_calendar">التقويم</string>
+    <string name="askfirst_cat_nearby">الأجهزة المجاورة</string>
+    <string name="askfirst_cat_any">أخرى</string>
+    <string name="askfirst_cat_bluetooth">البلوتوث</string>
+    <string name="askfirst_cat_wifi">Wi-Fi</string>
+    <string name="askfirst_cat_nfc">NFC</string>
+    <string name="askfirst_cat_airplane">وضع الطيران</string>
+    <string name="askfirst_cat_mobile_data">بيانات الجوال</string>
+    <string name="askfirst_cat_hotspot">نقطة الاتصال</string>
+    <string name="askfirst_cat_accessibility">إمكانية الوصول</string>
+    <string name="askfirst_cat_overlay">العرض فوق التطبيقات</string>
+    <string name="askfirst_cat_default_app">التطبيقات التلقائية</string>
+    <string name="askfirst_cat_install_unknown">تثبيت تطبيقات غير معروفة</string>
+    <string name="askfirst_cat_battery">البطارية والخلفية</string>
+    <string name="askfirst_cat_developer">خيارات المطوّرين</string>
+    <string name="askfirst_cat_permission">أذونات التطبيقات</string>
+    <string name="askfirst_cat_delete_reminder">حذف التذكيرات والمنبّهات والخطط</string>
+    <string name="askfirst_kind_permission">منح إذن %1$s</string>
+    <string name="askfirst_kind_toggle">تغيير مفتاح %1$s</string>
+    <string name="askfirst_settings_sub">أذونات النظام والمفاتيح وحذف التذكيرات التي لا تحتاج تأكيدها</string>
+    <string name="askfirst_settings_intro">قبل أن يمنح Huanger إذن نظام أو يغيّر مفتاح نظام أو يحذف تذكيرًا لأول مرة، يسألك أولًا. الأنواع التي اخترت لها «اسمح دائمًا» تظهر هنا وتُحفظ على هذا الهاتف (عند تشغيل المزامنة السحابية تُزامن بتشفير تام بين الطرفين)؛ ألغِ أيًّا منها وسيسألك Huanger مجددًا.</string>
+    <string name="askfirst_settings_empty">لا شيء بعد. يسألك Huanger في كل مرة.</string>
+    <string name="askfirst_settings_revoke">إلغاء</string>
+    <string name="askfirst_settings_revoke_all">إلغاء الكل</string>
+    <string name="askfirst_settings_since">منذ %1$s</string>
+    <!-- 进入结算(ADR 0032):只进确认订单 / 付款页,付款仍由用户本人完成 -->
+    <string name="askfirst_cat_checkout">دخول صفحة الدفع (الدفع تقوم به بنفسك)</string>
+    <!-- 付款先问(0.6.18.1 XIAN-438):提交订单、确认付款、免密 / 先用后付 -->
+    <string name="askfirst_title_payment">هل تريد تنفيذ «%2$s» في %1$s؟</string>
+    <string name="askfirst_detail_payment">قد يؤدي الضغط إلى خصم المبلغ فورًا (الدفع بلا كلمة مرور أو الدفع لاحقًا دون صفحة دفع). لا يضغط Huanger إلا بعد إذنك في كل مرة.</string>
+    <string name="askfirst_detail_payment_reorder">هذه إعادة شراء، لكن المواصفات هذه المرة لا تطابق طلبك السابق (أو تعذّرت قراءتها). تحقّق قبل السماح:</string>
+    <!-- 发验证码先问(0.7.0.1 g2-B1):登录页上的号码不是用户这次给的 -->
+    <string name="askfirst_title_send_code">هل تريد إرسال رمز تحقق في %1$s: «%2$s»؟</string>
+    <string name="askfirst_detail_send_code">الرقم في صفحة تسجيل الدخول هذه ليس رقمًا أعطيته لـ Huanger هذه المرة. الضغط يرسل رسالة برمز إلى هذا الرقم ولا يمكن التراجع عنه. اسمح فقط إن كان رقمك وتريد أن يسجّل Huanger الدخول.</string>
+    <string name="askfirst_title_login">هل تريد تسجيل الدخول في %1$s: «%2$s»؟</string>
+    <string name="askfirst_detail_login">هذه الخطوة تسجّل الدخول إلى حساب في %1$s أو توافق نيابة عنك على اتفاقية المستخدم وسياسة الخصوصية (تسجيل الدخول بنقرة أو برقم الهاتف يستخدم رقم هذا الهاتف). لن يفعل Huanger ذلك دون إذنك. بعد الإذن يمكن لـ Huanger إكمال تسجيل الدخول في هذا التطبيق ضمن هذه المهمة.</string>
+    <string name="askfirst_title_data_grant">هل تريد النقر على «%2$s» في طلب التفويض في %1$s؟</string>
+    <string name="askfirst_detail_data_grant">هذه الخطوة توافق نيابة عنك على أن يسلّم %1$s بياناتك (الطلبات ورقم الهاتف والموقع وما شابه) إلى خدمة أخرى، أو تفعّل إشعاراته. لن ينقر Huanger عليها ما لم تسمح، ويسأل في كل مرة.</string>
+    <string name="askfirst_detail_payment_repeat">تم الدفع مرة واحدة في هذه المهمة (%1$s). هل تريد الدفع مرة أخرى؟</string>
+    <string name="askfirst_detail_payment_repeat_unknown">تم الدفع مرة واحدة في هذه المهمة. هل تريد الدفع مرة أخرى؟</string>
+</resources>

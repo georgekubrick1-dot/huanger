@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- 注销最终确认里的权益作废提醒(0.6.17,后端 ADR 0054);拼法见 AccountDeleteCopy -->
+    <string name="account_delete_final_title">계정을 탈퇴할까요?</string>
+    <string name="account_delete_checking">멤버십과 포인트를 확인하는 중…</string>
+    <string name="account_delete_generic">탈퇴하면 멤버십, 모든 포인트, 신규 가입 혜택이 소멸되며 복구할 수 없습니다. 결제한 주문은 환불되지 않습니다.</string>
+    <string name="account_delete_item_member">%1$s(%2$d일 남음)</string>
+    <string name="account_delete_member_fallback">멤버십</string>
+    <string name="account_delete_item_points">포인트 %1$s점 전부</string>
+    <string name="account_delete_item_gift">신규 가입 혜택</string>
+    <string name="account_delete_separator">", "</string>
+    <string name="account_delete_forfeit_one">탈퇴하면 %1$s이(가) 소멸되며 복구할 수 없습니다.</string>
+    <string name="account_delete_forfeit_many">탈퇴하면 %1$s이(가) 모두 소멸되며 복구할 수 없습니다.</string>
+    <string name="account_delete_purchased">그중 구매한 포인트는 %1$s점입니다.</string>
+    <string name="account_delete_no_refund">결제한 주문은 환불되지 않습니다.</string>
+    <string name="account_delete_nothing">현재 멤버십과 포인트가 없어 소멸되는 혜택이 없습니다.</string>
+    <string name="account_delete_rejoin">같은 전화번호로 다시 가입해도 신규 가입 혜택은 다시 받을 수 없습니다.</string>
+    <string name="account_delete_final_tail">7일 후 계정과 클라우드 데이터가 영구 삭제됩니다.</string>
+    <string name="account_delete_confirm_forfeit">혜택 포기하고 탈퇴</string>
+    <string name="account_delete_confirm">탈퇴하기</string>
+</resources>

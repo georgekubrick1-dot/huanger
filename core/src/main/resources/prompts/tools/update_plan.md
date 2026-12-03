@@ -1,0 +1,1 @@
+Write or update the plan for a task with several distinct stages (compare several shops, then order; collect from several apps, then summarize). Send the whole list each time; mark a step done as soon as it is finished. The current plan is shown back to you every step, even after older steps are condensed. Skip it for short tasks.

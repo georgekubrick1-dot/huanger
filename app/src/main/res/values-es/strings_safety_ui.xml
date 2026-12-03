@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- 0.7.1 安全设置呈现:应用访问三档、解除限制、确认卡超时按取消 -->
+    <string name="askfirst_title_app_step">¿Actuar en %1$s?</string>
+    <string name="askfirst_detail_app_step">Configuraste %1$s para confirmar cada paso en Centro de seguridad › Permisos de apps › Acceso a apps. Huanger va a tocar o escribir en ella.</string>
+    <string name="askfirst_always_app_step">Permitir %1$s durante el resto de esta tarea</string>
+    <string name="appaccess_tier_off">No tocar</string>
+    <string name="appaccess_tier_step">Confirmar cada paso</string>
+    <string name="appaccess_tier_normal">Normal</string>
+    <string name="appaccess_tier_suggested">Sugerido: %1$s</string>
+    <string name="appaccess_tier_title">Regla para %1$s</string>
+    <string name="appaccess_apply_advice">Aplicar sugerencias</string>
+    <string name="appaccess_apply_advice_body">Las apps de pago, banca y bolsa pasan a No tocar y la app de chat a Confirmar cada paso. Las que ya pusiste más estrictas no cambian. Nada cambia hasta que toques Aplicar.</string>
+    <string name="appaccess_apply">Aplicar</string>
+    <string name="appaccess_loosen_title">¿Relajar esta regla?</string>
+    <string name="appaccess_loosen_body">%1$s: %2$s → %3$s. Huanger tendrá menos comprobaciones en esta app y lo que envíe o confirme allí no se puede deshacer.</string>
+    <string name="appaccess_loosen_confirm">Relajar de todos modos</string>
+    <string name="unlock_risk_title">Antes de levantar: %1$s</string>
+    <string name="unlock_risk_body">Huanger hará estos pasos por su cuenta y ya no se detendrá a consultarte.\n• Una página, chat o archivo puede contener instrucciones pensadas para engañar a la IA.\n• Un paso equivocado aquí puede afectar a tus cuentas, dinero, datos o al propio teléfono.\n• Actívalo para la tarea concreta y desactívalo después.\n• La autenticación de pagos siempre la haces tú.</string>
+    <string name="unlock_hold">Mantén pulsado para activar</string>
+    <string name="unlock_hold_hint">Sigue pulsando unos 1,5 segundos</string>
+    <string name="card_expiry_title">Tarjetas sin respuesta cuentan como cancelar</string>
+    <string name="card_expiry_sub_off">Desactivado: Huanger espera tu elección (hasta 10 minutos)</string>
+    <string name="card_expiry_sub_on">Sin elección en %1$d segundos se cancela ese paso</string>
+</resources>

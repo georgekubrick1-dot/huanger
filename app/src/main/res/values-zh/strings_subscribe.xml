@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- 0.6.17 账号与会员页：邀请码区域（去使用、达人已邀/额度）与「订阅和购买点数」合并模块、升级折算预览 -->
+    <string name="invite_label">我的邀请码</string>
+    <string name="invite_use">去使用</string>
+    <string name="invite_used">已使用</string>
+    <string name="invite_full">名额已满</string>
+    <string name="invite_copied">已复制邀请码和下载链接，可粘贴发送给朋友</string>
+    <string name="invite_share_text">我在用闲晃，邀请码 %1$s，下载：%2$s</string>
+    <string name="invite_footer">每个邀请码只能用一次。朋友用你的码注册后，这里会显示已使用。</string>
+    <string name="invite_daily">今日已用 %1$d / %2$d，明天 0 点恢复</string>
+    <string name="invite_footer_kol">达人码可以多人使用，后面的数字是已邀请人数/额度。</string>
+    <string name="sub_label">订阅和购买点数</string>
+    <string name="sub_free">普通用户</string>
+    <string name="sub_until">有效期至 %1$s</string>
+    <string name="sub_plans">会员</string>
+    <string name="sub_points">点数包</string>
+    <string name="sub_per_month">%1$s 元/月</string>
+    <string name="sub_price">%1$s 元</string>
+    <string name="sub_open">开通</string>
+    <string name="sub_renew">续费</string>
+    <string name="sub_upgrade">升级</string>
+    <string name="sub_downgrade">预订</string>
+    <string name="sub_current">当前</string>
+    <string name="sub_buy">购买</string>
+    <string name="sub_rules">每档 30 天，会员点数随当期到期作废。同档续费顺延；升级立即生效，原套餐剩余天数（从次日起算，北京时间）折算抵扣，原套餐剩余部分作废；低档在当前会员结束后生效。暂不支持退款。</string>
+    <string name="sub_points_rules">买的点数不过期，在会员点数、每周点数用完后再扣。</string>
+    <string name="quote_price">套餐价格</string>
+    <string name="quote_credit">原套餐剩余抵扣</string>
+    <string name="quote_credit_days">剩余 %1$d 天折算</string>
+    <string name="quote_invoiced_short">已开票，不抵扣</string>
+    <string name="quote_pay">应付</string>
+    <string name="quote_capped">抵扣已达上限，最低支付 0.01 元</string>
+    <string name="quote_new_period">新套餐 %1$s 至 %2$s</string>
+    <string name="quote_invoiced">该订单已开票，剩余天数不参与抵扣</string>
+    <string name="quote_line">%1$s · 剩余 %2$d 天</string>
+</resources>

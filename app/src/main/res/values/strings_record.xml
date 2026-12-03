@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 录制路书(docs/dev/route-recording.md) -->
+<resources>
+    <string name="rb_recorded_share">Share</string>
+    <string name="rb_done_recorded">Recorded routebook shared</string>
+    <string name="rec_entry">Record a routebook</string>
+    <string name="rec_entry_note">Show it once yourself to make a routebook</string>
+    <string name="rec_entry_go">Record</string>
+    <string name="rec_none">None</string>
+    <string name="rec_edit">Change</string>
+    <string name="rec_start">Start recording</string>
+    <string name="rec_notice_busy">A task is running. Record after it finishes</string>
+    <string name="rec_kickoff">I want to use Xianhuang\'s Record routebook: show a task once by hand on the second screen to make a routebook</string>
+    <string name="rec_confirm_card">Record this?\nApp: %1$s\nGoal: %2$s\nDone when: %3$s\nStop to confirm at: %4$s\nThe app opens on Xianhuang\'s screen; operate it yourself there. Typed text, passwords and codes are not saved. When you finish, tap Done recording at the top left. You show the task yourself; Huanger does not operate during recording.</string>
+    <string name="rec_confirm_card_foreground">Record this?\nApp: %1$s\nGoal: %2$s\nDone when: %3$s\nStop to confirm at: %4$s\nThe app opens on your phone\'s screen; operate it yourself there. Typed text, passwords and codes are not saved. When you finish, tap Done recording at the top left. You show the task yourself; Huanger does not operate during recording.</string>
+    <string name="rec_offer_title">Recording done. Share it as a routebook?</string>
+    <string name="rec_save_skill">Save the confirm points as my skill</string>
+    <string name="rec_save_skill_note">Drafts a skill into “Pending”; it is used only after you accept it</string>
+    <string name="rec_save_skill_done">Added to “Pending” on the Skills page; used only after you accept it</string>
+    <string name="rec_too_short_title">Keep recording?</string>
+    <string name="rec_too_short_body">Only %1$d step(s) recorded; a routebook needs at least %2$d. If you finish now, no routebook is made. Huanger does not take over: you show the task by hand.</string>
+    <string name="rec_too_short_keep">Keep recording</string>
+    <string name="rec_too_short_finish">Finish anyway</string>
+</resources>

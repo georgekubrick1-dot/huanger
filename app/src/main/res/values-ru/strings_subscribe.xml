@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- 0.6.17 账号与会员页：邀请码区域（去使用、达人已邀/额度）与「订阅和购买点数」合并模块、升级折算预览 -->
+    <string name="invite_label">Мои коды приглашения</string>
+    <string name="invite_use">Использовать</string>
+    <string name="invite_used">Использован</string>
+    <string name="invite_full">Лимит исчерпан</string>
+    <string name="invite_copied">Код и ссылка на загрузку скопированы. Вставьте их в сообщение другу.</string>
+    <string name="invite_share_text">Я пользуюсь Xianhuang. Код приглашения %1$s. Скачать: %2$s</string>
+    <string name="invite_footer">Каждый код действует один раз. Когда друг зарегистрируется, он будет отмечен как использованный.</string>
+    <string name="invite_daily">Сегодня использовано %1$d / %2$d. Обновится в полночь (по Пекину).</string>
+    <string name="invite_footer_kol">Коды автора могут использовать многие. Числа: приглашено / лимит.</string>
+    <string name="sub_label">Подписка и баллы</string>
+    <string name="sub_free">Бесплатный план</string>
+    <string name="sub_until">Действует до %1$s</string>
+    <string name="sub_plans">Подписка</string>
+    <string name="sub_points">Пакеты баллов</string>
+    <string name="sub_per_month">¥%1$s/мес.</string>
+    <string name="sub_price">¥%1$s</string>
+    <string name="sub_open">Оформить</string>
+    <string name="sub_renew">Продлить</string>
+    <string name="sub_upgrade">Повысить</string>
+    <string name="sub_downgrade">Забронировать</string>
+    <string name="sub_current">Текущий</string>
+    <string name="sub_buy">Купить</string>
+    <string name="sub_rules">Каждый план длится 30 дней, баллы участника сгорают вместе с ним. Тот же план продлевается. Повышение действует сразу: оставшиеся дни текущего плана (с завтрашнего дня, по Пекину) засчитываются, а остаток старого плана прекращается. Более низкий план начнётся после текущего. Возврат не предусмотрен.</string>
+    <string name="sub_points_rules">Купленные баллы не сгорают и списываются после баллов участника и еженедельных.</string>
+    <string name="quote_price">Цена плана</string>
+    <string name="quote_credit">Зачёт оставшихся дней</string>
+    <string name="quote_credit_days">Зачтено оставшихся дней: %1$d</string>
+    <string name="quote_invoiced_short">Счёт выставлен, без зачёта</string>
+    <string name="quote_pay">К оплате</string>
+    <string name="quote_capped">Зачёт достиг предела; минимальный платёж ¥0.01.</string>
+    <string name="quote_new_period">Новый план: %1$s – %2$s</string>
+    <string name="quote_invoiced">По этому заказу выставлен счёт, оставшиеся дни не засчитываются.</string>
+    <string name="quote_line">%1$s · осталось дней: %2$d</string>
+</resources>

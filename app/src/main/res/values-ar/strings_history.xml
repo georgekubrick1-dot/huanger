@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="chat_read_aloud_on">القراءة بصوت عالٍ: مفعّلة</string>
+    <string name="chat_read_aloud_off">القراءة بصوت عالٍ: متوقفة</string>
+    <string name="chat_history">السجل</string>
+    <string name="history_title">السجل</string>
+    <string name="history_new_topic">محادثة جديدة</string>
+    <string name="history_new_topic_hint">بداية جديدة: لا يُضمَّن سجل هذه المحادثة؛ تبقى الذاكرة والمهارات والأدوات</string>
+    <string name="history_empty">لا توجد مواضيع بعد</string>
+    <string name="history_topics_count">%1$d من المواضيع</string>
+    <string name="history_delete_topic">حذف هذا الموضوع</string>
+    <string name="history_delete_topic_title">حذف هذا الموضوع؟</string>
+    <string name="history_delete_topic_body">ستُحذف رسائل «%1$s» من هذا الهاتف. يبقى باقي المحادثة.</string>
+    <string name="history_select">تحديد</string>
+    <string name="history_select_all">تحديد الكل</string>
+    <string name="history_select_none">إلغاء تحديد الكل</string>
+    <string name="history_selected">تم تحديد %1$d</string>
+    <string name="history_delete_selected">حذف (%1$d)</string>
+    <string name="history_select_running">مهمة قيد التشغيل. أوقفها أولًا</string>
+    <string name="history_search_hint">البحث في المحادثات</string>
+    <string name="history_search_results">نتائج البحث</string>
+    <string name="history_search_empty">لا توجد محادثات تطابق «%1$s»</string>
+    <string name="history_search_empty_hint">يبحث في العناوين والرسائل الظاهرة في المحادثات فقط</string>
+    <string name="history_searching">جارٍ البحث…</string>
+    <string name="history_search_clear">مسح البحث</string>
+    <string name="history_search_truncated">يتم عرض أول %1$d نتيجة</string>
+</resources>

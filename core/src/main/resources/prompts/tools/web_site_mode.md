@@ -1,0 +1,1 @@
+Switch the current tab's site between its mobile and desktop version (pages open as desktop by default) and reload; the choice is remembered for that site. Use mobile only when the desktop page does not work or is unreadable on this screen. Earlier refs become stale.

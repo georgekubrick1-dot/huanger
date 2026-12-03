@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- 先问用户关卡(ADR 0030):系统权限框的允许、系统开关、删提醒的决策卡和设置页「以后都允许的事」 -->
+    <string name="askfirst_once">Разрешить в этот раз</string>
+    <string name="askfirst_deny">Не разрешать</string>
+    <string name="askfirst_always_permission">Разрешить умные разрешения Huanger</string>
+    <string name="askfirst_always_toggle">Всегда разрешать Huanger переключать «%1$s»</string>
+    <string name="askfirst_always_delete">Всегда разрешать Huanger удалять напоминания</string>
+    <string name="askfirst_title_permission">Разрешить %1$s доступ к «%2$s»?</string>
+    <string name="askfirst_title_toggle">Переключить системный параметр «%1$s»?</string>
+    <string name="askfirst_title_delete">Удалить эти напоминания?</string>
+    <string name="askfirst_detail_permission">Huanger собирается нажать «Разрешить» в системном запросе. Приложение: %1$s. Разрешение: %2$s. В первый раз Huanger спрашивает вас.</string>
+    <string name="askfirst_detail_toggle">Huanger собирается переключить «%1$s» (%2$s). Это действительно изменит настройки телефона.</string>
+    <string name="askfirst_detail_delete">Будет удалено:\n%1$s</string>
+    <string name="askfirst_detail_delete_unknown">Huanger собирается удалить напоминание, будильник или план. После удаления оно больше не сработает.</string>
+    <string name="askfirst_app_unknown">это приложение</string>
+    <string name="askfirst_where_qs">Быстрые настройки</string>
+    <string name="askfirst_where_settings">Настройки</string>
+    <string name="askfirst_where_command">системная команда</string>
+    <string name="askfirst_note">Спрашивается только об этом виде. «Всегда разрешать» и «Разрешить умные разрешения Huanger» отключаются в Центре безопасности › Разрешения приложений.</string>
+    <string name="askfirst_cat_location">геоданные</string>
+    <string name="askfirst_cat_camera">камера</string>
+    <string name="askfirst_cat_microphone">микрофон</string>
+    <string name="askfirst_cat_contacts">контакты</string>
+    <string name="askfirst_cat_photos">фото и файлы</string>
+    <string name="askfirst_cat_notifications">уведомления</string>
+    <string name="askfirst_cat_phone">телефон</string>
+    <string name="askfirst_cat_sms">SMS</string>
+    <string name="askfirst_cat_calendar">календарь</string>
+    <string name="askfirst_cat_nearby">устройства поблизости</string>
+    <string name="askfirst_cat_any">другие</string>
+    <string name="askfirst_cat_bluetooth">Bluetooth</string>
+    <string name="askfirst_cat_wifi">Wi-Fi</string>
+    <string name="askfirst_cat_nfc">NFC</string>
+    <string name="askfirst_cat_airplane">режим полёта</string>
+    <string name="askfirst_cat_mobile_data">мобильные данные</string>
+    <string name="askfirst_cat_hotspot">точка доступа</string>
+    <string name="askfirst_cat_accessibility">спец. возможности</string>
+    <string name="askfirst_cat_overlay">поверх других окон</string>
+    <string name="askfirst_cat_default_app">приложения по умолчанию</string>
+    <string name="askfirst_cat_install_unknown">установка неизвестных приложений</string>
+    <string name="askfirst_cat_battery">батарея и фон</string>
+    <string name="askfirst_cat_developer">параметры разработчика</string>
+    <string name="askfirst_cat_permission">разрешения приложений</string>
+    <string name="askfirst_cat_delete_reminder">Удаление напоминаний, будильников и планов</string>
+    <string name="askfirst_kind_permission">Давать разрешение «%1$s»</string>
+    <string name="askfirst_kind_toggle">Переключать «%1$s»</string>
+    <string name="askfirst_settings_sub">Системные разрешения, переключатели и удаление напоминаний без подтверждения</string>
+    <string name="askfirst_settings_intro">Прежде чем впервые дать системное разрешение, переключить параметр или удалить напоминание, Huanger спрашивает вас. Виды, для которых вы выбрали «Всегда разрешать», показаны здесь и хранятся на этом телефоне (при включённой облачной синхронизации синхронизируются со сквозным шифрованием); отзовите — и Huanger снова спросит.</string>
+    <string name="askfirst_settings_empty">Пока ничего. Huanger спрашивает каждый раз.</string>
+    <string name="askfirst_settings_revoke">Отозвать</string>
+    <string name="askfirst_settings_revoke_all">Отозвать все</string>
+    <string name="askfirst_settings_since">С %1$s</string>
+    <!-- 进入结算(ADR 0032):只进确认订单 / 付款页,付款仍由用户本人完成 -->
+    <string name="askfirst_cat_checkout">Переход к оплате (оплачиваете вы сами)</string>
+    <!-- 付款先问(0.6.18.1 XIAN-438):提交订单、确认付款、免密 / 先用后付 -->
+    <string name="askfirst_title_payment">Оформить заказ в %1$s: «%2$s»?</string>
+    <string name="askfirst_detail_payment">Это нажатие может сразу списать деньги (оплата без пароля или «оплата позже» без страницы оплаты). Huanger нажимает только с вашего разрешения, каждый раз.</string>
+    <string name="askfirst_detail_payment_reorder">Это повторная покупка, но вариант не совпадает с прошлым заказом (или его не удалось прочитать). Проверьте перед тем, как разрешить:</string>
+    <!-- 发验证码先问(0.7.0.1 g2-B1):登录页上的号码不是用户这次给的 -->
+    <string name="askfirst_title_send_code">Отправить код подтверждения в %1$s: «%2$s»?</string>
+    <string name="askfirst_detail_send_code">Номер на этой странице входа вы не называли Huanger в этот раз. Нажатие отправит на него SMS с кодом, отменить это нельзя. Разрешайте, только если это ваш номер и вы хотите, чтобы Huanger вошёл.</string>
+    <string name="askfirst_title_login">Войти в %1$s: «%2$s»?</string>
+    <string name="askfirst_detail_login">Это выполнит вход в аккаунт %1$s или примет за вас пользовательское соглашение и политику конфиденциальности (вход в одно касание или по номеру использует номер этого телефона). Без вашего разрешения Huanger этого не сделает. После разрешения Huanger сможет завершить вход в это приложение в рамках задачи.</string>
+    <string name="askfirst_title_data_grant">Нажать «%2$s» в запросе на доступ в %1$s?</string>
+    <string name="askfirst_detail_data_grant">Это от вашего имени разрешит %1$s передать ваши данные (заказы, номер телефона, местоположение и т. п.) другому сервису или включит рассылку уведомлений. Huanger не нажмёт без вашего разрешения и спрашивает каждый раз.</string>
+    <string name="askfirst_detail_payment_repeat">В этой задаче вы уже заплатили один раз (%1$s). Заплатить ещё раз?</string>
+    <string name="askfirst_detail_payment_repeat_unknown">В этой задаче вы уже заплатили один раз. Заплатить ещё раз?</string>
+</resources>

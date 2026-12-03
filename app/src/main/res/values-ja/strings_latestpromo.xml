@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- 账号与会员页「最新活动」与页尾账号操作(0.6.16):两条活动截至北京 2026-11-30 23:59:59,过后整块隐藏 -->
+    <string name="latestpromo_label">最新キャンペーン</string>
+    <string name="latestpromo_signup_member">初回登録でライト会員 1 か月分をプレゼント</string>
+    <string name="latestpromo_weekly">毎週初回の利用で %1$s ポイントをプレゼント</string>
+    <string name="latestpromo_until">%1$sまで</string>
+    <string name="account_sign_out">ログアウト</string>
+    <string name="account_delete">アカウントを削除</string>
+</resources>

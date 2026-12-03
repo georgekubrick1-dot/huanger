@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 比价结果卡 PriceCompareCard 左上角价格标签图标的橙色圆孔(Figma 5229:23237 task-price-32 SVG 原坐标,颜色由代码 tint #FD6715)。 -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="32dp" android:height="35dp" android:viewportWidth="32" android:viewportHeight="35">
+    <path android:strokeColor="#FF000000" android:strokeWidth="1.21"
+        android:pathData="M22.69,8.58 A1.75,1.75 0 1,1 22.69,12.07 A1.75,1.75 0 1,1 22.69,8.58 Z" />
+</vector>

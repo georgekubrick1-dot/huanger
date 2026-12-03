@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 付款卡和副屏付款验证提示(0.7.2.0 用户 11-21)。 -->
+<resources>
+    <string name="pay_card_kind">Kartu pembayaran</string>
+    <string name="pay_card_title">Konfirmasi pembayaran ini di %1$s?</string>
+    <string name="pay_card_app">Aplikasi</string>
+    <string name="pay_card_merchant">Toko</string>
+    <string name="pay_card_items">Barang</string>
+    <string name="pay_card_amount">Jumlah</string>
+    <string name="pay_card_method">Metode bayar</string>
+    <string name="pay_card_method_unknown">Tidak tertera di halaman</string>
+    <string name="pay_card_paid_before">Tugas ini sudah membayar sekali (%1$s)</string>
+    <string name="pay_card_confirm">Konfirmasi bayar</string>
+    <string name="pay_card_deny">Jangan bayar</string>
+    <string name="pay_card_note">Huanger baru mengetuk Bayar setelah kamu konfirmasi. Tanpa jawaban, tidak dibayar.</string>
+    <string name="pay_on_pip_hint">Masukkan sandi pembayaran / verifikasi sidik jari di sini</string>
+    <string name="pay_on_pip_done">Selesai</string>
+    <string name="pay_on_pip_cancel">Batal</string>
+</resources>

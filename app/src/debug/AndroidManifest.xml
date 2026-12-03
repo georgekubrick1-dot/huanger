@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 只进 debug 包:决策卡设计稿对比用的固定数据页(见 DecisionCardFixtureActivity)。exported 只为 adb am start 能打开。 -->
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+    <application>
+        <activity
+            android:name="ai.xianhuang.agent.ui.DecisionCardFixtureActivity"
+            android:exported="true"
+            android:theme="@style/Theme.Huanger" />
+        <activity
+            android:name="ai.xianhuang.agent.ui.ChatPageFixtureActivity"
+            android:exported="true"
+            android:theme="@style/Theme.Huanger"
+            android:windowSoftInputMode="adjustResize" />
+        <activity
+            android:name="ai.xianhuang.agent.ui.HuangerFaceFixtureActivity"
+            android:exported="true"
+            android:theme="@style/Theme.Huanger" />
+        <activity
+            android:name="ai.xianhuang.agent.ui.ReleaseSheetFixtureActivity"
+            android:exported="true"
+            android:theme="@style/Theme.Huanger" />
+        <activity
+            android:name="ai.xianhuang.agent.ui.AboutHelpFixtureActivity"
+            android:exported="true"
+            android:theme="@style/Theme.Huanger" />
+        <!-- 私聊大图(XIAN-433)的固定数据页:见 FriendChatFixtureActivity。 -->
+        <activity
+            android:name="ai.xianhuang.agent.ui.biz.FriendChatFixtureActivity"
+            android:exported="true"
+            android:theme="@style/Theme.Huanger" />
+        <!-- 测试钩子:让一条安排提前到点(见 TriggerFireNowReceiver)。只进 debug 包。 -->
+        <receiver
+            android:name="ai.xianhuang.agent.task.TriggerFireNowReceiver"
+            android:exported="true" />
+    </application>
+</manifest>

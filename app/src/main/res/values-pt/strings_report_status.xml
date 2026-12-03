@@ -1,0 +1,18 @@
+<resources>
+    <string name="devreport_sending">Enviando…</string>
+    <string name="devreport_already">Já relatado neste dispositivo</string>
+    <string name="devreport_again_sub">Há novo progresso desde o último relato. Você pode relatar de novo</string>
+    <string name="devreport_success_copied">Relato recebido. ID da conversa copiado: %1$s</string>
+    <string name="devreport_success_copy_failed">Relato recebido, mas a cópia falhou. ID da conversa: %1$s</string>
+    <string name="devreport_copy_failed">Não foi possível copiar o ID da conversa</string>
+    <string name="devreport_partial">Registro enviado, relato não confirmado. Tente novamente manualmente: %1$s</string>
+    <string name="feedback_received">Comentário recebido. Obrigado</string>
+    <string name="feedback_failed">Não foi possível enviar. Tente novamente: %1$s</string>
+    <string name="feedback_title">Enviar comentário à Xianhuang</string>
+    <string name="feedback_hint">O que aconteceu ou o que gostaria que a Xianhuang fizesse?</string>
+    <string name="feedback_send">Enviar</string>
+    <string name="devreport_again_confirm_title">Esta conversa já foi relatada. Relatar novamente?</string>
+    <string name="devreport_again_confirm_body">Será enviada como um novo relatório, com um novo ID. O relatório anterior continua como está. Você pode adicionar uma observação abaixo.</string>
+    <string name="devreport_again_description_hint">Adicione uma observação (opcional): o que verificar desta vez</string>
+    <string name="devreport_again_ok">Relatar novamente</string>
+</resources>

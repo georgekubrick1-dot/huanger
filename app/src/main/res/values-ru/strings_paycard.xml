@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 付款卡和副屏付款验证提示(0.7.2.0 用户 11-21)。 -->
+<resources>
+    <string name="pay_card_kind">Карточка оплаты</string>
+    <string name="pay_card_title">Подтвердить оплату в %1$s?</string>
+    <string name="pay_card_app">Приложение</string>
+    <string name="pay_card_merchant">Продавец</string>
+    <string name="pay_card_items">Товары</string>
+    <string name="pay_card_amount">Сумма</string>
+    <string name="pay_card_method">Способ оплаты</string>
+    <string name="pay_card_method_unknown">На странице не указан</string>
+    <string name="pay_card_paid_before">В этой задаче уже была одна оплата (%1$s)</string>
+    <string name="pay_card_confirm">Подтвердить оплату</string>
+    <string name="pay_card_deny">Не платить</string>
+    <string name="pay_card_note">Хуаньэр нажмёт «Оплатить» только после вашего подтверждения. Нет ответа — нет оплаты.</string>
+    <string name="pay_on_pip_hint">Введите здесь платёжный пароль / подтвердите отпечаток</string>
+    <string name="pay_on_pip_done">Готово</string>
+    <string name="pay_on_pip_cancel">Отмена</string>
+</resources>

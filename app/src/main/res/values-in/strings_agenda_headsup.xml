@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 0.6.17 生成安排时申请安排提醒的悬浮(横幅)通知 -->
+<resources>
+    <string name="channel_agenda">Pengingat rencana</string>
+    <string name="notif_agenda_when">Saat tiba waktu sesuatu yang kamu rencanakan</string>
+    <string name="agenda_headsup_title">Biarkan pengingat rencana muncul di layar</string>
+    <string name="agenda_headsup_body">Saat tiba waktu sesuatu yang kamu rencanakan, pengingat muncul di bagian atas layar agar tidak terlewat.</string>
+    <string name="agenda_headsup_hint_permission">Ketuk “Aktifkan”, lalu izinkan Xianhuang mengirim notifikasi.</string>
+    <string name="agenda_headsup_hint_app">Ketuk “Aktifkan”, lalu aktifkan “Izinkan notifikasi” untuk Xianhuang.</string>
+    <string name="agenda_headsup_hint_channel">Ketuk “Aktifkan”, lalu aktifkan “%1$s” untuk “%2$s”.</string>
+    <string name="agenda_headsup_hint_brand">Ketuk “Aktifkan”, lalu aktifkan “%1$s” di pengaturan notifikasi Xianhuang.</string>
+    <string name="agenda_headsup_go">Aktifkan</string>
+    <string name="agenda_headsup_later">Nanti saja</string>
+    <string name="headsup_switch_xiaomi">Notifikasi mengambang</string>
+    <string name="headsup_switch_huawei">Banner</string>
+    <string name="headsup_switch_oppo">Notifikasi banner</string>
+    <string name="headsup_switch_vivo">Notifikasi mengambang</string>
+    <string name="headsup_switch_samsung">Notifikasi pop-up</string>
+    <string name="headsup_switch_other">Muncul di layar</string>
+</resources>

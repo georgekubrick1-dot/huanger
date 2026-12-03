@@ -1,0 +1,193 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "properties": {
+    "routeId": {
+      "description": "Omit to create a new draft; pass it to update the same draft",
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 64
+    },
+    "revision": {
+      "description": "revision returned by the last save; rejects the update if the route changed since",
+      "type": "integer",
+      "minimum": 0,
+      "maximum": 9007199254740991
+    },
+    "title": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 60
+    },
+    "city": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 32,
+      "description": "City code, e.g. wuhan"
+    },
+    "date": {
+      "type": "string",
+      "pattern": "^\\d{4}-\\d{2}-\\d{2}$",
+      "description": "Local date of the trip YYYY-MM-DD"
+    },
+    "description": {
+      "description": "Short introduction of the route",
+      "type": "string",
+      "maxLength": 1000
+    },
+    "nodes": {
+      "minItems": 1,
+      "maxItems": 12,
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "place": {
+            "description": "entityType + entityId from biz_shops_search / biz_scenic_search / biz_hotels_search; never a free-text name",
+            "type": "object",
+            "properties": {
+              "entityType": {
+                "type": "string",
+                "enum": [
+                  "shop",
+                  "scenic",
+                  "hotel"
+                ]
+              },
+              "entityId": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 64
+              }
+            },
+            "required": [
+              "entityType",
+              "entityId"
+            ],
+            "additionalProperties": false
+          },
+          "customPlace": {
+            "description": "Only when the place is not in any search result: name + coordinates (+ opening hours if you read them). Exactly one of place / customPlace.",
+            "type": "object",
+            "properties": {
+              "name": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 80
+              },
+              "address": {
+                "type": "string",
+                "maxLength": 200
+              },
+              "location": {
+                "type": "object",
+                "properties": {
+                  "lat": {
+                    "type": "number",
+                    "minimum": -90,
+                    "maximum": 90,
+                    "description": "Latitude (GCJ-02)"
+                  },
+                  "lng": {
+                    "type": "number",
+                    "minimum": -180,
+                    "maximum": 180,
+                    "description": "Longitude (GCJ-02)"
+                  }
+                },
+                "required": [
+                  "lat",
+                  "lng"
+                ],
+                "additionalProperties": false
+              },
+              "amapPoiId": {
+                "description": "id from biz_geocode / amap, if known",
+                "type": "string",
+                "maxLength": 32
+              },
+              "openingHours": {
+                "description": "Opening hours as written on the source, e.g. 10:00-22:00，周一休息",
+                "type": "string",
+                "maxLength": 200
+              },
+              "hoursSource": {
+                "description": "Where openingHours was read",
+                "type": "string",
+                "enum": [
+                  "amap",
+                  "meituan",
+                  "xhs",
+                  "dianping",
+                  "other"
+                ]
+              },
+              "sourceUrl": {
+                "description": "Page where the place was found",
+                "type": "string",
+                "maxLength": 1000
+              }
+            },
+            "required": [
+              "name",
+              "location"
+            ],
+            "additionalProperties": false
+          },
+          "startTime": {
+            "type": "string",
+            "pattern": "^([01]\\d|2[0-3]):[0-5]\\d$",
+            "description": "Local arrival time HH:mm on the route date"
+          },
+          "durationMin": {
+            "type": "integer",
+            "minimum": 5,
+            "maximum": 720,
+            "description": "Planned stay in minutes"
+          },
+          "transportMode": {
+            "description": "How to get here from the previous node",
+            "type": "string",
+            "enum": [
+              "walk",
+              "transit",
+              "drive",
+              "ride"
+            ]
+          },
+          "transportMin": {
+            "description": "Travel minutes from the previous node, taken from biz_transit",
+            "type": "integer",
+            "minimum": 0,
+            "maximum": 600
+          },
+          "note": {
+            "description": "One short tip, e.g. queue early",
+            "type": "string",
+            "maxLength": 300
+          }
+        },
+        "required": [
+          "startTime",
+          "durationMin"
+        ],
+        "additionalProperties": false
+      }
+    },
+    "planningContext": {
+      "description": "Conditions used for planning: the user's words, party size, time window, which values were defaults",
+      "type": "object",
+      "propertyNames": {
+        "type": "string"
+      },
+      "additionalProperties": {}
+    }
+  },
+  "required": [
+    "title",
+    "city",
+    "date",
+    "nodes"
+  ],
+  "additionalProperties": false
+}

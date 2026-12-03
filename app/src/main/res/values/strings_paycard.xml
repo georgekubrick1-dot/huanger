@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 付款卡和副屏付款验证提示(0.7.2.0 用户 11-21)。 -->
+<resources>
+    <string name="pay_card_kind">Payment card</string>
+    <string name="pay_card_title">Confirm this payment in %1$s?</string>
+    <string name="pay_card_app">App</string>
+    <string name="pay_card_merchant">Merchant</string>
+    <string name="pay_card_items">Items</string>
+    <string name="pay_card_amount">Amount</string>
+    <string name="pay_card_method">Payment method</string>
+    <string name="pay_card_method_unknown">Not shown on the page</string>
+    <string name="pay_card_paid_before">Already paid once in this task (%1$s)</string>
+    <string name="pay_card_confirm">Confirm payment</string>
+    <string name="pay_card_deny">Don\'t pay</string>
+    <string name="pay_card_note">Huanger taps Pay only after you confirm. No answer means no payment.</string>
+    <string name="pay_on_pip_hint">Enter your payment password / verify your fingerprint here</string>
+    <string name="pay_on_pip_done">Done</string>
+    <string name="pay_on_pip_cancel">Cancel</string>
+</resources>

@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 0.6.17 生成安排时申请安排提醒的悬浮(横幅)通知 -->
+<resources>
+    <string name="channel_agenda">Recordatorios de planes</string>
+    <string name="notif_agenda_when">Cuando llega la hora de algo que planeaste</string>
+    <string name="agenda_headsup_title">Haz que los recordatorios de planes aparezcan en pantalla</string>
+    <string name="agenda_headsup_body">Cuando llega la hora de algo que planeaste, el recordatorio aparece en la parte superior de la pantalla para que no se te pase.</string>
+    <string name="agenda_headsup_hint_permission">Toca «Activar» y permite que Xianhuang envíe notificaciones.</string>
+    <string name="agenda_headsup_hint_app">Toca «Activar» y activa «Permitir notificaciones» para Xianhuang.</string>
+    <string name="agenda_headsup_hint_channel">Toca «Activar» y activa «%1$s» en «%2$s».</string>
+    <string name="agenda_headsup_hint_brand">Toca «Activar» y activa «%1$s» en los ajustes de notificaciones de Xianhuang.</string>
+    <string name="agenda_headsup_go">Activar</string>
+    <string name="agenda_headsup_later">Ahora no</string>
+    <string name="headsup_switch_xiaomi">Notificaciones flotantes</string>
+    <string name="headsup_switch_huawei">Banners</string>
+    <string name="headsup_switch_oppo">Notificaciones de banner</string>
+    <string name="headsup_switch_vivo">Notificaciones flotantes</string>
+    <string name="headsup_switch_samsung">Notificaciones emergentes</string>
+    <string name="headsup_switch_other">Mostrar en pantalla</string>
+</resources>

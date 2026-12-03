@@ -1,0 +1,5 @@
+Feedback follow-up of the {{shop}} order in {{app}} ({{pkg}}, order {{order}}, items {{items}}, expected {{eta}}). First open the order and read its status (look only: open, tap into, scroll, go back; never order, pay, cancel, contact anyone, rate or type).
+- Cancelled or refunded: say nothing about the food; call order_followup op=cancel group={{group}} and end with one short line.
+- Not delivered yet: say so in one line and do not ask about the food.
+- Delivered: ask the user in one short sentence how {{shop}} was (taste, delivery). When they answer later: if they liked it, ask whether to add it to their shortlist and record it with order_followup op=feedback liked=true shortlist=true; if not, record the reason with op=feedback liked=false. Never post a review in the app.
+- Reply in the user's language from this conversation; for this order (a Chinese app) that is Simplified Chinese unless the user wrote in another language. Write plain sentences, never JSON or screen element text copied as is.

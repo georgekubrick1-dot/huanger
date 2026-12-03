@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 录制路书(docs/dev/route-recording.md) -->
+<resources>
+    <string name="rb_recorded_share">分享</string>
+    <string name="rb_done_recorded">已分享錄製的路書</string>
+    <string name="rec_entry">錄製路書</string>
+    <string name="rec_entry_note">自己示範一遍，生成一本路書</string>
+    <string name="rec_entry_go">去錄製</string>
+    <string name="rec_none">沒有</string>
+    <string name="rec_edit">再改改</string>
+    <string name="rec_start">開始錄製</string>
+    <string name="rec_notice_busy">有任務正在跑，等它做完再錄</string>
+    <string name="rec_kickoff">我想用閒晃的「錄製路書」：在副屏上親手示範一遍，生成一本路書</string>
+    <string name="rec_confirm_card">確認要錄的內容：\nApp：%1$s\n要做成：%2$s\n算完成：%3$s\n要停下確認：%4$s\n開始後會在閒晃的副屏上打開這個 App，你在副屏上自己操作；輸入的字和密碼、驗證碼不保存。錄製結束後點左上角「錄完了」。錄製是你親手示範，晃兒不會接手操作；至少錄 3 步才能生成路書。</string>
+    <string name="rec_confirm_card_foreground">確認要錄的內容：\nApp：%1$s\n要做成：%2$s\n算完成：%3$s\n要停下確認：%4$s\n開始後會在手機螢幕上打開這個 App，你直接在手機上自己操作；輸入的字和密碼、驗證碼不保存。錄製結束後點左上角「錄完了」。錄製是你親手示範，晃兒不會接手操作；至少錄 3 步才能生成路書。</string>
+    <string name="rec_offer_title">錄好了，分享成路書？</string>
+    <string name="rec_save_skill">把確認點存成我的技能</string>
+    <string name="rec_save_skill_note">起草一份技能放進「待確認」，你收下才會用</string>
+    <string name="rec_save_skill_done">已放進技能頁的「待確認」，你收下才會用</string>
+    <string name="rec_too_short_title">還要接著錄嗎？</string>
+    <string name="rec_too_short_body">才錄了 %1$d 步，至少 %2$d 步才能生成路書，現在結束不會生成。錄製是由你親手示範，不是交給晃兒操作。</string>
+    <string name="rec_too_short_keep">繼續錄</string>
+    <string name="rec_too_short_finish">仍然結束</string>
+</resources>

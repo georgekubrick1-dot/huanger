@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="chat_read_aloud_on">読み上げ：オン</string>
+    <string name="chat_read_aloud_off">読み上げ：オフ</string>
+    <string name="chat_history">履歴</string>
+    <string name="history_title">履歴</string>
+    <string name="history_new_topic">新しいチャット</string>
+    <string name="history_new_topic_hint">最初から：これまでの会話は含めません。メモリ、スキル、ツールはそのまま使えます</string>
+    <string name="history_empty">まだトピックがありません</string>
+    <string name="history_topics_count">%1$d 件のトピック</string>
+    <string name="history_delete_topic">このトピックを削除</string>
+    <string name="history_delete_topic_title">このトピックを削除しますか？</string>
+    <string name="history_delete_topic_body">「%1$s」のやり取りがこの端末から削除されます。チャットの他の部分は残ります。</string>
+    <string name="history_select">選択</string>
+    <string name="history_select_all">すべて選択</string>
+    <string name="history_select_none">選択を解除</string>
+    <string name="history_selected">%1$d 件選択</string>
+    <string name="history_delete_selected">削除（%1$d）</string>
+    <string name="history_select_running">タスク実行中。先に停止してください</string>
+    <string name="history_search_hint">チャットを検索</string>
+    <string name="history_search_results">検索結果</string>
+    <string name="history_search_empty">「%1$s」に一致するチャットはありません</string>
+    <string name="history_search_empty_hint">タイトルとチャットに表示されたメッセージだけを検索します</string>
+    <string name="history_searching">検索中…</string>
+    <string name="history_search_clear">検索をクリア</string>
+    <string name="history_search_truncated">最初の %1$d 件だけを表示しています</string>
+</resources>

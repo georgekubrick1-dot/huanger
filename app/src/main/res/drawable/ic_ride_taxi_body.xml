@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 打车结果卡左上角出租车图标的车身部分(线条描边,颜色由代码 tint:浅色 #232323、深色 #E5E5E5)。
+     Figma 节点 5352-17189 无法导出 SVG(未登录 / 无 token),按设计稿 ~250% 放大截图描出来的,坐标是估计值。 -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="32dp" android:height="32dp" android:viewportWidth="32" android:viewportHeight="32">
+    <!-- 车顶(梯形驾驶舱) -->
+    <path android:strokeColor="#FF000000" android:strokeWidth="1.3" android:strokeLineJoin="round" android:strokeLineCap="round"
+        android:pathData="M7,15.6 L8.8,7.4 H22.8 L24.6,15.6" />
+    <!-- 两侧后视镜 -->
+    <path android:strokeColor="#FF000000" android:strokeWidth="1.3" android:strokeLineCap="round"
+        android:pathData="M4.2,14.4 H7.4 M24.8,14.4 H28" />
+    <!-- 车身 -->
+    <path android:strokeColor="#FF000000" android:strokeWidth="1.3" android:strokeLineJoin="round"
+        android:pathData="M6,15.8 H26.1 A1.5,1.5 0 0 1 27.6,17.3 V24.6 A1.5,1.5 0 0 1 26.1,26.1 H6 A1.5,1.5 0 0 1 4.5,24.6 V17.3 A1.5,1.5 0 0 1 6,15.8 Z" />
+    <!-- 两个轮子 -->
+    <path android:strokeColor="#FF000000" android:strokeWidth="1.3" android:strokeLineJoin="round"
+        android:pathData="M6.3,26.1 V27.6 A1.4,1.4 0 0 0 7.7,29 H8.6 A1.4,1.4 0 0 0 10,27.6 V26.1 M22,26.1 V27.6 A1.4,1.4 0 0 0 23.4,29 H24.3 A1.4,1.4 0 0 0 25.7,27.6 V26.1" />
+    <!-- 两个车灯 -->
+    <path android:fillColor="#FF000000"
+        android:pathData="M9.9,20.8 m-1,0 a1,1 0 1 0 2,0 a1,1 0 1 0 -2,0 M22.1,20.8 m-1,0 a1,1 0 1 0 2,0 a1,1 0 1 0 -2,0" />
+</vector>

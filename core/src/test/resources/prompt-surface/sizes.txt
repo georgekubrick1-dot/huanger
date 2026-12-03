@@ -1,0 +1,7 @@
+system: 6419 bytes, 4 files
+capabilities: 21683 bytes, 15 files
+persona: 1447 bytes, 5 files
+tools: 95030 bytes, 111 files
+entries: 2822 bytes, 13 files
+feedback: 162890 bytes, 2 files
+roles: 79406 bytes, 28 files

@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="dev_adaptive">先讀元素，必要時看圖</string>
+    <string name="dev_adaptive_sub">控制項資訊夠用時不把圖片交給模型，讀不清時再補圖</string>
+    <string name="dev_inline">操作後帶回螢幕變化</string>
+    <string name="dev_inline_sub">每次操作後順帶看一眼螢幕,少一次單獨讀取螢幕</string>
+    <string name="dev_batch">有把握時連做幾步</string>
+    <string name="dev_batch_sub">確定的幾步一次做完,中途不再停下來問模型</string>
+    <string name="dev_deep_links">直接開啟要去的頁面</string>
+    <string name="dev_deep_links_sub">能用連結直達 App 裡的頁面,就不一層層點進去</string>
+    <string name="dev_light">簡單步驟交給輕量模型</string>
+    <string name="dev_light_sub">容易的步驟讓更快的輕量模型來做,難的仍由主模型做</string>
+    <string name="dev_replay">照上次走通的路線做</string>
+    <string name="dev_replay_sub">做過的事按辦成時記下的路線快速重做,對不上就交回模型</string>
+    <string name="dev_replay_auto">跟隨服務端放行</string>
+    <string name="dev_replay_auto_sub">只在服務端放行的 App 上照路線做（預設）</string>
+    <string name="dev_replay_on">本機所有 App 都照路線做</string>
+    <string name="dev_replay_off">本機不照路線做</string>
+    <string name="dev_replay_off_sub">本機關掉，服務端放行的 App 也不照路線做</string>
+    <string name="dev_parallel">不同對話同時進行</string>
+    <string name="dev_parallel_sub">不同對話的任務各佔一塊虛擬螢幕,一起做</string>
+    <string name="dev_compaction">長任務的摘要分條寫</string>
+    <string name="dev_compaction_sub">步驟多了要壓縮時,按目標、事實、進展、下一步記下來</string>
+    <string name="dev_rn_biz">業務頁用 React Native</string>
+    <string name="dev_rn_biz_sub">已遷到 React Native 的業務頁用新實作;關掉即全部回到舊頁面</string>
+    <string name="dev_rn_gallery">業務頁元件畫廊</string>
+    <string name="dev_rn_gallery_sub">React Native 業務頁的全部公共元件，淺色、深色各看一遍，截圖驗收用</string>
+    <string name="dev_note">這些開關影響闲晃做事的方式和速度，一般保持預設。</string>
+    <string name="dev_grounding">看圖定位已驗證</string>
+    <string name="dev_grounding_sub">看圖模型 %1$s 實測過框得準再開啟；關著時，它框出的位置要另有佐證才會去點。</string>
+    <string name="dev_speed">速度</string>
+    <string name="dev_experiments">實驗</string>
+    <string name="dev_run_log">執行記錄</string>
+    <string name="dev_decision">決策模型</string>
+    <string name="dev_decision_off">關</string>
+    <string name="dev_decision_off_sub">不用，判斷都交給大模型</string>
+    <string name="dev_decision_shadow">影子</string>
+    <string name="dev_decision_shadow_sub">照常由大模型判斷，同時問一次決策模型，兩邊的結論都記下來對比</string>
+    <string name="dev_decision_on">啟用</string>
+    <string name="dev_decision_on_sub">決策模型有把握時直接用它的結論，沒把握時交給大模型</string>
+</resources>

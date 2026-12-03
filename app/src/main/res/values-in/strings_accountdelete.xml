@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- 注销最终确认里的权益作废提醒(0.6.17,后端 ADR 0054);拼法见 AccountDeleteCopy -->
+    <string name="account_delete_final_title">Hapus akun?</string>
+    <string name="account_delete_checking">Memeriksa keanggotaan dan poinmu…</string>
+    <string name="account_delete_generic">Setelah dihapus, keanggotaan, semua poin, dan hadiah pengguna baru akan hangus dan tidak dapat dipulihkan. Pesanan yang sudah dibayar tidak dapat dikembalikan dananya.</string>
+    <string name="account_delete_item_member">%1$s kamu (sisa %2$d hari)</string>
+    <string name="account_delete_member_fallback">keanggotaan</string>
+    <string name="account_delete_item_points">semua %1$s poin</string>
+    <string name="account_delete_item_gift">hadiah pengguna baru</string>
+    <string name="account_delete_separator">", "</string>
+    <string name="account_delete_forfeit_one">Setelah dihapus, %1$s akan hangus dan tidak dapat dipulihkan.</string>
+    <string name="account_delete_forfeit_many">Setelah dihapus, %1$s semuanya akan hangus dan tidak dapat dipulihkan.</string>
+    <string name="account_delete_purchased">Termasuk %1$s poin yang dibeli.</string>
+    <string name="account_delete_no_refund">Pesanan yang sudah dibayar tidak dapat dikembalikan dananya.</string>
+    <string name="account_delete_nothing">Kamu belum punya keanggotaan atau poin, jadi tidak ada yang hangus.</string>
+    <string name="account_delete_rejoin">Mendaftar lagi dengan nomor yang sama tidak akan mendapat hadiah pengguna baru lagi.</string>
+    <string name="account_delete_final_tail">Akun dan data cloud-mu akan dihapus permanen setelah 7 hari.</string>
+    <string name="account_delete_confirm_forfeit">Lepaskan manfaat dan hapus</string>
+    <string name="account_delete_confirm">Hapus akun</string>
+</resources>

@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="chat_read_aloud">読み上げ</string>
+    <string name="chat_read_aloud_stop">読み上げを停止</string>
+    <string name="chat_read_aloud_failed">読み上げできません：この端末に音声合成エンジンがありません</string>
+    <string name="chat_read_aloud_empty">読み上げる文字がありません</string>
+    <string name="persona_title">人格と読み上げ</string>
+    <string name="persona_settings_sub">Huangerの話し方と返信の読み上げ</string>
+    <string name="persona_new_chats">新しいチャットで使う</string>
+    <string name="persona_default_name">Huanger（標準）</string>
+    <string name="persona_default_desc">いつものHuanger</string>
+    <string name="persona_warm">やさしい</string>
+    <string name="persona_warm_desc">穏やかで励まし多め</string>
+    <string name="persona_brief">簡潔</string>
+    <string name="persona_brief_desc">結果だけ、あいさつなし</string>
+    <string name="persona_playful">陽気</string>
+    <string name="persona_playful_desc">軽やかに、ときどき冗談も</string>
+    <string name="persona_formal">丁寧</string>
+    <string name="persona_formal_desc">礼儀正しくフォーマル</string>
+    <string name="persona_custom">マイ人格</string>
+    <string name="persona_add">人格を追加</string>
+    <string name="persona_edit">人格を編集</string>
+    <string name="persona_name_hint">名前</string>
+    <string name="persona_prompt_hint">Huangerにどう話してほしい？例：ボスと呼んで、短めに</string>
+    <string name="persona_save">保存</string>
+    <string name="persona_delete">削除</string>
+    <string name="persona_safety_note">人格は口調と呼び方だけを変えます。安全ルール、確認、Huangerができることは変わりません。</string>
+    <string name="persona_read_section">読み上げ</string>
+    <string name="persona_auto_read">返信を自動で読み上げる</string>
+    <string name="persona_auto_read_sub">端末の音声合成を使い、アップロードしません</string>
+    <string name="persona_for_chat">このチャットの人格</string>
+    <string name="persona_chat_applied">人格を変更しました。次のメッセージから有効です</string>
+    <string name="persona_invalid">名前と説明を入力してください（%1$d 文字まで）</string>
+    <string name="persona_deleted">削除された人格（標準を使用）</string>
+</resources>

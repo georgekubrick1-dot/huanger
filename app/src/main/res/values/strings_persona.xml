@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="chat_read_aloud">Read aloud</string>
+    <string name="chat_read_aloud_stop">Stop reading</string>
+    <string name="chat_read_aloud_failed">Can\'t read aloud: no text-to-speech engine on this phone</string>
+    <string name="chat_read_aloud_empty">Nothing to read</string>
+    <string name="persona_title">Persona &amp; read aloud</string>
+    <string name="persona_settings_sub">How Huanger talks to you, and reading replies aloud</string>
+    <string name="persona_new_chats">New chats use</string>
+    <string name="persona_default_name">Huanger (default)</string>
+    <string name="persona_default_desc">The usual Huanger</string>
+    <string name="persona_warm">Warm</string>
+    <string name="persona_warm_desc">Gentle and encouraging</string>
+    <string name="persona_brief">Brief</string>
+    <string name="persona_brief_desc">Straight to the point, no small talk</string>
+    <string name="persona_playful">Playful</string>
+    <string name="persona_playful_desc">Lively, with a light joke now and then</string>
+    <string name="persona_formal">Formal</string>
+    <string name="persona_formal_desc">Polite and formal</string>
+    <string name="persona_custom">My personas</string>
+    <string name="persona_add">Add a persona</string>
+    <string name="persona_edit">Edit persona</string>
+    <string name="persona_name_hint">Name</string>
+    <string name="persona_prompt_hint">How should Huanger talk to you? e.g. call me boss, keep replies short</string>
+    <string name="persona_save">Save</string>
+    <string name="persona_delete">Delete</string>
+    <string name="persona_safety_note">A persona only changes tone and how Huanger addresses you. Safety rules, confirmations and what Huanger can do stay the same.</string>
+    <string name="persona_read_section">Read aloud</string>
+    <string name="persona_auto_read">Read replies aloud automatically</string>
+    <string name="persona_auto_read_sub">Uses the phone\'s own text-to-speech; nothing is uploaded</string>
+    <string name="persona_for_chat">Persona for this chat</string>
+    <string name="persona_chat_applied">Persona changed. It applies from the next message</string>
+    <string name="persona_invalid">Enter a name and a description (up to %1$d characters)</string>
+    <string name="persona_deleted">Deleted persona (using default)</string>
+</resources>

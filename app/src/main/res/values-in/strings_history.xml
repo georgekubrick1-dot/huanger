@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="chat_read_aloud_on">Bacakan: aktif</string>
+    <string name="chat_read_aloud_off">Bacakan: nonaktif</string>
+    <string name="chat_history">Riwayat</string>
+    <string name="history_title">Riwayat</string>
+    <string name="history_new_topic">Obrolan baru</string>
+    <string name="history_new_topic_hint">Mulai dari awal: riwayat obrolan ini tidak disertakan; memori, keahlian, dan alat tetap tersedia.</string>
+    <string name="history_empty">Belum ada topik</string>
+    <string name="history_topics_count">%1$d topik</string>
+    <string name="history_delete_topic">Hapus topik ini</string>
+    <string name="history_delete_topic_title">Hapus topik ini?</string>
+    <string name="history_delete_topic_body">Pesan di “%1$s” akan dihapus dari ponsel ini. Bagian lain obrolan tetap ada.</string>
+    <string name="history_select">Pilih</string>
+    <string name="history_select_all">Pilih semua</string>
+    <string name="history_select_none">Batalkan semua</string>
+    <string name="history_selected">%1$d dipilih</string>
+    <string name="history_delete_selected">Hapus (%1$d)</string>
+    <string name="history_select_running">Tugas sedang berjalan. Hentikan dulu</string>
+    <string name="history_search_hint">Cari chat</string>
+    <string name="history_search_results">Hasil pencarian</string>
+    <string name="history_search_empty">Tidak ada chat yang cocok dengan “%1$s”</string>
+    <string name="history_search_empty_hint">Hanya mencari judul dan pesan yang tampil di chat</string>
+    <string name="history_searching">Mencari…</string>
+    <string name="history_search_clear">Hapus pencarian</string>
+    <string name="history_search_truncated">Menampilkan %1$d hasil pertama</string>
+</resources>

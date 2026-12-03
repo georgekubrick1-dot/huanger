@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 付款卡和副屏付款验证提示(0.7.2.0 用户 11-21)。 -->
+<resources>
+    <string name="pay_card_kind">付款卡</string>
+    <string name="pay_card_title">要在%1$s付这笔钱吗？</string>
+    <string name="pay_card_app">App</string>
+    <string name="pay_card_merchant">商户</string>
+    <string name="pay_card_items">商品</string>
+    <string name="pay_card_amount">金额</string>
+    <string name="pay_card_method">支付方式</string>
+    <string name="pay_card_method_unknown">页面上没写</string>
+    <string name="pay_card_paid_before">这次已经付过一笔（%1$s）</string>
+    <string name="pay_card_confirm">确认付款</string>
+    <string name="pay_card_deny">不付了</string>
+    <string name="pay_card_note">你确认后晃儿才点付款；不回答就不付。</string>
+    <string name="pay_on_pip_hint">请在这里输入支付密码 / 验证指纹</string>
+    <string name="pay_on_pip_done">完成</string>
+    <string name="pay_on_pip_cancel">取消</string>
+</resources>

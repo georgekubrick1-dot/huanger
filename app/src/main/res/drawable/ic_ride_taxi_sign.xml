@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 打车结果卡出租车图标的车顶灯牌(橙色,代码 tint:浅色 #FD6715、深色 #EB7133)。与 ic_ride_taxi_body 叠放,同一坐标系;描图所得,估计值。 -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="32dp" android:height="32dp" android:viewportWidth="32" android:viewportHeight="32">
+    <path android:strokeColor="#FF000000" android:strokeWidth="1.3" android:strokeLineJoin="round"
+        android:pathData="M13.5,7 V2.9 H20.1 V7" />
+</vector>

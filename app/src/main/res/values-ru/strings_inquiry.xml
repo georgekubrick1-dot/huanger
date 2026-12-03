@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 0.7.2.7 询问卡、首次用到手机操作时的询问卡、应用访问授权决策卡 -->
+<resources>
+    <string name="inquiry_kind">Вопрос</string>
+    <string name="inquiry_done">Отвечено</string>
+    <string name="phone_ask_title">Чтобы управлять приложениями за вас, Huanger нужно включить управление телефоном</string>
+    <string name="phone_ask_a11y">Спец. возможности: Huanger читает экран, нажимает и вводит текст в приложениях на своём виртуальном экране.</string>
+    <string name="phone_ask_adb">Отладка по Wi-Fi (ADB): запускает встроенного помощника, чтобы приложения открывались на этом виртуальном экране.</string>
+    <string name="phone_ask_wifi">Для отладки по Wi-Fi при настройке нужно подключение к Wi-Fi. Это ограничение Android, ваши данные никуда не загружаются, и после настройки оставаться подключённым не нужно.</string>
+    <string name="phone_ask_safety">Центр безопасности защищает вас четырьмя способами:</string>
+    <string name="phone_ask_open">Включить управление телефоном</string>
+    <string name="phone_ask_skip">Не сейчас</string>
+    <string name="phone_ask_skipped">Пользователь решил в этот раз не включать управление телефоном.</string>
+    <string name="appaccess_ask_new">Huanger ещё не получил доступ к «%1$s», поэтому не может его читать и управлять им. Разрешить?</string>
+    <string name="appaccess_ask_allow_one">Разрешить это приложение</string>
+    <string name="appaccess_ask_allow_all">Разрешить все приложения</string>
+    <string name="appaccess_ask_cancel">Отмена</string>
+    <string name="appaccess_default_deny">Спрашивать о новых приложениях</string>
+    <string name="appaccess_default_deny_sub">Неразрешённые приложения по умолчанию выключены; Huanger спросит перед использованием.</string>
+</resources>

@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 0.6.17 生成安排时申请安排提醒的悬浮(横幅)通知 -->
+<resources>
+    <string name="channel_agenda">Plan reminders</string>
+    <string name="notif_agenda_when">When something you planned is due</string>
+    <string name="agenda_headsup_title">Let plan reminders pop up</string>
+    <string name="agenda_headsup_body">When something you planned is due, the reminder pops up at the top of the screen so you won’t miss it.</string>
+    <string name="agenda_headsup_hint_permission">Tap “Turn on”, then allow Xianhuang to send notifications.</string>
+    <string name="agenda_headsup_hint_app">Tap “Turn on”, then turn on “Allow notifications” for Xianhuang.</string>
+    <string name="agenda_headsup_hint_channel">Tap “Turn on”, then turn on “%1$s” for “%2$s”.</string>
+    <string name="agenda_headsup_hint_brand">Tap “Turn on”, then turn on “%1$s” in Xianhuang’s notification settings.</string>
+    <string name="agenda_headsup_go">Turn on</string>
+    <string name="agenda_headsup_later">Not now</string>
+    <string name="headsup_switch_xiaomi">Floating notifications</string>
+    <string name="headsup_switch_huawei">Banners</string>
+    <string name="headsup_switch_oppo">Banner notifications</string>
+    <string name="headsup_switch_vivo">Floating notifications</string>
+    <string name="headsup_switch_samsung">Pop-up notifications</string>
+    <string name="headsup_switch_other">Pop on screen</string>
+</resources>

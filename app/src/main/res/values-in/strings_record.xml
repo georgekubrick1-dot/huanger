@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 录制路书(docs/dev/route-recording.md) -->
+<resources>
+    <string name="rb_recorded_share">Bagikan</string>
+    <string name="rb_done_recorded">Panduan rekaman dibagikan</string>
+    <string name="rec_entry">Rekam buku rute</string>
+    <string name="rec_entry_note">Tunjukkan sekali sendiri untuk membuat buku rute</string>
+    <string name="rec_entry_go">Rekam</string>
+    <string name="rec_none">Tidak ada</string>
+    <string name="rec_edit">Ubah</string>
+    <string name="rec_start">Mulai rekam</string>
+    <string name="rec_notice_busy">Ada tugas yang berjalan. Rekam setelah selesai</string>
+    <string name="rec_kickoff">Saya ingin memakai «Rekam buku rute» di Xianhuang: peragakan tugas sekali dengan tangan di layar kedua untuk membuat buku rute</string>
+    <string name="rec_confirm_card">Konfirmasi yang akan direkam:\nAplikasi: %1$s\nTujuan: %2$s\nSelesai saat: %3$s\nBerhenti untuk konfirmasi di: %4$s\nAplikasi akan terbuka di layar kedua Xianhuang dan kamu mengoperasikannya sendiri di sana. Teks yang diketik, kata sandi, dan kode tidak disimpan. Setelah selesai, ketuk «Selesai merekam» di kiri atas untuk mengakhiri rekaman.</string>
+    <string name="rec_confirm_card_foreground">Konfirmasi yang akan direkam:\nAplikasi: %1$s\nTujuan: %2$s\nSelesai saat: %3$s\nBerhenti untuk konfirmasi di: %4$s\nAplikasi akan terbuka di layar ponselmu dan kamu mengoperasikannya sendiri di sana. Teks yang diketik, kata sandi, dan kode tidak disimpan. Setelah selesai, ketuk «Selesai merekam» di kiri atas untuk mengakhiri rekaman.</string>
+    <string name="rec_offer_title">Rekaman selesai. Bagikan sebagai buku rute?</string>
+    <string name="rec_save_skill">Simpan titik konfirmasi sebagai keterampilan saya</string>
+    <string name="rec_save_skill_note">Membuat draf di “Menunggu”; baru dipakai setelah Anda menerimanya</string>
+    <string name="rec_save_skill_done">Ditambahkan ke “Menunggu” di halaman Keterampilan; baru dipakai setelah Anda menerimanya</string>
+    <string name="rec_too_short_title">Lanjut merekam?</string>
+    <string name="rec_too_short_body">Baru %1$d langkah yang terekam; buku rute butuh minimal %2$d. Jika selesai sekarang, buku rute tidak dibuat. Merekam berarti kamu sendiri yang memperagakan, bukan menyerahkan ke Huanger.</string>
+    <string name="rec_too_short_keep">Lanjut merekam</string>
+    <string name="rec_too_short_finish">Tetap selesai</string>
+</resources>

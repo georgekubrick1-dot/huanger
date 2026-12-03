@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- 0.7.1 安全设置呈现:应用访问三档、解除限制、确认卡超时按取消 -->
+    <string name="askfirst_title_app_step">Bertindak di %1$s?</string>
+    <string name="askfirst_detail_app_step">Anda mengatur %1$s agar setiap langkah dikonfirmasi di Pusat keamanan › Izin aplikasi › Akses aplikasi. Huanger akan mengetuk atau mengetik di aplikasi itu.</string>
+    <string name="askfirst_always_app_step">Izinkan %1$s untuk sisa tugas ini</string>
+    <string name="appaccess_tier_off">Jangan sentuh</string>
+    <string name="appaccess_tier_step">Konfirmasi tiap langkah</string>
+    <string name="appaccess_tier_normal">Normal</string>
+    <string name="appaccess_tier_suggested">Disarankan: %1$s</string>
+    <string name="appaccess_tier_title">Aturan untuk %1$s</string>
+    <string name="appaccess_apply_advice">Terapkan saran</string>
+    <string name="appaccess_apply_advice_body">Aplikasi pembayaran, bank, dan sekuritas menjadi Jangan sentuh dan aplikasi chat menjadi Konfirmasi tiap langkah. Yang sudah Anda atur lebih ketat tetap. Tidak ada yang berubah sebelum Anda mengetuk Terapkan.</string>
+    <string name="appaccess_apply">Terapkan</string>
+    <string name="appaccess_loosen_title">Longgarkan aturan ini?</string>
+    <string name="appaccess_loosen_body">%1$s: %2$s → %3$s. Pemeriksaan di aplikasi ini berkurang, dan yang dikirim atau diajukan di sana tidak bisa ditarik kembali.</string>
+    <string name="appaccess_loosen_confirm">Tetap longgarkan</string>
+    <string name="unlock_risk_title">Sebelum membuka: %1$s</string>
+    <string name="unlock_risk_body">Huanger akan menangani langkah ini sendiri dan tidak berhenti untuk bertanya.\n• Halaman, obrolan, atau file bisa berisi instruksi yang dibuat untuk menipu AI.\n• Satu langkah keliru di sini bisa mengenai akun, uang, data, atau ponsel itu sendiri.\n• Nyalakan untuk tugas yang sedang dikerjakan lalu matikan.\n• Autentikasi pembayaran selalu dilakukan oleh Anda sendiri.</string>
+    <string name="unlock_hold">Tahan untuk mengaktifkan</string>
+    <string name="unlock_hold_hint">Terus tahan sekitar 1,5 detik</string>
+    <string name="card_expiry_title">Kartu tanpa jawaban dianggap batal</string>
+    <string name="card_expiry_sub_off">Mati: Huanger menunggu pilihan Anda (hingga 10 menit)</string>
+    <string name="card_expiry_sub_on">Tanpa pilihan dalam %1$d detik, langkah itu dibatalkan</string>
+</resources>

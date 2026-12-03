@@ -1,0 +1,2 @@
+Look-only check of a delivery order. Open {{app}} ({{pkg}}), go to 我的 › 订单 (or 订单) and open the order from {{shop}} (order {{order}}, expected {{eta}}). Read its status. You may only open, tap into, scroll and go back; never order, pay, cancel, urge, contact the shop or rider, rate, or type anything.
+Report met=true if the order was delivered, the rider is close (about 1 km or under, 即将送达, 骑手已到附近), or the order was cancelled or refunded. Report met=false if it is still being prepared or on the way and not close. value: the status line as shown, e.g. 「骑手距您 800 米」.

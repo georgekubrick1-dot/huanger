@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 0.7.2.7 询问卡、首次用到手机操作时的询问卡、应用访问授权决策卡 -->
+<resources>
+    <string name="inquiry_kind">Pergunta</string>
+    <string name="inquiry_done">Respondido</string>
+    <string name="phone_ask_title">Para operar apps do celular por você, o Huanger precisa do controle do celular ativado</string>
+    <string name="phone_ask_a11y">Acessibilidade: deixa o Huanger ler a tela e tocar ou digitar nos apps na própria tela virtual.</string>
+    <string name="phone_ask_adb">Depuração sem fio (ADB): inicia o assistente integrado para os apps abrirem nessa tela virtual.</string>
+    <string name="phone_ask_wifi">A depuração sem fio precisa de uma rede Wi-Fi durante a configuração. É uma regra do Android, não um envio dos seus dados, e depois você não precisa continuar conectado.</string>
+    <string name="phone_ask_safety">A Central de segurança protege você de quatro formas:</string>
+    <string name="phone_ask_open">Ativar controle do celular</string>
+    <string name="phone_ask_skip">Agora não</string>
+    <string name="phone_ask_skipped">O usuário escolheu não ativar o controle do celular desta vez.</string>
+    <string name="appaccess_ask_new">O Huanger ainda não tem acesso a “%1$s”, então não pode ler nem operar esse app. Permitir?</string>
+    <string name="appaccess_ask_allow_one">Permitir este app</string>
+    <string name="appaccess_ask_allow_all">Permitir todos os apps</string>
+    <string name="appaccess_ask_cancel">Cancelar</string>
+    <string name="appaccess_default_deny">Perguntar antes de apps novos</string>
+    <string name="appaccess_default_deny_sub">Apps que você não permitiu ficam desativados; o Huanger pergunta antes de usar.</string>
+</resources>

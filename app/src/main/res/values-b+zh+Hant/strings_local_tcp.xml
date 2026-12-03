@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="phone_local_tcp_title">連接已啟用的本機 ADB 連接埠</string>
+    <string name="phone_local_tcp_body">僅用於已由其他裝置啟用本機 ADB TCP 的情況。填寫啟用時使用的連接埠，再在手機的偵錯授權視窗中允許閒晃的金鑰。只連接這台手機，不接受遠端位址。傳統 ADB 不加密，請使用可信任的網路，用完關閉；重新啟動後可能需要重新啟用。</string>
+    <string name="phone_local_tcp_note">閒晃會重新連接選定的本機 TCP 連接埠；若重新啟動後連接埠關閉，需要從外部重新啟用。Android 10 可以顯示副螢幕 App，但本版本無法安全地自動操作副螢幕，因為跨螢幕無障礙視窗需要 Android 11。聊天、網頁和沙箱仍可使用。</string>
+    <string name="phone_local_tcp_port">已啟用的本機 TCP 連接埠</string>
+    <string name="phone_local_tcp_connect">連接本機連接埠</string>
+    <string name="phone_local_tcp_rejected">請確認連接埠仍已啟用、USB 偵錯已開啟，並允許閒晃的偵錯金鑰，再在這裡重試。不需要無線配對碼。</string>
+    <string name="phone_local_tcp_ready">本機助手已連接</string>
+    <string name="phone_local_tcp_use_wireless">清除本機連接，改用無線配對</string>
+    <string name="phone_local_tcp_disconnect">忘記本機連接</string>
+    <string name="phone_local_tcp_disconnect_body">停止助手，刪除閒晃儲存的連接埠和偵錯金鑰。這不會關閉系統的 ADB TCP 連接埠；用完請另行關閉偵錯。</string>
+</resources>

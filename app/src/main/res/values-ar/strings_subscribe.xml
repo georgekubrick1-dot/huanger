@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- 0.6.17 账号与会员页：邀请码区域（去使用、达人已邀/额度）与「订阅和购买点数」合并模块、升级折算预览 -->
+    <string name="invite_label">رموز الدعوة الخاصة بي</string>
+    <string name="invite_use">استخدام</string>
+    <string name="invite_used">مستخدم</string>
+    <string name="invite_full">اكتمل العدد</string>
+    <string name="invite_copied">تم نسخ رمز الدعوة ورابط التنزيل. الصقهما لإرسالهما إلى صديق.</string>
+    <string name="invite_share_text">أستخدم Xianhuang. رمز الدعوة %1$s. التنزيل: %2$s</string>
+    <string name="invite_footer">كل رمز يُستخدم مرة واحدة. عندما يسجّل صديق به يظهر كمستخدم.</string>
+    <string name="invite_daily">المستخدم اليوم: %1$d / %2$d. يُعاد التعيين عند منتصف الليل (بتوقيت بكين).</string>
+    <string name="invite_footer_kol">رموز صنّاع المحتوى يستخدمها عدة أشخاص. الأرقام: المدعوون / الحصة.</string>
+    <string name="sub_label">الاشتراك وشراء النقاط</string>
+    <string name="sub_free">الخطة المجانية</string>
+    <string name="sub_until">صالح حتى %1$s</string>
+    <string name="sub_plans">العضوية</string>
+    <string name="sub_points">حزم النقاط</string>
+    <string name="sub_per_month">‏¥%1$s/شهريًا</string>
+    <string name="sub_price">‏¥%1$s</string>
+    <string name="sub_open">اشترك</string>
+    <string name="sub_renew">جدّد</string>
+    <string name="sub_upgrade">ترقية</string>
+    <string name="sub_downgrade">حجز</string>
+    <string name="sub_current">الحالية</string>
+    <string name="sub_buy">شراء</string>
+    <string name="sub_rules">كل خطة مدتها 30 يومًا وتنتهي نقاط العضوية معها. تجديد الخطة نفسها يمددها. الترقية تسري فورًا: تُخصم الأيام المتبقية من خطتك الحالية (من الغد بتوقيت بكين) وينتهي باقي الخطة القديمة. الخطة الأدنى تبدأ بعد انتهاء الحالية. لا استرداد.</string>
+    <string name="sub_points_rules">النقاط المشتراة لا تنتهي وتُستخدم بعد نقاط العضوية والنقاط الأسبوعية.</string>
+    <string name="quote_price">سعر الخطة</string>
+    <string name="quote_credit">خصم الأيام المتبقية</string>
+    <string name="quote_credit_days">خصم %1$d يومًا متبقيًا</string>
+    <string name="quote_invoiced_short">صدرت فاتورة، بلا خصم</string>
+    <string name="quote_pay">المبلغ المستحق</string>
+    <string name="quote_capped">بلغ الخصم حده؛ الحد الأدنى للدفع ¥0.01.</string>
+    <string name="quote_new_period">الخطة الجديدة: %1$s – %2$s</string>
+    <string name="quote_invoiced">صدرت فاتورة لهذا الطلب، فلا تُخصم أيامه المتبقية.</string>
+    <string name="quote_line">%1$s · متبقٍ %2$d يومًا</string>
+</resources>

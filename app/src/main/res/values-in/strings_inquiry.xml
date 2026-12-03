@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 0.7.2.7 询问卡、首次用到手机操作时的询问卡、应用访问授权决策卡 -->
+<resources>
+    <string name="inquiry_kind">Tanya</string>
+    <string name="inquiry_done">Sudah dibalas</string>
+    <string name="phone_ask_title">Agar Huanger bisa mengoperasikan aplikasi untukmu, kontrol ponsel perlu diaktifkan</string>
+    <string name="phone_ask_a11y">Aksesibilitas: memungkinkan Huanger membaca layar serta mengetuk dan mengetik di aplikasi pada layar virtualnya sendiri.</string>
+    <string name="phone_ask_adb">Debugging nirkabel (ADB): menjalankan asisten bawaan agar aplikasi bisa dibuka di layar virtual itu.</string>
+    <string name="phone_ask_wifi">Debugging nirkabel perlu tersambung ke Wi-Fi saat diatur. Ini batasan sistem Android, bukan mengunggah datamu, dan setelah itu kamu tidak perlu terus tersambung.</string>
+    <string name="phone_ask_safety">Pusat keamanan melindungimu dengan empat cara:</string>
+    <string name="phone_ask_open">Aktifkan kontrol ponsel</string>
+    <string name="phone_ask_skip">Tidak kali ini</string>
+    <string name="phone_ask_skipped">Pengguna memilih tidak mengaktifkan kontrol ponsel kali ini.</string>
+    <string name="appaccess_ask_new">Huanger belum diberi akses ke “%1$s”, jadi tidak bisa membaca atau mengoperasikannya. Izinkan?</string>
+    <string name="appaccess_ask_allow_one">Izinkan aplikasi ini</string>
+    <string name="appaccess_ask_allow_all">Izinkan semua aplikasi</string>
+    <string name="appaccess_ask_cancel">Batal</string>
+    <string name="appaccess_default_deny">Tanya saya untuk aplikasi baru</string>
+    <string name="appaccess_default_deny_sub">Aplikasi yang belum diizinkan nonaktif secara default; Huanger bertanya dulu sebelum memakainya.</string>
+</resources>

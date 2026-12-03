@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- 0.7.1 安全设置呈现:应用访问三档、解除限制、确认卡超时按取消 -->
+    <string name="askfirst_title_app_step">要在%1$s里操作吗？</string>
+    <string name="askfirst_detail_app_step">你在「安全中心 › 应用权限 › 应用访问」里把%1$s设成了每一步都确认。晃儿接下来要在它里面点按或输入。</string>
+    <string name="askfirst_always_app_step">本任务里%1$s都允许</string>
+    <string name="appaccess_tier_off">不碰</string>
+    <string name="appaccess_tier_step">每一步都确认</string>
+    <string name="appaccess_tier_normal">照常</string>
+    <string name="appaccess_tier_suggested">建议：%1$s</string>
+    <string name="appaccess_tier_title">%1$s 的规则</string>
+    <string name="appaccess_apply_advice">按建议设置</string>
+    <string name="appaccess_apply_advice_body">支付、银行、券商类 App 设为不碰，聊天 App 设为每一步都确认；你已设得更严的不变。点「设置」之前什么都不改。</string>
+    <string name="appaccess_apply">设置</string>
+    <string name="appaccess_loosen_title">放宽这条规则？</string>
+    <string name="appaccess_loosen_body">%1$s：%2$s → %3$s。放宽后晃儿在这个 App 里少了确认，在里面发出、提交的内容收不回。</string>
+    <string name="appaccess_loosen_confirm">仍要放宽</string>
+    <string name="unlock_risk_title">开启前请看：%1$s</string>
+    <string name="unlock_risk_body">晃儿会自己处理这类步骤，中途不再停下来跟你确认。\n• 页面、聊天或文件里可能藏着专门骗 AI 的指令。\n• 这里走错一步，可能波及你的账号、钱、资料或手机本身。\n• 建议做完手头这件事就关掉。\n• 付款验证始终由你本人完成。</string>
+    <string name="unlock_hold">按住开启</string>
+    <string name="unlock_hold_hint">继续按住约 1.5 秒</string>
+    <string name="card_expiry_title">确认卡超时按取消</string>
+    <string name="card_expiry_sub_off">关：晃儿等你选（最多 10 分钟）</string>
+    <string name="card_expiry_sub_on">%1$d 秒没选就取消这一步</string>
+</resources>

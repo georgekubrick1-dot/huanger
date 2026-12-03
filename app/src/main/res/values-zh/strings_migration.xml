@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- 包名迁移(ai.xianhuang.agent → xianhuang.mobile) -->
+    <string name="migrate_update_title">迁移到新版闲晃</string>
+    <string name="migrate_install_hint">闲晃换了新包名，新版会作为另一个 App 安装，装好后打开新版登录即可。本机的聊天记录不会带过去。</string>
+    <string name="migrate_ready_title">新版闲晃已装好</string>
+    <string name="migrate_ready_body">打开新版闲晃，用同一个账号登录就能继续用。旧版不再更新，建议卸载，免得两个闲晃同时占用无障碍和通知。本机的聊天记录不会带过去。</string>
+    <string name="migrate_open_new">打开新版</string>
+    <string name="migrate_uninstall_old">卸载旧版</string>
+    <string name="migrate_offer_title">闲晃有新版了</string>
+    <string name="migrate_offer_body">新版闲晃换了包名，需要另外安装一次。现在下载？</string>
+    <string name="migrate_offer_go">去下载</string>
+    <string name="legacy_left_title">卸载旧版闲晃</string>
+    <string name="legacy_left_body">手机上还装着旧版闲晃，它不再更新。卸载它，免得两个闲晃同时占用无障碍和通知。旧版里的聊天记录不会带过来。</string>
+</resources>

@@ -1,0 +1,18 @@
+<resources>
+    <string name="devreport_sending">Mengirim…</string>
+    <string name="devreport_already">Sudah dilaporkan di perangkat ini</string>
+    <string name="devreport_again_sub">Ada perkembangan baru sejak laporan terakhir. Bisa dilaporkan lagi</string>
+    <string name="devreport_success_copied">Laporan diterima. ID percakapan disalin: %1$s</string>
+    <string name="devreport_success_copy_failed">Laporan diterima, tetapi penyalinan gagal. ID percakapan: %1$s</string>
+    <string name="devreport_copy_failed">Tidak dapat menyalin ID percakapan</string>
+    <string name="devreport_partial">Rekaman diunggah, laporan belum dikonfirmasi. Coba lagi secara manual: %1$s</string>
+    <string name="feedback_received">Masukan diterima. Terima kasih</string>
+    <string name="feedback_failed">Tidak dapat mengirim. Coba lagi: %1$s</string>
+    <string name="feedback_title">Kirim masukan ke Xianhuang</string>
+    <string name="feedback_hint">Apa masalahnya atau apa yang Anda harapkan dari Xianhuang?</string>
+    <string name="feedback_send">Kirim</string>
+    <string name="devreport_again_confirm_title">Percakapan ini sudah dilaporkan. Laporkan lagi?</string>
+    <string name="devreport_again_confirm_body">Akan dikirim sebagai laporan baru dengan ID baru. Laporan sebelumnya tetap ada. Anda bisa menambahkan catatan di bawah.</string>
+    <string name="devreport_again_description_hint">Tambahkan catatan (opsional): apa yang perlu dicek kali ini</string>
+    <string name="devreport_again_ok">Laporkan lagi</string>
+</resources>

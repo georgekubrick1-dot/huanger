@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- 0.7.1 安全设置呈现:应用访问三档、解除限制、确认卡超时按取消 -->
+    <string name="askfirst_title_app_step">Act in %1$s?</string>
+    <string name="askfirst_detail_app_step">You set %1$s to confirm every step in Safety center › App permissions › App access. Huanger is about to tap or type in it.</string>
+    <string name="askfirst_always_app_step">Allow %1$s for the rest of this task</string>
+    <string name="appaccess_tier_off">Off limits</string>
+    <string name="appaccess_tier_step">Confirm every step</string>
+    <string name="appaccess_tier_normal">Normal</string>
+    <string name="appaccess_tier_suggested">Suggested: %1$s</string>
+    <string name="appaccess_tier_title">Rule for %1$s</string>
+    <string name="appaccess_apply_advice">Apply suggestions</string>
+    <string name="appaccess_apply_advice_body">Payment, bank and brokerage apps become Off limits and the chat app becomes Confirm every step. Apps you already set stricter stay as they are. Nothing changes until you tap Apply.</string>
+    <string name="appaccess_apply">Apply</string>
+    <string name="appaccess_loosen_title">Loosen this rule?</string>
+    <string name="appaccess_loosen_body">%1$s: %2$s → %3$s. Huanger can then act in this app with fewer checks, and what it sends or submits there can\'t be taken back.</string>
+    <string name="appaccess_loosen_confirm">Loosen anyway</string>
+    <string name="unlock_risk_title">Before lifting: %1$s</string>
+    <string name="unlock_risk_body">Huanger will handle these steps on its own and will no longer stop to check with you.\n• A page, chat or file could contain instructions written to trick the AI.\n• A wrong step here can reach your accounts, money, data or the phone itself.\n• Turn it on for the job at hand and switch it off afterwards.\n• Payment authentication always stays with you.</string>
+    <string name="unlock_hold">Hold to turn on</string>
+    <string name="unlock_hold_hint">Keep holding for about 1.5 seconds</string>
+    <string name="card_expiry_title">Unanswered cards count as cancel</string>
+    <string name="card_expiry_sub_off">Off: Huanger waits for your choice (up to 10 minutes)</string>
+    <string name="card_expiry_sub_on">No choice within %1$d seconds cancels that step</string>
+</resources>

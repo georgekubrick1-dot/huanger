@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 0.6.17 生成安排时申请安排提醒的悬浮(横幅)通知 -->
+<resources>
+    <string name="channel_agenda">予定のリマインダー</string>
+    <string name="notif_agenda_when">予定の時刻になったとき</string>
+    <string name="agenda_headsup_title">予定のリマインダーをポップアップ表示</string>
+    <string name="agenda_headsup_body">予定の時刻になると、画面上部にリマインダーがポップアップ表示されるので見逃しません。</string>
+    <string name="agenda_headsup_hint_permission">「オンにする」をタップし、Xianhuang の通知を許可してください。</string>
+    <string name="agenda_headsup_hint_app">「オンにする」をタップし、Xianhuang の「通知を許可」をオンにしてください。</string>
+    <string name="agenda_headsup_hint_channel">「オンにする」をタップし、「%2$s」の「%1$s」をオンにしてください。</string>
+    <string name="agenda_headsup_hint_brand">「オンにする」をタップし、Xianhuang の通知設定で「%1$s」をオンにしてください。</string>
+    <string name="agenda_headsup_go">オンにする</string>
+    <string name="agenda_headsup_later">後で</string>
+    <string name="headsup_switch_xiaomi">フローティング通知</string>
+    <string name="headsup_switch_huawei">バナー通知</string>
+    <string name="headsup_switch_oppo">バナー通知</string>
+    <string name="headsup_switch_vivo">フローティング通知</string>
+    <string name="headsup_switch_samsung">ポップアップ通知</string>
+    <string name="headsup_switch_other">画面にポップアップ表示</string>
+</resources>

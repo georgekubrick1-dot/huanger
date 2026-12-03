@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="chat_read_aloud">Прочитать вслух</string>
+    <string name="chat_read_aloud_stop">Остановить чтение</string>
+    <string name="chat_read_aloud_failed">Не удалось прочитать: на телефоне нет движка синтеза речи</string>
+    <string name="chat_read_aloud_empty">Нечего читать</string>
+    <string name="persona_title">Характер и чтение вслух</string>
+    <string name="persona_settings_sub">Как Huanger говорит с вами и чтение ответов</string>
+    <string name="persona_new_chats">Новые чаты используют</string>
+    <string name="persona_default_name">Huanger (по умолчанию)</string>
+    <string name="persona_default_desc">Обычный Huanger</string>
+    <string name="persona_warm">Тёплый</string>
+    <string name="persona_warm_desc">Мягкий и ободряющий</string>
+    <string name="persona_brief">Краткий</string>
+    <string name="persona_brief_desc">Только суть, без любезностей</string>
+    <string name="persona_playful">Весёлый</string>
+    <string name="persona_playful_desc">Живой, иногда с лёгкой шуткой</string>
+    <string name="persona_formal">Официальный</string>
+    <string name="persona_formal_desc">Вежливый и официальный</string>
+    <string name="persona_custom">Мои характеры</string>
+    <string name="persona_add">Добавить характер</string>
+    <string name="persona_edit">Изменить характер</string>
+    <string name="persona_name_hint">Название</string>
+    <string name="persona_prompt_hint">Как Huanger говорить с вами? Например: зови меня шеф, отвечай коротко</string>
+    <string name="persona_save">Сохранить</string>
+    <string name="persona_delete">Удалить</string>
+    <string name="persona_safety_note">Характер меняет только тон и обращение. Правила безопасности, подтверждения и возможности Huanger не меняются.</string>
+    <string name="persona_read_section">Чтение вслух</string>
+    <string name="persona_auto_read">Читать ответы автоматически</string>
+    <string name="persona_auto_read_sub">Используется синтез речи телефона, ничего не загружается</string>
+    <string name="persona_for_chat">Характер этого чата</string>
+    <string name="persona_chat_applied">Характер изменён. Действует со следующего сообщения</string>
+    <string name="persona_invalid">Введите название и описание (до %1$d символов)</string>
+    <string name="persona_deleted">Удалённый характер (по умолчанию)</string>
+</resources>

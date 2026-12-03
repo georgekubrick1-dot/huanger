@@ -1,0 +1,2769 @@
+{
+  "schema": 4,
+  "revision": 7,
+  "updated": "2026-11-19",
+  "categories": ["life", "travel", "office", "docs", "search", "finance", "dev", "design", "maps"],
+  "connectors": [
+    {
+      "id": "feishu",
+      "name": "Feishu",
+      "nameZh": "飞书",
+      "iconUrl": "https://api.example.com/v1/huanger/connectors/icons/feishu",
+      "category": "office",
+      "region": "cn",
+      "description": {
+        "zh": "读写搜索云文档、多维表格、消息与群组",
+        "en": "Read, write and search Feishu docs, Base, chats"
+      },
+      "url": "https://mcp.feishu.cn/mcp",
+      "transport": "streamable-http",
+      "auth": {
+        "methods": [
+          { "type": "app", "packages": ["com.ss.android.lark"], "dcr": true },
+          { "type": "oauth", "dcr": true }
+        ]
+      },
+      "mainland": "yes",
+      "source": "https://open.feishu.cn/document/mcp_open_tools/end-user-use-remote-mcp-server",
+      "official": true
+    },
+    {
+      "id": "lark",
+      "name": "Lark",
+      "iconUrl": "https://api.example.com/v1/huanger/connectors/icons/lark",
+      "category": "office",
+      "region": "intl",
+      "description": {
+        "zh": "飞书国际版的文档、多维表格与消息",
+        "en": "Lark docs, Base and chats (international)"
+      },
+      "url": "https://mcp.larksuite.com/mcp",
+      "transport": "streamable-http",
+      "auth": { "methods": [{ "type": "oauth", "dcr": true }] },
+      "mainland": "unknown",
+      "source": "https://open.larksuite.com/document/mcp_open_tools/end-user-use-remote-mcp-server",
+      "official": true
+    },
+    {
+      "id": "tencent-docs",
+      "name": "Tencent Docs",
+      "nameZh": "腾讯文档",
+      "iconUrl": "https://api.example.com/v1/huanger/connectors/icons/tencent-docs",
+      "category": "docs",
+      "region": "cn",
+      "description": {
+        "zh": "创建、查询、编辑在线文档和智能表格",
+        "en": "Create, find and edit Tencent Docs and smart sheets"
+      },
+      "url": "https://docs.qq.com/openapi/mcp",
+      "transport": "streamable-http",
+      "auth": {
+        "methods": [
+          { "type": "app", "packages": ["com.tencent.docs"], "dcr": true },
+          { "type": "oauth", "dcr": true }
+        ]
+      },
+      "mainland": "yes",
+      "source": "https://docs.qq.com/open/document/mcp/",
+      "official": true
+    },
+    {
+      "id": "notion",
+      "name": "Notion",
+      "iconUrl": "https://api.example.com/v1/huanger/connectors/icons/notion",
+      "category": "docs",
+      "region": "intl",
+      "description": {
+        "zh": "搜索和编辑 Notion 页面与数据库",
+        "en": "Search and edit Notion pages and databases"
+      },
+      "url": "https://mcp.notion.com/mcp",
+      "transport": "streamable-http",
+      "auth": { "methods": [{ "type": "oauth", "dcr": true }] },
+      "mainland": "unknown",
+      "source": "https://developers.notion.com/docs/mcp",
+      "official": true
+    },
+    {
+      "id": "atlassian",
+      "name": "Atlassian (Jira & Confluence)",
+      "nameZh": "Jira 与 Confluence",
+      "iconUrl": "https://api.example.com/v1/huanger/connectors/icons/atlassian",
+      "category": "office",
+      "region": "intl",
+      "description": {
+        "zh": "查 Jira 工单、读写 Confluence 页面",
+        "en": "Jira issues and Confluence pages"
+      },
+      "url": "https://mcp.atlassian.com/v2/mcp",
+      "transport": "streamable-http",
+      "auth": { "methods": [{ "type": "oauth", "dcr": true }] },
+      "mainland": "unknown",
+      "source": "https://support.atlassian.com/atlassian-rovo-mcp-server/docs/getting-started-with-the-atlassian-remote-mcp-server/",
+      "official": true
+    },
+    {
+      "id": "airtable",
+      "name": "Airtable",
+      "iconUrl": "https://api.example.com/v1/huanger/connectors/icons/airtable",
+      "category": "office",
+      "region": "intl",
+      "description": {
+        "zh": "读写 Airtable 表格和记录",
+        "en": "Read and write Airtable bases and records"
+      },
+      "url": "https://mcp.airtable.com/mcp",
+      "transport": "streamable-http",
+      "auth": {
+        "methods": [
+          { "type": "app", "packages": ["com.formagrid.airtable"], "dcr": true },
+          { "type": "oauth", "dcr": true }
+        ]
+      },
+      "mainland": "unknown",
+      "source": "https://support.airtable.com/docs/using-the-airtable-mcp-server",
+      "official": true
+    },
+    {
+      "id": "miro",
+      "name": "Miro",
+      "iconUrl": "https://api.example.com/v1/huanger/connectors/icons/miro",
+      "category": "design",
+      "region": "intl",
+      "description": { "zh": "读取和整理 Miro 白板内容", "en": "Read and organise Miro boards" },
+      "url": "https://mcp.miro.com/",
+      "transport": "streamable-http",
+      "auth": { "methods": [{ "type": "oauth", "dcr": true }] },
+      "mainland": "unknown",
+      "source": "https://developers.miro.com/docs/miro-mcp",
+      "official": true
+    },
+    {
+      "id": "canva",
+      "name": "Canva",
+      "iconUrl": "https://api.example.com/v1/huanger/connectors/icons/canva",
+      "category": "design",
+      "region": "intl",
+      "description": {
+        "zh": "搜索、生成和编辑 Canva 设计",
+        "en": "Search, generate and edit Canva designs"
+      },
+      "url": "https://mcp.canva.com/mcp",
+      "transport": "streamable-http",
+      "auth": {
+        "methods": [
+          { "type": "app", "packages": ["com.canva.editor"], "dcr": true },
+          { "type": "oauth", "dcr": true }
+        ]
+      },
+      "mainland": "unknown",
+      "source": "https://www.canva.dev/docs/mcp/",
+      "official": true
+    },
+    {
+      "id": "figma",
+      "name": "Figma",
+      "iconUrl": "https://api.example.com/v1/huanger/connectors/icons/figma",
+      "category": "design",
+      "region": "intl",
+      "description": { "zh": "读取 Figma 设计稿与组件", "en": "Read Figma designs and components" },
+      "url": "https://mcp.figma.com/mcp",
+      "transport": "streamable-http",
+      "auth": {
+        "methods": [
+          { "type": "app", "packages": ["com.figma.mirror"], "dcr": false },
+          { "type": "oauth", "dcr": false }
+        ]
+      },
+      "status": "soon",
+      "mainland": "unknown",
+      "source": "https://developers.figma.com/docs/figma-mcp-server/remote-server-installation/",
+      "official": true
+    },
+    {
+      "id": "slack",
+      "name": "Slack",
+      "iconUrl": "https://api.example.com/v1/huanger/connectors/icons/slack",
+      "category": "office",
+      "region": "intl",
+      "description": { "zh": "搜索和发送 Slack 消息", "en": "Search and send Slack messages" },
+      "url": "https://mcp.slack.com/mcp",
+      "transport": "streamable-http",
+      "auth": {
+        "methods": [
+          { "type": "app", "packages": ["com.Slack"], "dcr": false },
+          { "type": "oauth", "dcr": false }
+        ]
+      },
+      "status": "soon",
+      "mainland": "unknown",
+      "source": "https://docs.slack.dev/ai/mcp-server",
+      "official": true
+    },
+    {
+      "id": "linear",
+      "name": "Linear",
+      "iconUrl": "https://api.example.com/v1/huanger/connectors/icons/linear",
+      "category": "office",
+      "region": "intl",
+      "description": {
+        "zh": "查找、创建和更新 Linear 任务",
+        "en": "Find, create and update Linear issues"
+      },
+      "url": "https://mcp.linear.app/mcp",
+      "transport": "streamable-http",
+      "auth": { "methods": [{ "type": "oauth", "dcr": true }] },
+      "mainland": "unknown",
+      "source": "https://linear.app/docs/mcp",
+      "official": true
+    },
+    {
+      "id": "monday",
+      "name": "monday.com",
+      "iconUrl": "https://api.example.com/v1/huanger/connectors/icons/monday",
+      "category": "office",
+      "region": "intl",
+      "description": {
+        "zh": "管理 monday.com 看板和条目",
+        "en": "Manage monday.com boards and items"
+      },
+      "url": "https://mcp.monday.com/mcp",
+      "transport": "streamable-http",
+      "auth": { "methods": [{ "type": "oauth", "dcr": true }] },
+      "mainland": "unknown",
+      "source": "https://developer.monday.com/apps/docs/mondaycom-mcp-integration",
+      "official": true
+    },
+    {
+      "id": "clickup",
+      "name": "ClickUp",
+      "iconUrl": "https://api.example.com/v1/huanger/connectors/icons/clickup",
+      "category": "office",
+      "region": "intl",
+      "description": { "zh": "管理 ClickUp 任务和文档", "en": "Manage ClickUp tasks and docs" },
+      "url": "https://mcp.clickup.com/mcp",
+      "transport": "streamable-http",
+      "auth": { "methods": [{ "type": "oauth", "dcr": true }] },
+      "mainland": "unknown",
+      "source": "https://developer.clickup.com/docs/connect-an-ai-assistant-to-clickups-mcp-server",
+      "official": true
+    },
+    {
+      "id": "asana",
+      "name": "Asana",
+      "iconUrl": "https://api.example.com/v1/huanger/connectors/icons/asana",
+      "category": "office",
+      "region": "intl",
+      "description": { "zh": "管理 Asana 项目和任务", "en": "Manage Asana projects and tasks" },
+      "url": "https://mcp.asana.com/v2/mcp",
+      "transport": "streamable-http",
+      "auth": {
+        "methods": [
+          { "type": "app", "packages": ["com.asana.app"], "dcr": false },
+          { "type": "oauth", "dcr": false }
+        ]
+      },
+      "status": "soon",
+      "mainland": "unknown",
+      "source": "https://developers.asana.com/docs/using-asanas-mcp-server",
+      "official": true
+    },
+    {
+      "id": "dida365",
+      "name": "Dida365",
+      "nameZh": "滴答清单",
+      "iconUrl": "https://api.example.com/v1/huanger/connectors/icons/dida365",
+      "category": "office",
+      "region": "cn",
+      "description": {
+        "zh": "查看、创建和完成滴答清单任务",
+        "en": "View, create and complete Dida365 tasks"
+      },
+      "url": "https://mcp.dida365.com",
+      "transport": "streamable-http",
+      "auth": {
+        "methods": [
+          { "type": "app", "packages": ["cn.ticktick.task"], "dcr": true },
+          { "type": "oauth", "dcr": true }
+        ]
+      },
+      "mainland": "yes",
+      "source": "https://help.dida365.com/articles/7438132116019216384",
+      "official": true
+    },
+    {
+      "id": "ticktick",
+      "name": "TickTick",
+      "iconUrl": "https://api.example.com/v1/huanger/connectors/icons/ticktick",
+      "category": "office",
+      "region": "intl",
+      "description": { "zh": "滴答清单国际版的任务管理", "en": "Manage TickTick tasks" },
+      "url": "https://mcp.ticktick.com",
+      "transport": "streamable-http",
+      "auth": {
+        "methods": [
+          { "type": "app", "packages": ["com.ticktick.task"], "dcr": true },
+          { "type": "oauth", "dcr": true }
+        ]
+      },
+      "mainland": "unknown",
+      "source": "https://help.ticktick.com/articles/7438129581631995904",
+      "official": true
+    },
+    {
+      "id": "todoist",
+      "name": "Todoist",
+      "iconUrl": "https://api.example.com/v1/huanger/connectors/icons/todoist",
+      "category": "office",
+      "region": "intl",
+      "description": { "zh": "管理 Todoist 任务与项目", "en": "Manage Todoist tasks and projects" },
+      "url": "https://ai.todoist.net/mcp",
+      "transport": "streamable-http",
+      "auth": {
+        "methods": [
+          { "type": "app", "packages": ["com.todoist"], "dcr": true },
+          { "type": "oauth", "dcr": true }
+        ]
+      },
+      "mainland": "unknown",
+      "source": "https://developer.todoist.com/guides/",
+      "official": true
+    },
+    {
+      "id": "gmail",
+      "name": "Gmail",
+      "iconUrl": "https://api.example.com/v1/huanger/connectors/icons/gmail",
+      "category": "office",
+      "region": "intl",
+      "description": { "zh": "搜索邮件、起草回复", "en": "Search mail and draft replies" },
+      "url": "https://gmailmcp.googleapis.com/mcp/v1",
+      "transport": "streamable-http",
+      "auth": { "methods": [{ "type": "oauth", "dcr": false }] },
+      "status": "soon",
+      "mainland": "no",
+      "source": "https://developers.google.com/workspace/guides/configure-mcp-servers",
+      "official": true
+    },
+    {
+      "id": "google-calendar",
+      "name": "Google Calendar",
+      "nameZh": "Google 日历",
+      "iconUrl": "https://api.example.com/v1/huanger/connectors/icons/google-calendar",
+      "category": "office",
+      "region": "intl",
+      "description": {
+        "zh": "查看和安排 Google 日历日程",
+        "en": "View and schedule Google Calendar events"
+      },
+      "url": "https://calendarmcp.googleapis.com/mcp/v1",
+      "transport": "streamable-http",
+      "auth": { "methods": [{ "type": "oauth", "dcr": false }] },
+      "status": "soon",
+      "mainland": "no",
+      "source": "https://developers.google.com/workspace/guides/configure-mcp-servers",
+      "official": true
+    },
+    {
+      "id": "microsoft-365",
+      "name": "Microsoft 365 (Work IQ)",
+      "iconUrl": "https://api.example.com/v1/huanger/connectors/icons/microsoft-365",
+      "category": "office",
+      "region": "intl",
+      "description": {
+        "zh": "Outlook 邮件、会议、文件与聊天（预览）",
+        "en": "Outlook mail, meetings, files and chats (preview)"
+      },
+      "url": "https://workiq.svc.cloud.microsoft/mcp",
+      "transport": "streamable-http",
+      "auth": { "methods": [{ "type": "oauth", "dcr": false }] },
+      "status": "soon",
+      "mainland": "unknown",
+      "source": "https://learn.microsoft.com/en-us/microsoft-agent-365/tooling-servers-overview",
+      "official": true
+    },
+    {
+      "id": "cal-com",
+      "name": "Cal.com",
+      "iconUrl": "https://api.example.com/v1/huanger/connectors/icons/cal-com",
+      "category": "office",
+      "region": "intl",
+      "description": { "zh": "查看和管理 Cal.com 预约", "en": "View and manage Cal.com bookings" },
+      "url": "https://mcp.cal.com/mcp",
+      "transport": "streamable-http",
+      "auth": { "methods": [{ "type": "oauth", "dcr": true }] },
+      "mainland": "unknown",
+      "source": "https://cal.com/docs/mcp-server",
+      "official": true
+    },
+    {
+      "id": "calendly",
+      "name": "Calendly",
+      "iconUrl": "https://api.example.com/v1/huanger/connectors/icons/calendly",
+      "category": "office",
+      "region": "intl",
+      "description": {
+        "zh": "查看 Calendly 日程和预约链接",
+        "en": "Calendly events and scheduling links"
+      },
+      "url": "https://mcp.calendly.com",
+      "transport": "streamable-http",
+      "auth": { "methods": [{ "type": "oauth", "dcr": false }] },
+      "status": "soon",
+      "mainland": "unknown",
+      "source": "https://developer.calendly.com/calendly-mcp-server",
+      "official": true
+    },
+    {
+      "id": "zoom",
+      "name": "Zoom",
+      "iconUrl": "https://api.example.com/v1/huanger/connectors/icons/zoom",
+      "category": "office",
+      "region": "intl",
+      "description": { "zh": "安排和查看 Zoom 会议", "en": "Schedule and view Zoom meetings" },
+      "url": "https://mcp.zoom.us/mcp/meeting/streamable",
+      "transport": "streamable-http",
+      "auth": {
+        "methods": [
+          { "type": "app", "packages": ["us.zoom.videomeetings"], "dcr": false },
+          { "type": "oauth", "dcr": false }
+        ]
+      },
+      "status": "soon",
+      "mainland": "unknown",
+      "source": "https://developers.zoom.us/docs/mcp/",
+      "official": true
+    },
+    {
+      "id": "dropbox",
+      "name": "Dropbox",
+      "iconUrl": "https://api.example.com/v1/huanger/connectors/icons/dropbox",
+      "category": "docs",
+      "region": "intl",
+      "description": {
+        "zh": "浏览、搜索 Dropbox 文件，创建分享链接",
+        "en": "Browse and search Dropbox, share links"
+      },
+      "url": "https://mcp.dropbox.com/mcp",
+      "transport": "streamable-http",
+      "auth": {
+        "methods": [
+          { "type": "app", "packages": ["com.dropbox.android"], "dcr": true },
+          { "type": "oauth", "dcr": true }
+        ]
+      },
+      "mainland": "unknown",
+      "source": "https://help.dropbox.com/integrations/connect-dropbox-mcp-server",
+      "official": true
+    },
+    {
+      "id": "box",
+      "name": "Box",
+      "iconUrl": "https://api.example.com/v1/huanger/connectors/icons/box",
+      "category": "docs",
+      "region": "intl",
+      "description": { "zh": "搜索和读取 Box 文件", "en": "Search and read Box files" },
+      "url": "https://mcp.box.com",
+      "transport": "streamable-http",
+      "auth": {
+        "methods": [
+          { "type": "app", "packages": ["com.box.android"], "dcr": false },
+          { "type": "oauth", "dcr": false }
+        ]
+      },
+      "status": "soon",
+      "mainland": "unknown",
+      "source": "https://developer.box.com/guides/box-mcp/remote/",
+      "official": true
+    },
+    {
+      "id": "google-drive",
+      "name": "Google Drive",
+      "nameZh": "Google 云端硬盘",
+      "iconUrl": "https://api.example.com/v1/huanger/connectors/icons/google-drive",
+      "category": "docs",
+      "region": "intl",
+      "description": { "zh": "搜索和读取云端硬盘文件", "en": "Search and read Drive files" },
+      "url": "https://drivemcp.googleapis.com/mcp/v1",
+      "transport": "streamable-http",
+      "auth": { "methods": [{ "type": "oauth", "dcr": false }] },
+      "status": "soon",
+      "mainland": "no",
+      "source": "https://developers.google.com/workspace/guides/configure-mcp-servers",
+      "official": true
+    },
+    {
+      "id": "amap",
+      "name": "AMap",
+      "nameZh": "高德地图",
+      "iconUrl": "https://api.example.com/v1/huanger/connectors/icons/amap",
+      "category": "maps",
+      "region": "cn",
+      "description": {
+        "zh": "地点搜索、路线规划、天气",
+        "en": "Places, routes and weather in China"
+      },
+      "url": "https://mcp.amap.com/mcp",
+      "transport": "streamable-http",
+      "auth": {
+        "methods": [
+          {
+            "type": "key",
+            "keyUrl": "https://console.amap.com/dev/key/app",
+            "steps": [
+              {
+                "zh": "登录高德开放平台，打开「我的应用」",
+                "en": "Sign in to AMap Open Platform, open My Apps"
+              },
+              {
+                "zh": "创建应用后「添加 Key」，服务平台选「Web 服务」",
+                "en": "Add a key with platform Web Service"
+              },
+              { "zh": "复制 Key 回到闲晃粘贴", "en": "Copy the key and paste it here" }
+            ],
+            "fields": [
+              {
+                "id": "key",
+                "type": "secret",
+                "label": { "zh": "高德 Web 服务 Key", "en": "AMap Web Service key" },
+                "description": {
+                  "zh": "32 位小写十六进制字符（0–9、a–f），例如 0123456789abcdef0123456789abcdef",
+                  "en": "32 lowercase hex characters (0–9, a–f), e.g. 0123456789abcdef0123456789abcdef"
+                },
+                "placement": "query:key",
+                "helpUrl": "https://lbs.amap.com/api/mcp-server/create-project-and-key",
+                "pattern": "^[0-9a-f]{32}$"
+              }
+            ],
+            "probe": {
+              "tool": "maps_weather",
+              "args": { "city": "110000" },
+              "rejectIfContains": [
+                "INVALID_USER_KEY",
+                "USERKEY_PLAT_NOMATCH",
+                "USER_KEY_RECYCLED",
+                "API 调用失败"
+              ]
+            }
+          }
+        ]
+      },
+      "mainland": "yes",
+      "source": "https://lbs.amap.com/api/mcp-server/gettingstarted",
+      "official": true
+    },
+    {
+      "id": "baidu-maps",
+      "name": "Baidu Maps",
+      "nameZh": "百度地图",
+      "iconUrl": "https://api.example.com/v1/huanger/connectors/icons/baidu-maps",
+      "category": "maps",
+      "region": "cn",
+      "description": {
+        "zh": "地理编码、地点检索、路线与路况",
+        "en": "Geocoding, places, routes and traffic"
+      },
+      "url": "https://mcp.map.baidu.com/mcp",
+      "transport": "streamable-http",
+      "auth": {
+        "methods": [
+          {
+            "type": "key",
+            "keyUrl": "https://lbsyun.baidu.com/apiconsole/key",
+            "steps": [
+              {
+                "zh": "登录百度地图开放平台，打开「应用管理」",
+                "en": "Sign in to Baidu Maps, open App management"
+              },
+              {
+                "zh": "创建应用，类型选「服务端」，复制 AK",
+                "en": "Create a server-side app and copy its AK"
+              },
+              { "zh": "回到闲晃粘贴", "en": "Come back and paste it" }
+            ],
+            "fields": [
+              {
+                "id": "key",
+                "type": "secret",
+                "label": { "zh": "百度地图服务端 AK", "en": "Baidu Maps server AK" },
+                "description": {
+                  "zh": "20–64 位字母或数字（A–Z、a–z、0–9），不含空格或符号",
+                  "en": "20–64 letters or digits (A–Z, a–z, 0–9), with no spaces or symbols"
+                },
+                "placement": "query:ak",
+                "helpUrl": "https://lbsyun.baidu.com/apiconsole/key",
+                "pattern": "^[A-Za-z0-9]{20,64}$"
+              }
+            ],
+            "probe": {
+              "tool": "map_weather",
+              "args": { "district_id": "110100" },
+              "rejectIfContains": ["Authentication failed", "AK有误", "APP不存在"]
+            }
+          }
+        ]
+      },
+      "mainland": "yes",
+      "source": "https://lbsyun.baidu.com/docs/ai?title=mcpserver/quickstart",
+      "official": true
+    },
+    {
+      "id": "tencent-maps",
+      "name": "Tencent Maps",
+      "nameZh": "腾讯地图",
+      "iconUrl": "https://api.example.com/v1/huanger/connectors/icons/tencent-maps",
+      "category": "maps",
+      "region": "cn",
+      "description": { "zh": "地点搜索、路线规划、天气查询", "en": "Places, routes and weather" },
+      "url": "https://mcp.map.qq.com/mcp",
+      "transport": "streamable-http",
+      "auth": {
+        "methods": [
+          {
+            "type": "key",
+            "keyUrl": "https://lbs.qq.com/dev/console/application/mine",
+            "steps": [
+              {
+                "zh": "登录腾讯位置服务，打开「我的应用」",
+                "en": "Sign in to Tencent LBS, open My apps"
+              },
+              { "zh": "添加 Key，勾选 WebServiceAPI", "en": "Add a key with WebServiceAPI" },
+              { "zh": "复制 Key 回到闲晃粘贴", "en": "Copy the key and paste it here" }
+            ],
+            "fields": [
+              {
+                "id": "key",
+                "type": "secret",
+                "label": { "zh": "腾讯位置服务 Key", "en": "Tencent Location Service key" },
+                "description": {
+                  "zh": "6 段共 30 位大写字母或数字，用连字符分隔，如 ABCDE-12345-FGHIJ-67890-KLMNO-PQRST",
+                  "en": "6 groups of 5 uppercase letters or digits separated by hyphens, e.g. ABCDE-12345-FGHIJ-67890-KLMNO-PQRST"
+                },
+                "placement": "query:key",
+                "helpUrl": "https://lbs.qq.com/service/webService/webServiceGuide/overview",
+                "pattern": "^[A-Z0-9]{5}(-[A-Z0-9]{5}){5}$"
+              }
+            ],
+            "probe": {
+              "tool": "weather",
+              "args": { "adcode": "110000", "type": "now" },
+              "rejectIfContains": ["无实时天气信息", "鉴权失败", "key格式错误", "未授权"]
+            }
+          }
+        ]
+      },
+      "mainland": "yes",
+      "source": "https://lbs.qq.com/service/MCPServer/MCPServerGuide/overview",
+      "official": true
+    },
+    {
+      "id": "exa",
+      "name": "Exa",
+      "iconUrl": "https://api.example.com/v1/huanger/connectors/icons/exa",
+      "category": "search",
+      "region": "intl",
+      "description": { "zh": "联网搜索和网页抓取", "en": "Web search and page fetch" },
+      "url": "https://mcp.exa.ai/mcp",
+      "transport": "streamable-http",
+      "auth": { "methods": [{ "type": "none" }] },
+      "mainland": "unknown",
+      "source": "https://docs.exa.ai/reference/exa-mcp",
+      "official": true
+    },
+    {
+      "id": "tavily",
+      "name": "Tavily",
+      "iconUrl": "https://api.example.com/v1/huanger/connectors/icons/tavily",
+      "category": "search",
+      "region": "intl",
+      "description": { "zh": "面向 AI 的搜索、提取与爬取", "en": "AI search, extract and crawl" },
+      "url": "https://mcp.tavily.com/mcp/",
+      "transport": "streamable-http",
+      "auth": { "methods": [{ "type": "oauth", "dcr": true }] },
+      "mainland": "unknown",
+      "source": "https://docs.tavily.com/documentation/mcp",
+      "official": true
+    },
+    {
+      "id": "firecrawl",
+      "name": "Firecrawl",
+      "iconUrl": "https://api.example.com/v1/huanger/connectors/icons/firecrawl",
+      "category": "search",
+      "region": "intl",
+      "description": { "zh": "抓取网页、搜索、解析文档", "en": "Scrape, search and parse pages" },
+      "url": "https://mcp.firecrawl.dev/v2/mcp",
+      "transport": "streamable-http",
+      "auth": { "methods": [{ "type": "none" }] },
+      "mainland": "unknown",
+      "source": "https://docs.firecrawl.dev/mcp-server",
+      "official": true
+    },
+    {
+      "id": "jina",
+      "name": "Jina AI",
+      "iconUrl": "https://api.example.com/v1/huanger/connectors/icons/jina",
+      "category": "search",
+      "region": "intl",
+      "description": {
+        "zh": "读网页、搜网页和论文、截图",
+        "en": "Read URLs, search web and arXiv, screenshots"
+      },
+      "url": "https://mcp.jina.ai/v1",
+      "transport": "streamable-http",
+      "auth": { "methods": [{ "type": "none" }] },
+      "mainland": "unknown",
+      "source": "https://github.com/jina-ai/MCP",
+      "official": true
+    },
+    {
+      "id": "context7",
+      "name": "Context7",
+      "iconUrl": "https://api.example.com/v1/huanger/connectors/icons/context7",
+      "category": "dev",
+      "region": "intl",
+      "description": {
+        "zh": "查最新的库和框架文档",
+        "en": "Up-to-date library and framework docs"
+      },
+      "url": "https://mcp.context7.com/mcp",
+      "transport": "streamable-http",
+      "auth": { "methods": [{ "type": "none" }] },
+      "mainland": "unknown",
+      "source": "https://github.com/upstash/context7",
+      "official": true
+    },
+    {
+      "id": "deepwiki",
+      "name": "DeepWiki",
+      "iconUrl": "https://api.example.com/v1/huanger/connectors/icons/deepwiki",
+      "category": "dev",
+      "region": "intl",
+      "description": {
+        "zh": "问答和阅读 GitHub 仓库的文档",
+        "en": "Ask about and read docs of GitHub repos"
+      },
+      "url": "https://mcp.deepwiki.com/mcp",
+      "transport": "streamable-http",
+      "auth": { "methods": [{ "type": "none" }] },
+      "mainland": "unknown",
+      "source": "https://docs.devin.ai/work-with-devin/deepwiki-mcp",
+      "official": true
+    },
+    {
+      "id": "microsoft-learn",
+      "name": "Microsoft Learn",
+      "iconUrl": "https://api.example.com/v1/huanger/connectors/icons/microsoft-learn",
+      "category": "dev",
+      "region": "intl",
+      "description": {
+        "zh": "搜索微软官方技术文档和示例",
+        "en": "Search Microsoft docs and code samples"
+      },
+      "url": "https://learn.microsoft.com/api/mcp",
+      "transport": "streamable-http",
+      "auth": { "methods": [{ "type": "none" }] },
+      "mainland": "unknown",
+      "source": "https://learn.microsoft.com/en-us/training/support/mcp",
+      "official": true
+    },
+    {
+      "id": "cloudflare-docs",
+      "name": "Cloudflare Docs",
+      "iconUrl": "https://api.example.com/v1/huanger/connectors/icons/cloudflare-docs",
+      "category": "dev",
+      "region": "intl",
+      "description": { "zh": "搜索 Cloudflare 开发文档", "en": "Search Cloudflare developer docs" },
+      "url": "https://docs.mcp.cloudflare.com/mcp",
+      "transport": "streamable-http",
+      "auth": { "methods": [{ "type": "none" }] },
+      "mainland": "unknown",
+      "source": "https://developers.cloudflare.com/agents/model-context-protocol/mcp-servers-for-cloudflare/",
+      "official": true
+    },
+    {
+      "id": "hugging-face",
+      "name": "Hugging Face",
+      "iconUrl": "https://api.example.com/v1/huanger/connectors/icons/hugging-face",
+      "category": "dev",
+      "region": "intl",
+      "description": {
+        "zh": "搜索模型、数据集和 Spaces",
+        "en": "Search models, datasets and Spaces"
+      },
+      "url": "https://huggingface.co/mcp",
+      "transport": "streamable-http",
+      "auth": { "methods": [{ "type": "none" }] },
+      "mainland": "unknown",
+      "source": "https://huggingface.co/docs/hub/en/hf-mcp-server",
+      "official": true
+    },
+    {
+      "id": "github",
+      "name": "GitHub",
+      "iconUrl": "https://api.example.com/v1/huanger/connectors/icons/github",
+      "category": "dev",
+      "region": "intl",
+      "description": { "zh": "仓库、议题、拉取请求", "en": "Repos, issues and pull requests" },
+      "url": "https://api.githubcopilot.com/mcp/",
+      "transport": "streamable-http",
+      "auth": { "methods": [{ "type": "oauth", "dcr": false }] },
+      "status": "soon",
+      "mainland": "unknown",
+      "source": "https://github.com/github/github-mcp-server",
+      "official": true
+    },
+    {
+      "id": "gitlab",
+      "name": "GitLab",
+      "iconUrl": "https://api.example.com/v1/huanger/connectors/icons/gitlab",
+      "category": "dev",
+      "region": "intl",
+      "description": {
+        "zh": "GitLab 议题、合并请求与流水线",
+        "en": "GitLab issues, merge requests and pipelines"
+      },
+      "url": "https://gitlab.com/api/v4/mcp",
+      "transport": "streamable-http",
+      "auth": { "methods": [{ "type": "oauth", "dcr": true }] },
+      "mainland": "unknown",
+      "source": "https://docs.gitlab.com/user/gitlab_duo/model_context_protocol/mcp_server/",
+      "official": true
+    },
+    {
+      "id": "sentry",
+      "name": "Sentry",
+      "iconUrl": "https://api.example.com/v1/huanger/connectors/icons/sentry",
+      "category": "dev",
+      "region": "intl",
+      "description": { "zh": "查看 Sentry 报错和问题", "en": "Sentry errors and issues" },
+      "url": "https://mcp.sentry.dev/mcp",
+      "transport": "streamable-http",
+      "auth": { "methods": [{ "type": "oauth", "dcr": true }] },
+      "mainland": "unknown",
+      "source": "https://docs.sentry.io/product/sentry-mcp/",
+      "official": true
+    },
+    {
+      "id": "supabase",
+      "name": "Supabase",
+      "iconUrl": "https://api.example.com/v1/huanger/connectors/icons/supabase",
+      "category": "dev",
+      "region": "intl",
+      "description": {
+        "zh": "管理 Supabase 项目和数据库",
+        "en": "Manage Supabase projects and databases"
+      },
+      "url": "https://mcp.supabase.com/mcp",
+      "transport": "streamable-http",
+      "auth": { "methods": [{ "type": "oauth", "dcr": true }] },
+      "mainland": "unknown",
+      "source": "https://supabase.com/docs/guides/getting-started/mcp",
+      "official": true
+    },
+    {
+      "id": "vercel",
+      "name": "Vercel",
+      "iconUrl": "https://api.example.com/v1/huanger/connectors/icons/vercel",
+      "category": "dev",
+      "region": "intl",
+      "description": {
+        "zh": "查看 Vercel 项目、部署和日志",
+        "en": "Vercel projects, deployments and logs"
+      },
+      "url": "https://mcp.vercel.com",
+      "transport": "streamable-http",
+      "auth": { "methods": [{ "type": "oauth", "dcr": true }] },
+      "mainland": "unknown",
+      "source": "https://vercel.com/docs/mcp/vercel-mcp",
+      "official": true
+    },
+    {
+      "id": "netlify",
+      "name": "Netlify",
+      "iconUrl": "https://api.example.com/v1/huanger/connectors/icons/netlify",
+      "category": "dev",
+      "region": "intl",
+      "description": { "zh": "管理 Netlify 站点和部署", "en": "Manage Netlify sites and deploys" },
+      "url": "https://netlify-mcp.netlify.app/mcp",
+      "transport": "streamable-http",
+      "auth": { "methods": [{ "type": "oauth", "dcr": true }] },
+      "mainland": "unknown",
+      "source": "https://docs.netlify.com/build/build-with-ai/netlify-mcp-server/",
+      "official": true
+    },
+    {
+      "id": "neon",
+      "name": "Neon",
+      "iconUrl": "https://api.example.com/v1/huanger/connectors/icons/neon",
+      "category": "dev",
+      "region": "intl",
+      "description": { "zh": "管理 Neon Postgres 数据库", "en": "Manage Neon Postgres databases" },
+      "url": "https://mcp.neon.tech/mcp",
+      "transport": "streamable-http",
+      "auth": { "methods": [{ "type": "oauth", "dcr": true }] },
+      "mainland": "unknown",
+      "source": "https://neon.com/docs/ai/neon-mcp-server",
+      "official": true
+    },
+    {
+      "id": "intercom",
+      "name": "Intercom",
+      "iconUrl": "https://api.example.com/v1/huanger/connectors/icons/intercom",
+      "category": "finance",
+      "region": "intl",
+      "description": {
+        "zh": "搜索 Intercom 会话和联系人",
+        "en": "Search Intercom conversations and contacts"
+      },
+      "url": "https://mcp.intercom.com/mcp",
+      "transport": "streamable-http",
+      "auth": { "methods": [{ "type": "oauth", "dcr": true }] },
+      "mainland": "unknown",
+      "source": "https://developers.intercom.com/docs/guides/mcp",
+      "official": true
+    },
+    {
+      "id": "hubspot",
+      "name": "HubSpot",
+      "iconUrl": "https://api.example.com/v1/huanger/connectors/icons/hubspot",
+      "category": "finance",
+      "region": "intl",
+      "description": {
+        "zh": "查看 HubSpot 联系人、公司与商机",
+        "en": "HubSpot contacts, companies and deals"
+      },
+      "url": "https://mcp.hubspot.com/",
+      "transport": "streamable-http",
+      "auth": { "methods": [{ "type": "oauth", "dcr": false }] },
+      "status": "soon",
+      "mainland": "unknown",
+      "source": "https://developers.hubspot.com/mcp",
+      "official": true
+    },
+    {
+      "id": "stripe",
+      "name": "Stripe",
+      "iconUrl": "https://api.example.com/v1/huanger/connectors/icons/stripe",
+      "category": "finance",
+      "region": "intl",
+      "description": {
+        "zh": "Stripe 客户、账单、退款",
+        "en": "Stripe customers, invoices, refunds"
+      },
+      "url": "https://mcp.stripe.com",
+      "transport": "streamable-http",
+      "auth": { "methods": [{ "type": "oauth", "dcr": true }] },
+      "status": "hidden",
+      "mainland": "unknown",
+      "source": "https://docs.stripe.com/mcp",
+      "official": true
+    },
+    {
+      "id": "square",
+      "name": "Square",
+      "iconUrl": "https://api.example.com/v1/huanger/connectors/icons/square",
+      "category": "finance",
+      "region": "intl",
+      "description": { "zh": "Square 订单、付款、商品", "en": "Square orders, payments, catalog" },
+      "url": "https://mcp.squareup.com/mcp",
+      "transport": "streamable-http",
+      "auth": { "methods": [{ "type": "oauth", "dcr": true }] },
+      "status": "hidden",
+      "mainland": "unknown",
+      "source": "https://developer.squareup.com/docs/mcp",
+      "official": true
+    },
+    {
+      "id": "paypal",
+      "name": "PayPal",
+      "iconUrl": "https://api.example.com/v1/huanger/connectors/icons/paypal",
+      "category": "finance",
+      "region": "intl",
+      "description": { "zh": "PayPal 发票、订单、退款", "en": "PayPal invoices, orders, refunds" },
+      "url": "https://mcp.paypal.com/mcp",
+      "transport": "streamable-http",
+      "auth": { "methods": [{ "type": "oauth", "dcr": true }] },
+      "status": "hidden",
+      "mainland": "unknown",
+      "source": "https://developer.paypal.com/tools/mcp-server/",
+      "official": true
+    },
+    {
+      "id": "didi",
+      "name": "DiDi",
+      "nameZh": "滴滴出行",
+      "iconUrl": "https://api.example.com/v1/huanger/connectors/icons/didi",
+      "category": "travel",
+      "region": "cn",
+      "description": {
+        "zh": "估价、叫车、查行程与取消订单",
+        "en": "Fare estimate, hail a ride, track or cancel trips"
+      },
+      "url": "https://mcp.didichuxing.com/mcp-servers",
+      "transport": "streamable-http",
+      "auth": {
+        "methods": [
+          {
+            "type": "key",
+            "keyUrl": "https://mcp.didichuxing.com/",
+            "steps": [
+              {
+                "zh": "打开官方页面，登录后创建或复制 Key / 令牌",
+                "en": "Open the official page, sign in and create or copy a key / token"
+              },
+              { "zh": "回到闲晃粘贴", "en": "Come back and paste it" }
+            ],
+            "fields": [
+              {
+                "id": "key",
+                "type": "secret",
+                "label": { "zh": "滴滴 MCP Key", "en": "DiDi MCP key" },
+                "placement": "query:key",
+                "helpUrl": "https://mcp.didichuxing.com/"
+              }
+            ]
+          }
+        ]
+      },
+      "mainland": "yes",
+      "source": "https://mcp.didichuxing.com/",
+      "official": true
+    },
+    {
+      "id": "tuniu-hotel",
+      "name": "Tuniu Hotels",
+      "nameZh": "途牛酒店",
+      "iconUrl": "https://api.example.com/v1/huanger/connectors/icons/tuniu-hotel",
+      "category": "travel",
+      "region": "cn",
+      "description": {
+        "zh": "搜索酒店、看详情并下单",
+        "en": "Search hotels, view details and book"
+      },
+      "url": "https://openapi.tuniu.cn/mcp/hotel",
+      "transport": "streamable-http",
+      "auth": { "methods": [{ "type": "oauth", "dcr": true }] },
+      "mainland": "yes",
+      "source": "https://open.tuniu.com/mcp/docs/apidoc/mcp/hotelMCP.html",
+      "official": true
+    },
+    {
+      "id": "tuniu-flight",
+      "name": "Tuniu Flights",
+      "nameZh": "途牛机票",
+      "iconUrl": "https://api.example.com/v1/huanger/connectors/icons/tuniu-flight",
+      "category": "travel",
+      "region": "cn",
+      "description": {
+        "zh": "查国内机票、填订票信息并下单",
+        "en": "Domestic flights: search, booking info, orders"
+      },
+      "url": "https://openapi.tuniu.cn/mcp/flight",
+      "transport": "streamable-http",
+      "auth": { "methods": [{ "type": "oauth", "dcr": true }] },
+      "mainland": "yes",
+      "source": "https://open.tuniu.com/mcp/docs/apidoc/mcp/flightMCP.html",
+      "official": true
+    },
+    {
+      "id": "tuniu-train",
+      "name": "Tuniu Trains",
+      "nameZh": "途牛火车票",
+      "iconUrl": "https://api.example.com/v1/huanger/connectors/icons/tuniu-train",
+      "category": "travel",
+      "region": "cn",
+      "description": {
+        "zh": "查火车票、预订与取消",
+        "en": "Train tickets: search, book and cancel"
+      },
+      "url": "https://openapi.tuniu.cn/mcp/train",
+      "transport": "streamable-http",
+      "auth": { "methods": [{ "type": "oauth", "dcr": true }] },
+      "mainland": "yes",
+      "source": "https://open.tuniu.com/mcp/docs/apidoc/mcp/trainMCP.html",
+      "official": true
+    },
+    {
+      "id": "tuniu-ticket",
+      "name": "Tuniu Attractions",
+      "nameZh": "途牛门票",
+      "iconUrl": "https://api.example.com/v1/huanger/connectors/icons/tuniu-ticket",
+      "category": "travel",
+      "region": "cn",
+      "description": {
+        "zh": "查景点门票价格并下单",
+        "en": "Attraction tickets: prices and orders"
+      },
+      "url": "https://openapi.tuniu.cn/mcp/ticket",
+      "transport": "streamable-http",
+      "auth": { "methods": [{ "type": "oauth", "dcr": true }] },
+      "mainland": "yes",
+      "source": "https://open.tuniu.com/mcp/docs/apidoc/mcp/ticketMCP.html",
+      "official": true
+    },
+    {
+      "id": "variflight",
+      "name": "VariFlight",
+      "nameZh": "飞常准",
+      "iconUrl": "https://api.example.com/v1/huanger/connectors/icons/variflight",
+      "category": "travel",
+      "region": "cn",
+      "description": {
+        "zh": "航班动态、中转、实时位置、机场天气与机票价格",
+        "en": "Flight status, transfers, live position, airport weather, fares"
+      },
+      "url": "https://ai.variflight.com/servers/aviation/mcp",
+      "transport": "streamable-http",
+      "auth": {
+        "methods": [
+          {
+            "type": "key",
+            "keyUrl": "https://ai.variflight.com/docs/aviation",
+            "steps": [
+              {
+                "zh": "打开官方页面，登录后创建或复制 Key / 令牌",
+                "en": "Open the official page, sign in and create or copy a key / token"
+              },
+              { "zh": "回到闲晃粘贴", "en": "Come back and paste it" }
+            ],
+            "fields": [
+              {
+                "id": "key",
+                "type": "secret",
+                "label": { "zh": "飞常准 API Key", "en": "VariFlight API key" },
+                "placement": "header:X-API-Key",
+                "helpUrl": "https://ai.variflight.com/docs/aviation"
+              }
+            ]
+          }
+        ]
+      },
+      "mainland": "yes",
+      "source": "https://ai.variflight.com/docs/aviation",
+      "official": true
+    },
+    {
+      "id": "luckin",
+      "name": "Luckin Coffee",
+      "nameZh": "瑞幸咖啡",
+      "iconUrl": "https://api.example.com/v1/huanger/connectors/icons/luckin",
+      "category": "life",
+      "region": "cn",
+      "description": {
+        "zh": "找附近门店、看菜单、下单点咖啡",
+        "en": "Nearby stores, menu and coffee orders"
+      },
+      "url": "https://gwmcp.lkcoffee.com/order/user/mcp",
+      "transport": "streamable-http",
+      "auth": {
+        "methods": [
+          {
+            "type": "key",
+            "keyUrl": "https://open.lkcoffee.com/",
+            "steps": [
+              {
+                "zh": "打开官方页面，登录后创建或复制 Key / 令牌",
+                "en": "Open the official page, sign in and create or copy a key / token"
+              },
+              { "zh": "回到闲晃粘贴", "en": "Come back and paste it" }
+            ],
+            "fields": [
+              {
+                "id": "key",
+                "type": "secret",
+                "label": { "zh": "瑞幸 MCP Token", "en": "Luckin MCP token" },
+                "placement": "bearer",
+                "helpUrl": "https://open.lkcoffee.com/"
+              }
+            ]
+          }
+        ]
+      },
+      "mainland": "yes",
+      "source": "https://open.lkcoffee.com/",
+      "official": true
+    },
+    {
+      "id": "mcdonalds",
+      "name": "McDonald's China",
+      "nameZh": "麦当劳",
+      "iconUrl": "https://api.example.com/v1/huanger/connectors/icons/mcdonalds",
+      "category": "life",
+      "region": "cn",
+      "description": {
+        "zh": "附近门店、菜单与营养、领券、下单和积分商城",
+        "en": "Stores, menu, nutrition, coupons, orders and points mall"
+      },
+      "url": "https://mcp.mcd.cn",
+      "transport": "streamable-http",
+      "auth": {
+        "methods": [
+          {
+            "type": "key",
+            "keyUrl": "https://open.mcd.cn/mcp",
+            "steps": [
+              {
+                "zh": "打开官方页面，登录后创建或复制 Key / 令牌",
+                "en": "Open the official page, sign in and create or copy a key / token"
+              },
+              { "zh": "回到闲晃粘贴", "en": "Come back and paste it" }
+            ],
+            "fields": [
+              {
+                "id": "key",
+                "type": "secret",
+                "label": { "zh": "麦当劳 MCP Token", "en": "McDonald's MCP token" },
+                "placement": "bearer",
+                "helpUrl": "https://open.mcd.cn/mcp"
+              }
+            ]
+          }
+        ]
+      },
+      "mainland": "yes",
+      "source": "https://open.mcd.cn/mcp/doc",
+      "official": true
+    },
+    {
+      "id": "tencent-meeting",
+      "name": "Tencent Meeting",
+      "nameZh": "腾讯会议",
+      "iconUrl": "https://api.example.com/v1/huanger/connectors/icons/tencent-meeting",
+      "category": "office",
+      "region": "cn",
+      "description": {
+        "zh": "预约、修改、取消会议，查参会人、录制与纪要",
+        "en": "Schedule meetings, attendees, recordings and minutes"
+      },
+      "url": "https://mcp.meeting.tencent.com/mcp/wemeet-open/v1",
+      "transport": "streamable-http",
+      "auth": {
+        "methods": [
+          {
+            "type": "key",
+            "keyUrl": "https://meeting.tencent.com/ai-skill.html",
+            "steps": [
+              {
+                "zh": "打开官方页面，登录后创建或复制 Key / 令牌",
+                "en": "Open the official page, sign in and create or copy a key / token"
+              },
+              { "zh": "回到闲晃粘贴", "en": "Come back and paste it" }
+            ],
+            "fields": [
+              {
+                "id": "key",
+                "type": "secret",
+                "label": { "zh": "腾讯会议 Token", "en": "Tencent Meeting token" },
+                "placement": "header:X-Tencent-Meeting-Token",
+                "helpUrl": "https://meeting.tencent.com/ai-skill.html"
+              }
+            ]
+          }
+        ]
+      },
+      "headers": { "X-Skill-Version": "v1.0.11" },
+      "mainland": "yes",
+      "source": "https://meeting.tencent.com/support/articles/14/index.html",
+      "official": true
+    },
+    {
+      "id": "weiyun",
+      "name": "Weiyun",
+      "nameZh": "腾讯微云",
+      "iconUrl": "https://api.example.com/v1/huanger/connectors/icons/weiyun",
+      "category": "docs",
+      "region": "cn",
+      "description": {
+        "zh": "浏览、新建、重命名你授权的微云文件夹",
+        "en": "Browse and organise the Weiyun folders you authorise"
+      },
+      "url": "https://www.weiyun.com/api/v3/mcpserver",
+      "transport": "streamable-http",
+      "auth": { "methods": [{ "type": "oauth", "dcr": true }] },
+      "mainland": "yes",
+      "source": "https://www.weiyun.com/act/openclaw",
+      "official": true
+    },
+    {
+      "id": "jinshuju",
+      "name": "Jinshuju",
+      "nameZh": "金数据",
+      "iconUrl": "https://api.example.com/v1/huanger/connectors/icons/jinshuju",
+      "category": "office",
+      "region": "cn",
+      "description": {
+        "zh": "查询、创建和编辑表单与数据（可删除）",
+        "en": "Forms and entries: query, create, edit, delete"
+      },
+      "url": "https://jinshuju.net/mcp",
+      "transport": "streamable-http",
+      "auth": { "methods": [{ "type": "oauth", "dcr": true }] },
+      "mainland": "yes",
+      "source": "https://open.jinshuju.net/mcp/",
+      "official": true
+    },
+    {
+      "id": "wenjuan",
+      "name": "Wenjuan",
+      "nameZh": "问卷网",
+      "iconUrl": "https://api.example.com/v1/huanger/connectors/icons/wenjuan",
+      "category": "office",
+      "region": "cn",
+      "description": {
+        "zh": "创建问卷、编辑题目、查看和导出答卷",
+        "en": "Create surveys, edit questions, view and export responses"
+      },
+      "url": "https://mcp.wenjuan.com",
+      "transport": "streamable-http",
+      "auth": {
+        "methods": [
+          {
+            "type": "key",
+            "keyUrl": "https://www.wenjuan.com/",
+            "steps": [
+              {
+                "zh": "打开官方页面，登录后创建或复制 Key / 令牌",
+                "en": "Open the official page, sign in and create or copy a key / token"
+              },
+              { "zh": "回到闲晃粘贴", "en": "Come back and paste it" }
+            ],
+            "fields": [
+              {
+                "id": "key",
+                "type": "secret",
+                "label": { "zh": "问卷网 API Key", "en": "Wenjuan API key" },
+                "placement": "header:API-Key",
+                "helpUrl": "https://www.wenjuan.com/"
+              }
+            ]
+          }
+        ]
+      },
+      "mainland": "yes",
+      "source": "https://mcp.wenjuan.com",
+      "official": true
+    },
+    {
+      "id": "lexiang",
+      "name": "Tencent Lexiang",
+      "nameZh": "腾讯乐享",
+      "iconUrl": "https://api.example.com/v1/huanger/connectors/icons/lexiang",
+      "category": "docs",
+      "region": "cn",
+      "description": {
+        "zh": "搜索企业知识库、语义片段与目录",
+        "en": "Search the company knowledge base"
+      },
+      "url": "https://mcp.lexiang-app.com/mcp",
+      "transport": "streamable-http",
+      "auth": { "methods": [{ "type": "oauth", "dcr": true }] },
+      "mainland": "yes",
+      "source": "https://lexiangla.com/mcp",
+      "official": true
+    },
+    {
+      "id": "h3yun",
+      "name": "H3 Yun",
+      "nameZh": "氚云",
+      "iconUrl": "https://api.example.com/v1/huanger/connectors/icons/h3yun",
+      "category": "office",
+      "region": "cn",
+      "description": {
+        "zh": "低代码应用：表单、数据与待办",
+        "en": "Low-code apps: forms, records and to-dos"
+      },
+      "url": "https://www.h3yun.com/v1/agent/mcp",
+      "transport": "streamable-http",
+      "auth": { "methods": [{ "type": "oauth", "dcr": true }] },
+      "mainland": "yes",
+      "source": "https://help.h3yun.com/280976225/",
+      "official": true
+    },
+    {
+      "id": "modao",
+      "name": "Modao",
+      "nameZh": "墨刀",
+      "iconUrl": "https://api.example.com/v1/huanger/connectors/icons/modao",
+      "category": "design",
+      "region": "cn",
+      "description": {
+        "zh": "生成原型、React 应用与 PRD（消耗墨刀 AI 额度）",
+        "en": "Generate prototypes, React apps and PRDs"
+      },
+      "url": "https://modao.cc/agent-py/ai/mcp",
+      "transport": "streamable-http",
+      "auth": { "methods": [{ "type": "oauth", "dcr": false }] },
+      "status": "soon",
+      "mainland": "yes",
+      "source": "https://modao.cc/feature/ai-mcp.html",
+      "official": true
+    },
+    {
+      "id": "pixso",
+      "name": "Pixso",
+      "nameZh": "Pixso",
+      "iconUrl": "https://api.example.com/v1/huanger/connectors/icons/pixso",
+      "category": "design",
+      "region": "cn",
+      "description": {
+        "zh": "读取设计稿图层、变体、变量与样式",
+        "en": "Read layers, variants, variables and styles"
+      },
+      "url": "https://pixso.cn/mcp",
+      "transport": "streamable-http",
+      "auth": { "methods": [{ "type": "oauth", "dcr": true }] },
+      "mainland": "yes",
+      "source": "https://pixso.cn/developer/zh/mcp/remote-mcp.html",
+      "official": true
+    },
+    {
+      "id": "kling",
+      "name": "Kling AI",
+      "nameZh": "可灵 AI",
+      "iconUrl": "https://api.example.com/v1/huanger/connectors/icons/kling",
+      "category": "design",
+      "region": "cn",
+      "description": {
+        "zh": "生成图片与视频、查询任务（消耗灵感值）",
+        "en": "Image and video generation (uses credits)"
+      },
+      "url": "https://klingai.com/mcp/plugin",
+      "transport": "streamable-http",
+      "auth": {
+        "methods": [
+          { "type": "app", "packages": ["kling.ai.video.chat"], "dcr": true },
+          { "type": "oauth", "dcr": true }
+        ]
+      },
+      "mainland": "yes",
+      "source": "https://klingai.com/app/mcp",
+      "official": true
+    },
+    {
+      "id": "hyper3d",
+      "name": "Hyper3D Rodin",
+      "nameZh": "Hyper3D",
+      "iconUrl": "https://api.example.com/v1/huanger/connectors/icons/hyper3d",
+      "category": "design",
+      "region": "cn",
+      "description": {
+        "zh": "生成 3D 模型、查询进度与结果",
+        "en": "3D generation, progress and results"
+      },
+      "url": "https://api.hyper3d.com/api/mcp",
+      "transport": "streamable-http",
+      "auth": { "methods": [{ "type": "oauth", "dcr": true }] },
+      "mainland": "unknown",
+      "source": "https://hyper3d.ai/features/mcp",
+      "official": true
+    },
+    {
+      "id": "metaso",
+      "name": "Metaso",
+      "nameZh": "秘塔 AI 搜索",
+      "iconUrl": "https://api.example.com/v1/huanger/connectors/icons/metaso",
+      "category": "search",
+      "region": "cn",
+      "description": {
+        "zh": "多源搜索、网页读取与问答",
+        "en": "Multi-source search, page reader and Q&A"
+      },
+      "url": "https://metaso.cn/api/mcp",
+      "transport": "streamable-http",
+      "auth": {
+        "methods": [
+          {
+            "type": "key",
+            "keyUrl": "https://metaso.cn/search-api/api-keys",
+            "steps": [
+              { "zh": "登录秘塔，打开「API Keys」", "en": "Sign in to Metaso and open API Keys" },
+              { "zh": "点「创建 API Key」并复制", "en": "Create an API key and copy it" },
+              { "zh": "回到闲晃粘贴", "en": "Come back and paste it" }
+            ],
+            "fields": [
+              {
+                "id": "key",
+                "type": "secret",
+                "label": { "zh": "秘塔 API Key", "en": "Metaso API key" },
+                "description": {
+                  "zh": "以 mk- 开头，后接至少 16 位字母或数字",
+                  "en": "Starts with mk- followed by at least 16 letters or digits"
+                },
+                "placement": "bearer",
+                "helpUrl": "https://metaso.cn/search-api/api-keys",
+                "pattern": "^mk-[A-Za-z0-9]{16,}$"
+              }
+            ]
+          }
+        ]
+      },
+      "mainland": "yes",
+      "source": "https://metaso.cn/search-api/playground",
+      "official": true
+    },
+    {
+      "id": "baidu-ai-search",
+      "name": "Baidu AI Search",
+      "nameZh": "百度 AI 搜索",
+      "iconUrl": "https://api.example.com/v1/huanger/connectors/icons/baidu-ai-search",
+      "category": "search",
+      "region": "cn",
+      "description": {
+        "zh": "实时网页与新闻搜索（千帆）",
+        "en": "Real-time web and news search (Qianfan)"
+      },
+      "url": "https://qianfan.baidubce.com/v2/ai_search/mcp",
+      "transport": "streamable-http",
+      "auth": {
+        "methods": [
+          {
+            "type": "key",
+            "keyUrl": "https://console.bce.baidu.com/iam/#/iam/apikey/list",
+            "steps": [
+              {
+                "zh": "登录百度智能云，打开「API Key」",
+                "en": "Sign in to Baidu AI Cloud and open API Key"
+              },
+              { "zh": "创建一个千帆 API Key 并复制", "en": "Create a Qianfan API key and copy it" },
+              { "zh": "回到闲晃粘贴", "en": "Come back and paste it" }
+            ],
+            "fields": [
+              {
+                "id": "key",
+                "type": "secret",
+                "label": { "zh": "千帆 API Key", "en": "Qianfan API key" },
+                "description": {
+                  "zh": "以 bce-v3/ 开头，例如 bce-v3/ALTAK-…",
+                  "en": "Starts with bce-v3/, e.g. bce-v3/ALTAK-…"
+                },
+                "placement": "bearer",
+                "helpUrl": "https://console.bce.baidu.com/iam/#/iam/apikey/list",
+                "pattern": "^bce-v3/[A-Za-z0-9/_-]{20,}$"
+              }
+            ]
+          }
+        ]
+      },
+      "mainland": "yes",
+      "source": "https://cloud.baidu.com/doc/qianfan/s/Omh4su4s0",
+      "official": true
+    },
+    {
+      "id": "bailian-web-search",
+      "name": "Bailian Web Search",
+      "nameZh": "百炼联网搜索",
+      "iconUrl": "https://api.example.com/v1/huanger/connectors/icons/bailian-web-search",
+      "category": "search",
+      "region": "cn",
+      "description": {
+        "zh": "阿里云百炼的联网搜索",
+        "en": "Web search on Alibaba Cloud Model Studio"
+      },
+      "url": "https://dashscope.aliyuncs.com/api/v1/mcps/WebSearch/mcp",
+      "transport": "streamable-http",
+      "auth": {
+        "methods": [
+          {
+            "type": "key",
+            "keyUrl": "https://bailian.console.aliyun.com/?tab=model#/api-key",
+            "steps": [
+              {
+                "zh": "登录阿里云百炼控制台，打开「API-Key」",
+                "en": "Sign in to Model Studio and open API-Key"
+              },
+              { "zh": "点「创建我的 API-KEY」并复制", "en": "Create an API key and copy it" },
+              {
+                "zh": "在「MCP 广场」开通联网搜索（免费额度）",
+                "en": "Enable WebSearch in the MCP marketplace"
+              },
+              { "zh": "回到闲晃粘贴", "en": "Come back and paste it" }
+            ],
+            "fields": [
+              {
+                "id": "key",
+                "type": "secret",
+                "label": { "zh": "百炼 API Key", "en": "Model Studio API key" },
+                "description": {
+                  "zh": "以 sk- 开头，后接至少 16 位字符",
+                  "en": "Starts with sk- followed by at least 16 characters"
+                },
+                "placement": "bearer",
+                "helpUrl": "https://bailian.console.aliyun.com/?tab=model#/api-key",
+                "pattern": "^sk-[A-Za-z0-9._-]{16,}$"
+              }
+            ]
+          }
+        ]
+      },
+      "mainland": "yes",
+      "source": "https://help.aliyun.com/zh/model-studio/official-and-third-party-mcp",
+      "official": true
+    },
+    {
+      "id": "zhipu-search",
+      "name": "Zhipu Web Search",
+      "nameZh": "智谱联网搜索",
+      "iconUrl": "https://api.example.com/v1/huanger/connectors/icons/zhipu-search",
+      "category": "search",
+      "region": "cn",
+      "description": {
+        "zh": "联网搜索（需 GLM Coding Plan）",
+        "en": "Web search (GLM Coding Plan)"
+      },
+      "url": "https://open.bigmodel.cn/api/mcp/web_search_prime/mcp",
+      "transport": "streamable-http",
+      "auth": {
+        "methods": [
+          {
+            "type": "key",
+            "keyUrl": "https://open.bigmodel.cn/usercenter/apikeys",
+            "steps": [
+              {
+                "zh": "打开官方页面，登录后创建或复制 Key / 令牌",
+                "en": "Open the official page, sign in and create or copy a key / token"
+              },
+              { "zh": "回到闲晃粘贴", "en": "Come back and paste it" }
+            ],
+            "fields": [
+              {
+                "id": "key",
+                "type": "secret",
+                "label": { "zh": "智谱 API Key", "en": "Zhipu API key" },
+                "placement": "bearer",
+                "helpUrl": "https://open.bigmodel.cn/usercenter/apikeys"
+              }
+            ]
+          }
+        ]
+      },
+      "mainland": "yes",
+      "source": "https://docs.bigmodel.cn/cn/coding-plan/mcp/search-mcp-server",
+      "official": true
+    },
+    {
+      "id": "zhipu-reader",
+      "name": "Zhipu Web Reader",
+      "nameZh": "智谱网页读取",
+      "iconUrl": "https://api.example.com/v1/huanger/connectors/icons/zhipu-reader",
+      "category": "search",
+      "region": "cn",
+      "description": {
+        "zh": "读取网页正文（需 GLM Coding Plan）",
+        "en": "Read web pages (GLM Coding Plan)"
+      },
+      "url": "https://open.bigmodel.cn/api/mcp/web_reader/mcp",
+      "transport": "streamable-http",
+      "auth": {
+        "methods": [
+          {
+            "type": "key",
+            "keyUrl": "https://open.bigmodel.cn/usercenter/apikeys",
+            "steps": [
+              {
+                "zh": "打开官方页面，登录后创建或复制 Key / 令牌",
+                "en": "Open the official page, sign in and create or copy a key / token"
+              },
+              { "zh": "回到闲晃粘贴", "en": "Come back and paste it" }
+            ],
+            "fields": [
+              {
+                "id": "key",
+                "type": "secret",
+                "label": { "zh": "智谱 API Key", "en": "Zhipu API key" },
+                "placement": "bearer",
+                "helpUrl": "https://open.bigmodel.cn/usercenter/apikeys"
+              }
+            ]
+          }
+        ]
+      },
+      "mainland": "yes",
+      "source": "https://docs.bigmodel.cn/cn/coding-plan/mcp/reader-mcp-server",
+      "official": true
+    },
+    {
+      "id": "zhipu-zread",
+      "name": "Zhipu Zread",
+      "nameZh": "智谱 Zread",
+      "iconUrl": "https://api.example.com/v1/huanger/connectors/icons/zhipu-zread",
+      "category": "dev",
+      "region": "cn",
+      "description": {
+        "zh": "读开源仓库的文档、目录与代码",
+        "en": "Read GitHub repos' docs, tree and files"
+      },
+      "url": "https://open.bigmodel.cn/api/mcp/zread/mcp",
+      "transport": "streamable-http",
+      "auth": {
+        "methods": [
+          {
+            "type": "key",
+            "keyUrl": "https://open.bigmodel.cn/usercenter/apikeys",
+            "steps": [
+              {
+                "zh": "打开官方页面，登录后创建或复制 Key / 令牌",
+                "en": "Open the official page, sign in and create or copy a key / token"
+              },
+              { "zh": "回到闲晃粘贴", "en": "Come back and paste it" }
+            ],
+            "fields": [
+              {
+                "id": "key",
+                "type": "secret",
+                "label": { "zh": "智谱 API Key", "en": "Zhipu API key" },
+                "placement": "bearer",
+                "helpUrl": "https://open.bigmodel.cn/usercenter/apikeys"
+              }
+            ]
+          }
+        ]
+      },
+      "mainland": "yes",
+      "source": "https://docs.bigmodel.cn/cn/coding-plan/mcp/zread-mcp-server",
+      "official": true
+    },
+    {
+      "id": "aihot",
+      "name": "AIHOT",
+      "nameZh": "AIHOT",
+      "iconUrl": "https://api.example.com/v1/huanger/connectors/icons/aihot",
+      "category": "search",
+      "region": "cn",
+      "description": {
+        "zh": "中文 AI 资讯：热点、话题搜索与日报周报（免登录）",
+        "en": "Chinese AI news: hot topics, search, daily briefs"
+      },
+      "url": "https://aihot.news/api/mcp",
+      "transport": "streamable-http",
+      "auth": { "methods": [{ "type": "none" }] },
+      "mainland": "yes",
+      "source": "https://aihot.news/agent?tab=mcp"
+    },
+    {
+      "id": "tianyancha",
+      "name": "Tianyancha",
+      "nameZh": "天眼查",
+      "iconUrl": "https://api.example.com/v1/huanger/connectors/icons/tianyancha",
+      "category": "finance",
+      "region": "cn",
+      "description": {
+        "zh": "工商信息、股东、风险与诉讼",
+        "en": "Company records, shareholders, risks, lawsuits"
+      },
+      "url": "https://mcp.tianyancha.com/mcp",
+      "transport": "streamable-http",
+      "auth": { "methods": [{ "type": "oauth", "dcr": true }] },
+      "mainland": "yes",
+      "source": "https://github.com/tyc-tech/tyc-cli",
+      "official": true
+    },
+    {
+      "id": "qcc-company",
+      "name": "Qichacha",
+      "nameZh": "企查查",
+      "iconUrl": "https://api.example.com/v1/huanger/connectors/icons/qcc-company",
+      "category": "finance",
+      "region": "cn",
+      "description": {
+        "zh": "企业工商信息（按次计费）",
+        "en": "Company registry data (billed per call)"
+      },
+      "url": "https://agent.qcc.com/mcp/company/stream",
+      "transport": "streamable-http",
+      "auth": { "methods": [{ "type": "oauth", "dcr": true }] },
+      "mainland": "yes",
+      "source": "https://agent.qcc.com/guide",
+      "official": true
+    },
+    {
+      "id": "qcc-risk",
+      "name": "Qichacha Risk",
+      "nameZh": "企查查风险",
+      "iconUrl": "https://api.example.com/v1/huanger/connectors/icons/qcc-risk",
+      "category": "finance",
+      "region": "cn",
+      "description": {
+        "zh": "企业风险与司法信息（按次计费）",
+        "en": "Company risk and legal records (billed per call)"
+      },
+      "url": "https://agent.qcc.com/mcp/risk/stream",
+      "transport": "streamable-http",
+      "auth": { "methods": [{ "type": "oauth", "dcr": true }] },
+      "mainland": "yes",
+      "source": "https://agent.qcc.com/guide",
+      "official": true
+    },
+    {
+      "id": "longbridge",
+      "name": "Longbridge",
+      "nameZh": "长桥证券",
+      "iconUrl": "https://api.example.com/v1/huanger/connectors/icons/longbridge",
+      "category": "finance",
+      "region": "cn",
+      "description": {
+        "zh": "行情、持仓、资讯，可下单交易",
+        "en": "Quotes, positions, news — can place trades"
+      },
+      "url": "https://mcp.longbridge.cn",
+      "transport": "streamable-http",
+      "auth": { "methods": [{ "type": "oauth", "dcr": true }] },
+      "capabilities": ["trading"],
+      "mainland": "yes",
+      "source": "https://open.longbridge.com/docs/mcp",
+      "official": true
+    },
+    {
+      "id": "xuangubao",
+      "name": "Xuangubao",
+      "nameZh": "选股宝",
+      "iconUrl": "https://api.example.com/v1/huanger/connectors/icons/xuangubao",
+      "category": "finance",
+      "region": "cn",
+      "description": {
+        "zh": "大涨股板块与原因、华尔街见闻文章",
+        "en": "Hot sectors and reasons, Wallstreetcn articles"
+      },
+      "url": "https://xgb-mcp-api.xuangubao.cn/mcp",
+      "transport": "streamable-http",
+      "auth": {
+        "methods": [
+          {
+            "type": "key",
+            "keyUrl": "https://wallstreetcn.com/org-mcp/token",
+            "steps": [
+              {
+                "zh": "打开官方页面，登录后创建或复制 Key / 令牌",
+                "en": "Open the official page, sign in and create or copy a key / token"
+              },
+              { "zh": "回到闲晃粘贴", "en": "Come back and paste it" }
+            ],
+            "fields": [
+              {
+                "id": "key",
+                "type": "secret",
+                "label": { "zh": "选股宝 Token", "en": "Xuangubao token" },
+                "placement": "bearer",
+                "helpUrl": "https://wallstreetcn.com/org-mcp/token"
+              }
+            ]
+          }
+        ]
+      },
+      "mainland": "yes",
+      "source": "https://wallstreetcn.com/org-mcp/token",
+      "official": true
+    },
+    {
+      "id": "lava",
+      "name": "Lava",
+      "nameZh": "熔岩",
+      "iconUrl": "https://api.example.com/v1/huanger/connectors/icons/lava",
+      "category": "finance",
+      "region": "cn",
+      "description": {
+        "zh": "A 股消息面热度与概念板块（按次计费）",
+        "en": "A-share news heat and concept boards (per call)"
+      },
+      "url": "https://lava.ai-dolphin.com/subscribe/v1/mcp",
+      "transport": "streamable-http",
+      "auth": { "methods": [{ "type": "oauth", "dcr": true }] },
+      "mainland": "yes",
+      "source": "https://lava.ai-dolphin.com/subscribe/docs"
+    },
+    {
+      "id": "yuandian-law",
+      "name": "Yuandian Law",
+      "nameZh": "元典法规",
+      "category": "search",
+      "region": "cn",
+      "description": { "zh": "法律法规检索", "en": "Chinese statutes search" },
+      "url": "https://open.chineselaw.com/mcp/law/stream",
+      "transport": "streamable-http",
+      "auth": { "methods": [{ "type": "oauth", "dcr": true }] },
+      "mainland": "yes",
+      "source": "https://open.chineselaw.com/mcp-config",
+      "official": true
+    },
+    {
+      "id": "yuandian-case",
+      "name": "Yuandian Cases",
+      "nameZh": "元典案例",
+      "category": "search",
+      "region": "cn",
+      "description": { "zh": "裁判文书与案例检索", "en": "Court cases search" },
+      "url": "https://open.chineselaw.com/mcp/case/stream",
+      "transport": "streamable-http",
+      "auth": { "methods": [{ "type": "oauth", "dcr": true }] },
+      "mainland": "yes",
+      "source": "https://open.chineselaw.com/mcp-config",
+      "official": true
+    },
+    {
+      "id": "yunxiao",
+      "name": "Yunxiao DevOps",
+      "nameZh": "云效",
+      "iconUrl": "https://api.example.com/v1/huanger/connectors/icons/yunxiao",
+      "category": "dev",
+      "region": "cn",
+      "description": {
+        "zh": "代码、需求、流水线与制品",
+        "en": "Repos, work items, pipelines and artifacts"
+      },
+      "url": "https://openapi-rdc.aliyuncs.com/ai/mcp",
+      "transport": "streamable-http",
+      "auth": { "methods": [{ "type": "oauth", "dcr": true }] },
+      "mainland": "yes",
+      "source": "https://github.com/aliyun/alibabacloud-devops-mcp-server/blob/master/docs/hosted-mcp-guide.zh-CN.md",
+      "official": true
+    },
+    {
+      "id": "feishu-project",
+      "name": "Feishu Project",
+      "nameZh": "飞书项目",
+      "iconUrl": "https://api.example.com/v1/huanger/connectors/icons/feishu-project",
+      "category": "office",
+      "region": "cn",
+      "description": {
+        "zh": "查询和更新项目与工作项",
+        "en": "Query and update projects and work items"
+      },
+      "url": "https://project.feishu.cn/mcp_server/v1",
+      "transport": "streamable-http",
+      "auth": { "methods": [{ "type": "oauth", "dcr": true }] },
+      "mainland": "yes",
+      "source": "https://project.feishu.cn/b/helpcenter/1ykiuvvj/wzb3ycsc",
+      "official": true
+    },
+    {
+      "id": "wps-docs",
+      "name": "WPS 365 Docs",
+      "nameZh": "WPS 金山文档",
+      "iconUrl": "https://api.example.com/v1/huanger/connectors/icons/wps-docs",
+      "category": "docs",
+      "region": "cn",
+      "description": {
+        "zh": "企业云文档：读取、搜索、分享与权限",
+        "en": "Enterprise cloud docs: read, search, share"
+      },
+      "url": "https://openapi.wps.cn/mcp/v2/kso-yundoc/message",
+      "transport": "streamable-http",
+      "auth": { "methods": [{ "type": "oauth", "dcr": false }] },
+      "status": "soon",
+      "mainland": "yes",
+      "source": "https://open.wps.cn/documents/app-integration-dev/mcp-server/use-guide",
+      "official": true
+    },
+    {
+      "id": "dingtalk-docs",
+      "name": "DingTalk Docs",
+      "nameZh": "钉钉文档",
+      "iconUrl": "https://api.example.com/v1/huanger/connectors/icons/dingtalk-docs",
+      "category": "docs",
+      "region": "cn",
+      "description": {
+        "zh": "搜索、读取、创建和编辑钉钉文档",
+        "en": "Search, read, create and edit DingTalk docs"
+      },
+      "url": "https://mcp-gw.dingtalk.com/server/{doc_server}",
+      "transport": "streamable-http",
+      "auth": {
+        "methods": [
+          {
+            "type": "key",
+            "pasteUrl": true,
+            "pasteDescription": {
+              "zh": "格式如 https://mcp-gw.dingtalk.com/server/<服务ID>?key=<密钥>",
+              "en": "Format: https://mcp-gw.dingtalk.com/server/<serviceId>?key=<secret>"
+            },
+            "keyUrl": "https://mcp.dingtalk.com",
+            "steps": [
+              {
+                "zh": "打开钉钉 MCP 市场（mcp.dingtalk.com），找到「钉钉文档」",
+                "en": "Open DingTalk MCP Marketplace (mcp.dingtalk.com) and select DingTalk Docs"
+              },
+              {
+                "zh": "点击「获取 MCP Server 配置」（已开通点「查看 MCP Server 配置」）",
+                "en": "Click Get MCP Server Config (or View MCP Server Config if already enabled)"
+              },
+              {
+                "zh": "复制 StreamableHttp URL 完整地址，回到闲晃粘贴",
+                "en": "Copy the full StreamableHttp URL and paste it here"
+              }
+            ],
+            "fields": [
+              {
+                "id": "doc_server",
+                "type": "text",
+                "label": { "zh": "钉钉服务 ID", "en": "DingTalk service ID" },
+                "description": {
+                  "zh": "URL 中 /server/ 后面的路径段",
+                  "en": "Path segment after /server/"
+                },
+                "pattern": "^[A-Za-z0-9._~-]{4,64}$"
+              },
+              {
+                "id": "key",
+                "type": "secret",
+                "label": { "zh": "钉钉连接密钥", "en": "DingTalk access key" },
+                "description": {
+                  "zh": "URL 中 ?key= 后面的密钥参数",
+                  "en": "Query parameter key in the URL"
+                },
+                "placement": "query:key",
+                "helpUrl": "https://help.aliyun.com/zh/model-studio/connector/dingtalk",
+                "pattern": "^[A-Za-z0-9._~-]{6,128}$"
+              }
+            ]
+          }
+        ]
+      },
+      "mainland": "yes",
+      "source": "https://help.aliyun.com/zh/model-studio/connector/dingtalk",
+      "official": true
+    },
+    {
+      "id": "dingtalk-sheets",
+      "name": "DingTalk Sheets",
+      "nameZh": "钉钉表格",
+      "iconUrl": "https://api.example.com/v1/huanger/connectors/icons/dingtalk-sheets",
+      "category": "docs",
+      "region": "cn",
+      "description": {
+        "zh": "读取、创建和更新钉钉电子表格",
+        "en": "Read, create and update DingTalk spreadsheets"
+      },
+      "url": "https://mcp-gw.dingtalk.com/server/{sheet_server}",
+      "transport": "streamable-http",
+      "auth": {
+        "methods": [
+          {
+            "type": "key",
+            "pasteUrl": true,
+            "pasteDescription": {
+              "zh": "格式如 https://mcp-gw.dingtalk.com/server/<服务ID>?key=<密钥>",
+              "en": "Format: https://mcp-gw.dingtalk.com/server/<serviceId>?key=<secret>"
+            },
+            "keyUrl": "https://mcp.dingtalk.com",
+            "steps": [
+              {
+                "zh": "打开钉钉 MCP 市场（mcp.dingtalk.com），找到「钉钉表格」",
+                "en": "Open DingTalk MCP Marketplace (mcp.dingtalk.com) and select DingTalk Sheets"
+              },
+              {
+                "zh": "点击「获取 MCP Server 配置」（已开通点「查看 MCP Server 配置」）",
+                "en": "Click Get MCP Server Config (or View MCP Server Config if already enabled)"
+              },
+              {
+                "zh": "复制 StreamableHttp URL 完整地址，回到闲晃粘贴",
+                "en": "Copy the full StreamableHttp URL and paste it here"
+              }
+            ],
+            "fields": [
+              {
+                "id": "sheet_server",
+                "type": "text",
+                "label": { "zh": "钉钉服务 ID", "en": "DingTalk service ID" },
+                "description": {
+                  "zh": "URL 中 /server/ 后面的路径段",
+                  "en": "Path segment after /server/"
+                },
+                "pattern": "^[A-Za-z0-9._~-]{4,64}$"
+              },
+              {
+                "id": "key",
+                "type": "secret",
+                "label": { "zh": "钉钉连接密钥", "en": "DingTalk access key" },
+                "description": {
+                  "zh": "URL 中 ?key= 后面的密钥参数",
+                  "en": "Query parameter key in the URL"
+                },
+                "placement": "query:key",
+                "helpUrl": "https://help.aliyun.com/zh/model-studio/connector/dingtalk",
+                "pattern": "^[A-Za-z0-9._~-]{6,128}$"
+              }
+            ]
+          }
+        ]
+      },
+      "mainland": "yes",
+      "source": "https://help.aliyun.com/zh/model-studio/connector/dingtalk",
+      "official": true
+    },
+    {
+      "id": "dingtalk-notable",
+      "name": "DingTalk AI Tables",
+      "nameZh": "钉钉 AI 表格",
+      "iconUrl": "https://api.example.com/v1/huanger/connectors/icons/dingtalk-notable",
+      "category": "docs",
+      "region": "cn",
+      "description": {
+        "zh": "读写钉钉 AI 表格（多维表）的字段与记录",
+        "en": "Read and write DingTalk AI Tables fields and records"
+      },
+      "url": "https://mcp-gw.dingtalk.com/server/{notable_server}",
+      "transport": "streamable-http",
+      "auth": {
+        "methods": [
+          {
+            "type": "key",
+            "pasteUrl": true,
+            "pasteDescription": {
+              "zh": "格式如 https://mcp-gw.dingtalk.com/server/<服务ID>?key=<密钥>",
+              "en": "Format: https://mcp-gw.dingtalk.com/server/<serviceId>?key=<secret>"
+            },
+            "keyUrl": "https://mcp.dingtalk.com",
+            "steps": [
+              {
+                "zh": "打开钉钉 MCP 市场（mcp.dingtalk.com），找到「钉钉 AI 表格」",
+                "en": "Open DingTalk MCP Marketplace (mcp.dingtalk.com) and select DingTalk AI Tables"
+              },
+              {
+                "zh": "点击「获取 MCP Server 配置」（已开通点「查看 MCP Server 配置」）",
+                "en": "Click Get MCP Server Config (or View MCP Server Config if already enabled)"
+              },
+              {
+                "zh": "复制 StreamableHttp URL 完整地址，回到闲晃粘贴",
+                "en": "Copy the full StreamableHttp URL and paste it here"
+              }
+            ],
+            "fields": [
+              {
+                "id": "notable_server",
+                "type": "text",
+                "label": { "zh": "钉钉服务 ID", "en": "DingTalk service ID" },
+                "description": {
+                  "zh": "URL 中 /server/ 后面的路径段",
+                  "en": "Path segment after /server/"
+                },
+                "pattern": "^[A-Za-z0-9._~-]{4,64}$"
+              },
+              {
+                "id": "key",
+                "type": "secret",
+                "label": { "zh": "钉钉连接密钥", "en": "DingTalk access key" },
+                "description": {
+                  "zh": "URL 中 ?key= 后面的密钥参数",
+                  "en": "Query parameter key in the URL"
+                },
+                "placement": "query:key",
+                "helpUrl": "https://help.aliyun.com/zh/model-studio/connector/dingtalk",
+                "pattern": "^[A-Za-z0-9._~-]{6,128}$"
+              }
+            ]
+          }
+        ]
+      },
+      "mainland": "yes",
+      "source": "https://help.aliyun.com/zh/model-studio/connector/dingtalk",
+      "official": true
+    },
+    {
+      "id": "dingtalk-todo",
+      "name": "DingTalk To-Do",
+      "nameZh": "钉钉待办",
+      "iconUrl": "https://api.example.com/v1/huanger/connectors/icons/dingtalk-todo",
+      "category": "office",
+      "region": "cn",
+      "description": {
+        "zh": "查询、创建、更新和完成钉钉待办事项",
+        "en": "Query, create, update and complete DingTalk to-dos"
+      },
+      "url": "https://mcp-gw.dingtalk.com/server/{todo_server}",
+      "transport": "streamable-http",
+      "auth": {
+        "methods": [
+          {
+            "type": "key",
+            "pasteUrl": true,
+            "pasteDescription": {
+              "zh": "格式如 https://mcp-gw.dingtalk.com/server/<服务ID>?key=<密钥>",
+              "en": "Format: https://mcp-gw.dingtalk.com/server/<serviceId>?key=<secret>"
+            },
+            "keyUrl": "https://mcp.dingtalk.com",
+            "steps": [
+              {
+                "zh": "打开钉钉 MCP 市场（mcp.dingtalk.com），找到「钉钉待办」",
+                "en": "Open DingTalk MCP Marketplace (mcp.dingtalk.com) and select DingTalk To-Do"
+              },
+              {
+                "zh": "点击「获取 MCP Server 配置」（已开通点「查看 MCP Server 配置」）",
+                "en": "Click Get MCP Server Config (or View MCP Server Config if already enabled)"
+              },
+              {
+                "zh": "复制 StreamableHttp URL 完整地址，回到闲晃粘贴",
+                "en": "Copy the full StreamableHttp URL and paste it here"
+              }
+            ],
+            "fields": [
+              {
+                "id": "todo_server",
+                "type": "text",
+                "label": { "zh": "钉钉服务 ID", "en": "DingTalk service ID" },
+                "description": {
+                  "zh": "URL 中 /server/ 后面的路径段",
+                  "en": "Path segment after /server/"
+                },
+                "pattern": "^[A-Za-z0-9._~-]{4,64}$"
+              },
+              {
+                "id": "key",
+                "type": "secret",
+                "label": { "zh": "钉钉连接密钥", "en": "DingTalk access key" },
+                "description": {
+                  "zh": "URL 中 ?key= 后面的密钥参数",
+                  "en": "Query parameter key in the URL"
+                },
+                "placement": "query:key",
+                "helpUrl": "https://help.aliyun.com/zh/model-studio/connector/dingtalk",
+                "pattern": "^[A-Za-z0-9._~-]{6,128}$"
+              }
+            ]
+          }
+        ]
+      },
+      "mainland": "yes",
+      "source": "https://help.aliyun.com/zh/model-studio/connector/dingtalk",
+      "official": true
+    },
+    {
+      "id": "dingtalk-calendar",
+      "name": "DingTalk Calendar",
+      "nameZh": "钉钉日历",
+      "iconUrl": "https://api.example.com/v1/huanger/connectors/icons/dingtalk-calendar",
+      "category": "office",
+      "region": "cn",
+      "description": {
+        "zh": "查看和安排钉钉日程与闲忙状态",
+        "en": "View and schedule DingTalk calendar events"
+      },
+      "url": "https://mcp-gw.dingtalk.com/server/{calendar_server}",
+      "transport": "streamable-http",
+      "auth": {
+        "methods": [
+          {
+            "type": "key",
+            "pasteUrl": true,
+            "pasteDescription": {
+              "zh": "格式如 https://mcp-gw.dingtalk.com/server/<服务ID>?key=<密钥>",
+              "en": "Format: https://mcp-gw.dingtalk.com/server/<serviceId>?key=<secret>"
+            },
+            "keyUrl": "https://mcp.dingtalk.com",
+            "steps": [
+              {
+                "zh": "打开钉钉 MCP 市场（mcp.dingtalk.com），找到「钉钉日历」",
+                "en": "Open DingTalk MCP Marketplace (mcp.dingtalk.com) and select DingTalk Calendar"
+              },
+              {
+                "zh": "点击「获取 MCP Server 配置」（已开通点「查看 MCP Server 配置」）",
+                "en": "Click Get MCP Server Config (or View MCP Server Config if already enabled)"
+              },
+              {
+                "zh": "复制 StreamableHttp URL 完整地址，回到闲晃粘贴",
+                "en": "Copy the full StreamableHttp URL and paste it here"
+              }
+            ],
+            "fields": [
+              {
+                "id": "calendar_server",
+                "type": "text",
+                "label": { "zh": "钉钉服务 ID", "en": "DingTalk service ID" },
+                "description": {
+                  "zh": "URL 中 /server/ 后面的路径段",
+                  "en": "Path segment after /server/"
+                },
+                "pattern": "^[A-Za-z0-9._~-]{4,64}$"
+              },
+              {
+                "id": "key",
+                "type": "secret",
+                "label": { "zh": "钉钉连接密钥", "en": "DingTalk access key" },
+                "description": {
+                  "zh": "URL 中 ?key= 后面的密钥参数",
+                  "en": "Query parameter key in the URL"
+                },
+                "placement": "query:key",
+                "helpUrl": "https://help.aliyun.com/zh/model-studio/connector/dingtalk",
+                "pattern": "^[A-Za-z0-9._~-]{6,128}$"
+              }
+            ]
+          }
+        ]
+      },
+      "mainland": "yes",
+      "source": "https://help.aliyun.com/zh/model-studio/connector/dingtalk",
+      "official": true
+    },
+    {
+      "id": "dingtalk-bot",
+      "name": "DingTalk Bot Messages",
+      "nameZh": "钉钉机器人消息",
+      "iconUrl": "https://api.example.com/v1/huanger/connectors/icons/dingtalk-bot",
+      "category": "office",
+      "region": "cn",
+      "description": {
+        "zh": "通过你在钉钉配置的机器人向群聊或单聊发送消息（消息会以你的组织机器人/个人配置身份发出，请确认接收对象）",
+        "en": "Send group or direct messages via your configured DingTalk bot (sent under your org bot/account identity)"
+      },
+      "url": "https://mcp-gw.dingtalk.com/server/{bot_server}",
+      "transport": "streamable-http",
+      "auth": {
+        "methods": [
+          {
+            "type": "key",
+            "pasteUrl": true,
+            "pasteDescription": {
+              "zh": "格式如 https://mcp-gw.dingtalk.com/server/<服务ID>?key=<密钥>",
+              "en": "Format: https://mcp-gw.dingtalk.com/server/<serviceId>?key=<secret>"
+            },
+            "keyUrl": "https://mcp.dingtalk.com",
+            "steps": [
+              {
+                "zh": "打开钉钉 MCP 市场（mcp.dingtalk.com），找到「机器人消息」",
+                "en": "Open DingTalk MCP Marketplace (mcp.dingtalk.com) and select DingTalk Bot Messages"
+              },
+              {
+                "zh": "点击「获取 MCP Server 配置」（已开通点「查看 MCP Server 配置」）",
+                "en": "Click Get MCP Server Config (or View MCP Server Config if already enabled)"
+              },
+              {
+                "zh": "复制 StreamableHttp URL 完整地址，回到闲晃粘贴",
+                "en": "Copy the full StreamableHttp URL and paste it here"
+              }
+            ],
+            "fields": [
+              {
+                "id": "bot_server",
+                "type": "text",
+                "label": { "zh": "钉钉服务 ID", "en": "DingTalk service ID" },
+                "description": {
+                  "zh": "URL 中 /server/ 后面的路径段",
+                  "en": "Path segment after /server/"
+                },
+                "pattern": "^[A-Za-z0-9._~-]{4,64}$"
+              },
+              {
+                "id": "key",
+                "type": "secret",
+                "label": { "zh": "钉钉连接密钥", "en": "DingTalk access key" },
+                "description": {
+                  "zh": "URL 中 ?key= 后面的密钥参数",
+                  "en": "Query parameter key in the URL"
+                },
+                "placement": "query:key",
+                "helpUrl": "https://help.aliyun.com/zh/model-studio/connector/dingtalk",
+                "pattern": "^[A-Za-z0-9._~-]{6,128}$"
+              }
+            ]
+          }
+        ]
+      },
+      "mainland": "yes",
+      "source": "https://help.aliyun.com/zh/model-studio/connector/dingtalk",
+      "official": true
+    },
+    {
+      "id": "wecom",
+      "name": "WeCom",
+      "nameZh": "企业微信",
+      "iconUrl": "https://api.example.com/v1/huanger/connectors/icons/wecom",
+      "category": "office",
+      "region": "cn",
+      "description": {
+        "zh": "企业微信官方 MCP：文档、日程、待办、会议、微盘、邮件、通讯录与会话消息（按你获取的专属连接地址开通对应能力）",
+        "en": "Official WeCom MCP for docs, calendar, to-dos, meetings, drive, mail, contacts and messages"
+      },
+      "url": "https://qyapi.weixin.qq.com/mcp/v2/bot/{capability}",
+      "transport": "streamable-http",
+      "auth": {
+        "methods": [
+          {
+            "type": "key",
+            "pasteUrl": true,
+            "pasteDescription": {
+              "zh": "格式如 https://qyapi.weixin.qq.com/mcp/v2/bot/<能力>?apikey=<密钥>",
+              "en": "Format: https://qyapi.weixin.qq.com/mcp/v2/bot/<capability>?apikey=<key>"
+            },
+            "keyUrl": "https://open.work.weixin.qq.com/help2/pc/21676",
+            "steps": [
+              {
+                "zh": "在电脑版企业微信打开「工作台 → 智能机器人」或官方配置说明页",
+                "en": "Open WeCom desktop Workbench -> Smart Bot or the official setup guide"
+              },
+              {
+                "zh": "开启所需能力的 MCP 服务，复制专属连接地址（含 ?apikey=...）",
+                "en": "Enable MCP for the capability you need and copy the full URL (with ?apikey=...)"
+              },
+              { "zh": "回到闲晃粘贴整串地址", "en": "Come back and paste the full URL here" }
+            ],
+            "fields": [
+              {
+                "id": "capability",
+                "type": "select",
+                "label": { "zh": "企业微信能力模块", "en": "WeCom capability" },
+                "options": [
+                  { "value": "doc", "label": { "zh": "文档", "en": "Docs" } },
+                  { "value": "todo", "label": { "zh": "待办", "en": "To-Do" } },
+                  { "value": "schedule", "label": { "zh": "日程", "en": "Schedule" } },
+                  { "value": "meeting", "label": { "zh": "会议", "en": "Meeting" } },
+                  { "value": "disk", "label": { "zh": "微盘", "en": "Drive" } },
+                  { "value": "mail", "label": { "zh": "邮件", "en": "Mail" } },
+                  { "value": "contact", "label": { "zh": "通讯录", "en": "Contacts" } },
+                  { "value": "msg", "label": { "zh": "消息", "en": "Messages" } }
+                ]
+              },
+              {
+                "id": "key",
+                "type": "secret",
+                "label": { "zh": "企业微信 MCP apikey", "en": "WeCom MCP apikey" },
+                "description": {
+                  "zh": "URL 中 ?apikey= 后面的密钥参数",
+                  "en": "Query parameter apikey in the URL"
+                },
+                "placement": "query:apikey",
+                "helpUrl": "https://open.work.weixin.qq.com/help2/pc/21676",
+                "pattern": "^[A-Za-z0-9._~-]{8,128}$"
+              }
+            ],
+            "probes": [
+              {
+                "tool": "doc_search",
+                "args": { "keywords": ["测试"] },
+                "rejectIfContains": ["850001", "invalid api key"]
+              },
+              {
+                "tool": "todo_list",
+                "args": {},
+                "rejectIfContains": ["850001", "invalid api key"]
+              },
+              {
+                "tool": "calendar_schedules_list",
+                "args": {},
+                "rejectIfContains": ["850001", "invalid api key"]
+              },
+              {
+                "tool": "meeting_list",
+                "args": {},
+                "rejectIfContains": ["850001", "invalid api key"]
+              },
+              {
+                "tool": "disk_files_list",
+                "args": {},
+                "rejectIfContains": ["850001", "invalid api key"]
+              },
+              {
+                "tool": "mail_search",
+                "args": { "keyword": "测试" },
+                "rejectIfContains": ["850001", "invalid api key"]
+              },
+              {
+                "tool": "contact_users_search",
+                "args": { "keyword": "测试" },
+                "rejectIfContains": ["850001", "invalid api key"]
+              },
+              {
+                "tool": "chat_groups_list",
+                "args": {},
+                "rejectIfContains": ["850001", "invalid api key"]
+              }
+            ]
+          }
+        ]
+      },
+      "mainland": "yes",
+      "source": "https://open.work.weixin.qq.com/help2/pc/21676",
+      "official": true
+    },
+    {
+      "id": "yuanbao-search",
+      "name": "Tencent Yuanbao Search",
+      "nameZh": "腾讯元宝搜索",
+      "iconUrl": "https://api.example.com/v1/huanger/connectors/icons/yuanbao-search",
+      "category": "search",
+      "region": "cn",
+      "description": {
+        "zh": "腾讯混元/元宝同源联网搜索 API（腾讯云官方远程 MCP）",
+        "en": "Tencent Hunyuan / Yuanbao web search (official Tencent Cloud MCP)"
+      },
+      "url": "https://api.wsa.cloud.tencent.com/Mcp",
+      "transport": "streamable-http",
+      "auth": {
+        "methods": [
+          {
+            "type": "key",
+            "keyUrl": "https://console.cloud.tencent.com/wsapi/index?tab=apikey",
+            "steps": [
+              {
+                "zh": "登录腾讯云联网搜索 API 控制台，打开「API Key 管理」",
+                "en": "Sign in to Tencent Cloud Web Search API console and open API Keys"
+              },
+              { "zh": "创建或复制 Bearer Token / API Key", "en": "Create or copy an API key" },
+              { "zh": "回到闲晃粘贴", "en": "Come back and paste it here" }
+            ],
+            "fields": [
+              {
+                "id": "key",
+                "type": "secret",
+                "label": { "zh": "腾讯云联网搜索 API Key", "en": "Tencent Cloud WSA API key" },
+                "description": {
+                  "zh": "腾讯云联网搜索控制台签发的 API Key（无空格）",
+                  "en": "API key from Tencent Cloud Web Search console"
+                },
+                "placement": "bearer",
+                "helpUrl": "https://cloud.tencent.com/developer/mcp/server/11764",
+                "pattern": "^[A-Za-z0-9._~-]{16,128}$"
+              }
+            ],
+            "probe": {
+              "tool": "SearchPro",
+              "args": { "Query": "天气" },
+              "rejectIfContains": ["UnauthorizedOperation", "AuthFailure", "未授权"]
+            }
+          }
+        ]
+      },
+      "mainland": "yes",
+      "source": "https://cloud.tencent.com/developer/mcp/server/11764",
+      "official": true
+    },
+    {
+      "id": "google-maps",
+      "name": "Google Maps",
+      "nameZh": "Google 地图",
+      "iconUrl": "https://api.example.com/v1/huanger/connectors/icons/google-maps",
+      "category": "maps",
+      "region": "intl",
+      "description": {
+        "zh": "全球地点搜索、路线规划、沿途检索与实时天气（Google Maps Grounding Lite 官方 MCP）",
+        "en": "Global places, routes, search along route and weather (official Google Maps MCP)"
+      },
+      "url": "https://mapstools.googleapis.com/mcp",
+      "transport": "streamable-http",
+      "auth": {
+        "methods": [
+          {
+            "type": "key",
+            "keyUrl": "https://console.cloud.google.com/apis/credentials",
+            "steps": [
+              {
+                "zh": "在 Google Cloud 控制台启用 Maps Grounding Lite API（mapstools.googleapis.com）",
+                "en": "Enable Maps Grounding Lite API (mapstools.googleapis.com) in Google Cloud Console"
+              },
+              {
+                "zh": "在「凭据」页面创建 API Key 并复制",
+                "en": "Create an API key under Credentials and copy it"
+              },
+              { "zh": "回到闲晃粘贴", "en": "Come back and paste it here" }
+            ],
+            "fields": [
+              {
+                "id": "key",
+                "type": "secret",
+                "label": { "zh": "Google Maps API Key", "en": "Google Maps API key" },
+                "description": {
+                  "zh": "以 AIza 开头的 39 位 Google Cloud API Key",
+                  "en": "39-character Google Cloud API key starting with AIza"
+                },
+                "placement": "header:X-Goog-Api-Key",
+                "helpUrl": "https://developers.google.com/maps/ai/grounding-lite",
+                "pattern": "^AIza[0-9A-Za-z_-]{35}$"
+              }
+            ],
+            "probe": {
+              "tool": "lookup_weather",
+              "args": { "location": { "address": "Mountain View, CA" } },
+              "rejectIfContains": ["API key not valid", "PERMISSION_DENIED"]
+            }
+          }
+        ]
+      },
+      "mainland": "no",
+      "source": "https://developers.google.com/maps/ai/grounding-lite",
+      "official": true
+    },
+    {
+      "id": "google-dev-docs",
+      "name": "Google Developer Knowledge",
+      "nameZh": "Google 开发者文档",
+      "iconUrl": "https://api.example.com/v1/huanger/connectors/icons/google-dev-docs",
+      "category": "dev",
+      "region": "intl",
+      "description": {
+        "zh": "检索 Android、Firebase、Cloud、Chrome 等 Google 官方开发者文档",
+        "en": "Search and read official Android, Firebase, Cloud and Chrome developer docs"
+      },
+      "url": "https://developerknowledge.googleapis.com/mcp",
+      "transport": "streamable-http",
+      "auth": {
+        "methods": [
+          {
+            "type": "key",
+            "keyUrl": "https://console.cloud.google.com/apis/credentials",
+            "steps": [
+              {
+                "zh": "在 Google Cloud 控制台启用 Developer Knowledge API（developerknowledge.googleapis.com）",
+                "en": "Enable Developer Knowledge API (developerknowledge.googleapis.com) in Google Cloud Console"
+              },
+              {
+                "zh": "在「凭据」页面创建 API Key 并复制",
+                "en": "Create an API key under Credentials and copy it"
+              },
+              { "zh": "回到闲晃粘贴", "en": "Come back and paste it here" }
+            ],
+            "fields": [
+              {
+                "id": "key",
+                "type": "secret",
+                "label": { "zh": "Google Cloud API Key", "en": "Google Cloud API key" },
+                "description": {
+                  "zh": "以 AIza 开头的 39 位 Google Cloud API Key",
+                  "en": "39-character Google Cloud API key starting with AIza"
+                },
+                "placement": "header:X-Goog-Api-Key",
+                "helpUrl": "https://developers.google.com/knowledge/mcp",
+                "pattern": "^AIza[0-9A-Za-z_-]{35}$"
+              }
+            ],
+            "probe": {
+              "tool": "search_documents",
+              "args": { "query": "Android" },
+              "rejectIfContains": ["API key not valid", "PERMISSION_DENIED"]
+            }
+          }
+        ]
+      },
+      "mainland": "no",
+      "source": "https://developers.google.com/knowledge/mcp",
+      "official": true
+    },
+    {
+      "id": "shopify",
+      "name": "Shopify",
+      "nameZh": "Shopify",
+      "iconUrl": "https://api.example.com/v1/huanger/connectors/icons/shopify",
+      "category": "finance",
+      "region": "intl",
+      "description": {
+        "zh": "管理 Shopify 店铺、商品、主题与应用开发文档",
+        "en": "Manage Shopify stores, products, themes and developer docs"
+      },
+      "url": "https://setup.shopify.com/mcp",
+      "transport": "streamable-http",
+      "auth": { "methods": [{ "type": "oauth", "dcr": false }] },
+      "status": "soon",
+      "mainland": "unknown",
+      "source": "https://shopify.dev/docs/apps/build/devmcp",
+      "official": true
+    },
+    {
+      "id": "n8n-mcp",
+      "name": "n8n-MCP",
+      "nameZh": "n8n 工作流（社区版）",
+      "iconUrl": "https://api.example.com/v1/huanger/connectors/icons/n8n-mcp",
+      "category": "dev",
+      "region": "intl",
+      "description": {
+        "zh": "第三方开源，闲晃不承诺安全：社区提供的 n8n 节点文档、模板检索与工作流管理服务（非 n8n 官方）",
+        "en": "Third-party open-source, security not guaranteed by Huanger: community MCP for n8n docs, templates and workflows (unofficial)"
+      },
+      "url": "https://api.n8n-mcp.com/mcp",
+      "transport": "streamable-http",
+      "auth": {
+        "methods": [
+          {
+            "type": "key",
+            "keyUrl": "https://dashboard.n8n-mcp.com",
+            "steps": [
+              {
+                "zh": "打开社区托管控制台 dashboard.n8n-mcp.com 并登录",
+                "en": "Sign in at dashboard.n8n-mcp.com"
+              },
+              {
+                "zh": "在 API Keys 页面创建以 nmcp_ 开头的密钥并复制",
+                "en": "Create an API key starting with nmcp_ and copy it"
+              },
+              {
+                "zh": "回到闲晃粘贴并确认第三方风险声明",
+                "en": "Paste it here and confirm the third-party community notice"
+              }
+            ],
+            "fields": [
+              {
+                "id": "key",
+                "type": "secret",
+                "label": { "zh": "n8n-MCP API Key", "en": "n8n-MCP API key" },
+                "description": {
+                  "zh": "以 nmcp_ 开头，后接至少 16 位字符",
+                  "en": "Starts with nmcp_ followed by at least 16 characters"
+                },
+                "placement": "bearer",
+                "helpUrl": "https://github.com/czlonkowski/n8n-mcp",
+                "pattern": "^nmcp_[A-Za-z0-9_-]{16,}$"
+              }
+            ]
+          }
+        ]
+      },
+      "provider": "community",
+      "repo": "https://github.com/czlonkowski/n8n-mcp",
+      "stars": 23282,
+      "targetApp": { "zh": "n8n", "en": "n8n" },
+      "mainland": "unknown",
+      "source": "https://github.com/czlonkowski/n8n-mcp"
+    },
+    {
+      "id": "china-rail-12306",
+      "name": "12306 Train Tickets (Community)",
+      "nameZh": "12306 火车票查询（社区版）",
+      "category": "travel",
+      "region": "cn",
+      "description": {
+        "zh": "第三方开源，闲晃不承诺安全：查余票、车次经停站和中转方案（只查询不购票，非 12306 官方）",
+        "en": "Third-party open-source, security not guaranteed by Huanger: China Railway ticket availability, stops and transfers (query only, unofficial)"
+      },
+      "url": "https://mcp.api-inference.modelscope.net/{server_id}/mcp",
+      "transport": "streamable-http",
+      "auth": {
+        "methods": [
+          {
+            "type": "key",
+            "keyUrl": "https://modelscope.cn/mcp/servers/@Joooook/12306-mcp",
+            "steps": [
+              { "zh": "登录魔搭社区，打开 12306-mcp 页面，点「连接」开通托管（免费）", "en": "Sign in to ModelScope, open 12306-mcp and click Connect to enable hosting (free)" },
+              { "zh": "复制 Streamable HTTP 地址里 .net/ 和 /mcp 之间那段服务 ID", "en": "Copy the service ID between .net/ and /mcp in the Streamable HTTP URL" },
+              { "zh": "在魔搭「访问令牌」页复制 SDK 令牌，回到闲晃一起粘贴", "en": "Copy your SDK token from ModelScope Access Tokens and paste both here" }
+            ],
+            "fields": [
+              {
+                "id": "server_id",
+                "type": "text",
+                "label": { "zh": "魔搭服务 ID", "en": "ModelScope service ID" },
+                "description": {
+                  "zh": "地址 https://mcp.api-inference.modelscope.net/<服务ID>/mcp 中间那段",
+                  "en": "The segment in https://mcp.api-inference.modelscope.net/<id>/mcp"
+                },
+                "pattern": "^[A-Za-z0-9_-]{6,64}$"
+              },
+              {
+                "id": "key",
+                "type": "secret",
+                "label": { "zh": "魔搭 SDK 令牌", "en": "ModelScope SDK token" },
+                "description": {
+                  "zh": "魔搭「访问令牌」页的 SDK 令牌（通常以 ms- 开头）",
+                  "en": "Your ModelScope SDK token (usually starts with ms-)"
+                },
+                "placement": "bearer",
+                "helpUrl": "https://modelscope.cn/my/myaccesstoken",
+                "pattern": "^(ms-)?[A-Za-z0-9-]{16,}$"
+              }
+            ]
+          }
+        ]
+      },
+      "provider": "community",
+      "repo": "https://github.com/Joooook/12306-mcp",
+      "stars": 2452,
+      "targetApp": { "zh": "12306", "en": "12306" },
+      "mainland": "yes",
+      "source": "https://github.com/Joooook/12306-mcp"
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 0.7.2.7 询问卡、首次用到手机操作时的询问卡、应用访问授权决策卡 -->
+<resources>
+    <string name="inquiry_kind">질문</string>
+    <string name="inquiry_done">답변함</string>
+    <string name="phone_ask_title">휴대폰 앱을 대신 조작하려면 휴대폰 조작을 켜야 해요</string>
+    <string name="phone_ask_a11y">접근성: Huanger가 자기 가상 화면에서 화면을 읽고 탭하거나 입력해요.</string>
+    <string name="phone_ask_adb">무선 디버깅(ADB): 내장 도우미를 실행해 앱이 그 가상 화면에서 열리게 해요.</string>
+    <string name="phone_ask_wifi">무선 디버깅을 켤 때 Wi-Fi 연결이 필요해요. 이는 Android 시스템 제한일 뿐 정보를 업로드하는 게 아니며, 설정 후에는 계속 연결할 필요가 없어요.</string>
+    <string name="phone_ask_safety">안전 센터의 네 가지 보호:</string>
+    <string name="phone_ask_open">휴대폰 조작 켜기</string>
+    <string name="phone_ask_skip">이번엔 안 함</string>
+    <string name="phone_ask_skipped">사용자가 이번에는 휴대폰 조작을 켜지 않기로 했어요.</string>
+    <string name="appaccess_ask_new">「%1$s」에 대한 접근이 아직 허용되지 않아 Huanger가 읽거나 조작할 수 없어요. 허용할까요?</string>
+    <string name="appaccess_ask_allow_one">이 앱 허용</string>
+    <string name="appaccess_ask_allow_all">모든 앱 허용</string>
+    <string name="appaccess_ask_cancel">취소</string>
+    <string name="appaccess_default_deny">새 앱은 먼저 물어보기</string>
+    <string name="appaccess_default_deny_sub">허용하지 않은 앱은 기본으로 꺼져 있고, 사용 전에 Huanger가 물어봐요.</string>
+</resources>

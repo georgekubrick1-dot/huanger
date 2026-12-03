@@ -1,0 +1,18 @@
+<resources>
+    <string name="devreport_sending">Отправка…</string>
+    <string name="devreport_already">Уже отправлено с этого устройства</string>
+    <string name="devreport_again_sub">После прошлого отчёта есть новые шаги. Можно отправить снова</string>
+    <string name="devreport_success_copied">Отчёт получен. ID беседы скопирован: %1$s</string>
+    <string name="devreport_success_copy_failed">Отчёт получен, но копирование не удалось. ID беседы: %1$s</string>
+    <string name="devreport_copy_failed">Не удалось скопировать ID беседы</string>
+    <string name="devreport_partial">Запись загружена, регистрация отчёта не подтверждена. Повторите вручную: %1$s</string>
+    <string name="feedback_received">Отзыв получен. Спасибо</string>
+    <string name="feedback_failed">Не удалось отправить. Повторите: %1$s</string>
+    <string name="feedback_title">Отзыв для Xianhuang</string>
+    <string name="feedback_hint">Что случилось или что вы хотели бы от Xianhuang?</string>
+    <string name="feedback_send">Отправить</string>
+    <string name="devreport_again_confirm_title">Об этом диалоге уже сообщалось. Сообщить ещё раз?</string>
+    <string name="devreport_again_confirm_body">Будет отправлено как новое сообщение с новым ID. Прежнее сообщение останется без изменений. Ниже можно добавить пояснение.</string>
+    <string name="devreport_again_description_hint">Пояснение (необязательно): что проверить в этот раз</string>
+    <string name="devreport_again_ok">Сообщить ещё раз</string>
+</resources>

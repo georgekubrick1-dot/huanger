@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- 深色启动页:说明见 values-v31/themes.xml -->
+    <style name="Theme.Huanger" parent="@android:style/Theme.Material.NoActionBar">
+        <item name="android:windowBackground">@color/huanger_bg</item>
+        <item name="android:windowSplashScreenBackground">@color/huanger_bg</item>
+        <item name="android:windowSplashScreenAnimatedIcon">@drawable/xh_splash_icon</item>
+    </style>
+</resources>

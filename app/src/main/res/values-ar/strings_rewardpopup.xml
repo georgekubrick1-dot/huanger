@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- 奖励弹窗(0.6.16):注册送会员到账提醒 + 会员升级,共用 RewardDialog 外观 -->
+    <string name="signup_welcome_eyebrow">وصلت هدية الترحيب</string>
+    <string name="signup_welcome_title">أهلاً بك</string>
+    <string name="signup_welcome_name_lite">حصلت على عضوية لايت لمدة %1$d يومًا</string>
+    <string name="signup_welcome_name_member">حصلت على عضوية لمدة %1$d يومًا</string>
+    <string name="signup_welcome_until">صالحة حتى %1$s</string>
+    <string name="signup_welcome_hint">مزايا العضوية والنقاط الشهرية متاحة الآن</string>
+    <string name="signup_welcome_ok">حسنًا</string>
+    <string name="signup_welcome_benefits">عرض مزايا العضوية</string>
+    <string name="signup_welcome_card_tier_lite">لايت</string>
+    <string name="signup_welcome_card_days">%1$d يومًا</string>
+    <string name="levelup_eyebrow">إنجاز جديد</string>
+    <string name="levelup_title">ارتقيت!</string>
+    <string name="levelup_name">%1$s L%2$d</string>
+    <string name="levelup_desc">الطريق الذي شققته يصبح دليلًا للآخرين</string>
+    <string name="levelup_also">ارتقى أيضًا: %1$s</string>
+    <string name="levelup_total">المستوى العام</string>
+    <string name="levelup_ok">حسنًا</string>
+    <string name="levelup_open">ألقِ نظرة</string>
+    <string name="levelup_separator">"، "</string>
+</resources>

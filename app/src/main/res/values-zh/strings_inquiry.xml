@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 0.7.2.7 询问卡、首次用到手机操作时的询问卡、应用访问授权决策卡 -->
+<resources>
+    <string name="inquiry_kind">询问</string>
+    <string name="inquiry_done">已回复</string>
+    <string name="phone_ask_title">要帮你操作手机 App，需要先开通手机操作</string>
+    <string name="phone_ask_a11y">无障碍：让晃儿在自己的副屏上读屏、替你点和输入。</string>
+    <string name="phone_ask_adb">ADB 无线调试：启动晃儿的内置助手，让 App 能在副屏上打开。</string>
+    <string name="phone_ask_wifi">开无线调试时需要连一个 WiFi，这是安卓系统的限制，不是上传你的信息；授权完不需要一直连着。</string>
+    <string name="phone_ask_safety">安全中心的四类保障：</string>
+    <string name="phone_ask_open">去开通手机操作</string>
+    <string name="phone_ask_skip">这次不用</string>
+    <string name="phone_ask_skipped">用户这次选择不开通手机操作。</string>
+    <string name="appaccess_ask_new">「%1$s」还没授权晃儿访问，晃儿不能读取或操作它。要授权吗？</string>
+    <string name="appaccess_ask_allow_one">授权该应用</string>
+    <string name="appaccess_ask_allow_all">授权全部应用</string>
+    <string name="appaccess_ask_cancel">取消</string>
+    <string name="appaccess_default_deny">新应用先问我</string>
+    <string name="appaccess_default_deny_sub">没授权过的应用默认关闭，晃儿要用时先问你。</string>
+</resources>

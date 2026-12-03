@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="phone_local_tcp_title">Conectar a uma porta ADB local ativada</string>
+    <string name="phone_local_tcp_body">Use apenas se você ativou o ADB TCP neste telefone com outro dispositivo. Digite essa porta e autorize a chave de depuração deste app no telefone. A conexão é apenas com este telefone; endereços remotos não são aceitos. O ADB clássico não é criptografado: use uma rede confiável e desative-o ao terminar. Após reiniciar, talvez seja necessário ativá-lo novamente.</string>
+    <string name="phone_local_tcp_note">O app se reconecta à porta TCP local selecionada. Se ela fechar após reiniciar, ative-a novamente externamente. O Android 10 pode exibir apps em uma tela secundária, mas esta versão não pode automatizá-la com segurança porque janelas de acessibilidade entre telas exigem o Android 11. Chat, web e ambiente isolado continuam disponíveis.</string>
+    <string name="phone_local_tcp_port">Porta TCP local ativada</string>
+    <string name="phone_local_tcp_connect">Conectar à porta local</string>
+    <string name="phone_local_tcp_rejected">Verifique se a porta continua ativada, se a depuração USB está habilitada e se a chave deste app foi autorizada. Depois tente novamente aqui. Não é necessário um código de pareamento sem fio.</string>
+    <string name="phone_local_tcp_ready">Assistente local conectado</string>
+    <string name="phone_local_tcp_use_wireless">Limpar conexão local e usar pareamento sem fio</string>
+    <string name="phone_local_tcp_disconnect">Esquecer conexão local</string>
+    <string name="phone_local_tcp_disconnect_body">Interrompe o assistente e exclui a porta e a chave de depuração salvas por este app. Isso não fecha a porta ADB TCP do sistema; desative a depuração separadamente ao terminar.</string>
+</resources>

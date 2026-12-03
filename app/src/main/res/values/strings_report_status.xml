@@ -1,0 +1,18 @@
+<resources>
+    <string name="devreport_sending">Sending…</string>
+    <string name="devreport_already">Already reported on this device</string>
+    <string name="devreport_again_sub">New progress since your last report. You can report again</string>
+    <string name="devreport_success_copied">Report received. Conversation ID copied: %1$s</string>
+    <string name="devreport_success_copy_failed">Report received, but copying failed. Conversation ID: %1$s</string>
+    <string name="devreport_copy_failed">Could not copy conversation ID</string>
+    <string name="devreport_partial">Record uploaded, but report registration is not confirmed. Retry explicitly: %1$s</string>
+    <string name="feedback_received">Feedback received. Thank you</string>
+    <string name="feedback_failed">Could not send. Please retry: %1$s</string>
+    <string name="feedback_title">Send feedback to Xianhuang</string>
+    <string name="feedback_hint">What went wrong, or what would you like Xianhuang to do?</string>
+    <string name="feedback_send">Send</string>
+    <string name="devreport_again_confirm_title">This conversation was already reported. Report it again?</string>
+    <string name="devreport_again_confirm_body">It will be sent as a new report with a new report ID. Your earlier report stays as it is. You can add a note below.</string>
+    <string name="devreport_again_description_hint">Add a note (optional): what to look at this time</string>
+    <string name="devreport_again_ok">Report again</string>
+</resources>

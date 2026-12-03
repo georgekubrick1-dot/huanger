@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- 0.6.17 账号与会员页：邀请码区域（去使用、达人已邀/额度）与「订阅和购买点数」合并模块、升级折算预览 -->
+    <string name="invite_label">Kode undangan saya</string>
+    <string name="invite_use">Gunakan</string>
+    <string name="invite_used">Terpakai</string>
+    <string name="invite_full">Kuota penuh</string>
+    <string name="invite_copied">Kode undangan dan tautan unduhan disalin. Tempel untuk dikirim ke teman.</string>
+    <string name="invite_share_text">Saya pakai Xianhuang. Kode undangan %1$s. Unduh: %2$s</string>
+    <string name="invite_footer">Setiap kode hanya bisa dipakai sekali. Setelah teman mendaftar, kode ditandai terpakai.</string>
+    <string name="invite_daily">Terpakai hari ini: %1$d / %2$d. Pulih pukul 00.00 (waktu Beijing).</string>
+    <string name="invite_footer_kol">Kode kreator bisa dipakai banyak orang. Angkanya adalah jumlah diundang / kuota.</string>
+    <string name="sub_label">Langganan dan poin</string>
+    <string name="sub_free">Paket gratis</string>
+    <string name="sub_until">Berlaku sampai %1$s</string>
+    <string name="sub_plans">Keanggotaan</string>
+    <string name="sub_points">Paket poin</string>
+    <string name="sub_per_month">¥%1$s/bulan</string>
+    <string name="sub_price">¥%1$s</string>
+    <string name="sub_open">Mulai</string>
+    <string name="sub_renew">Perpanjang</string>
+    <string name="sub_upgrade">Tingkatkan</string>
+    <string name="sub_downgrade">Pesan</string>
+    <string name="sub_current">Saat ini</string>
+    <string name="sub_buy">Beli</string>
+    <string name="sub_rules">Tiap paket berlaku 30 hari dan poin anggotanya hangus bersamanya. Paket yang sama diperpanjang. Peningkatan langsung berlaku: sisa hari paket saat ini (mulai besok, waktu Beijing) dijadikan potongan dan sisa paket lama berakhir. Paket lebih rendah dimulai setelah paket saat ini berakhir. Tanpa pengembalian dana.</string>
+    <string name="sub_points_rules">Poin yang dibeli tidak kedaluwarsa dan dipakai setelah poin anggota dan mingguan.</string>
+    <string name="quote_price">Harga paket</string>
+    <string name="quote_credit">Potongan sisa hari</string>
+    <string name="quote_credit_days">Potongan %1$d hari tersisa</string>
+    <string name="quote_invoiced_short">Sudah difaktur, tanpa potongan</string>
+    <string name="quote_pay">Dibayar</string>
+    <string name="quote_capped">Potongan mencapai batas; pembayaran minimum ¥0.01.</string>
+    <string name="quote_new_period">Paket baru: %1$s – %2$s</string>
+    <string name="quote_invoiced">Pesanan ini sudah difakturkan; sisa harinya tidak dipotongkan.</string>
+    <string name="quote_line">%1$s · sisa %2$d hari</string>
+</resources>

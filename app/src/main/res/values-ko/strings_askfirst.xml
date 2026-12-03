@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- 先问用户关卡(ADR 0030):系统权限框的允许、系统开关、删提醒的决策卡和设置页「以后都允许的事」 -->
+    <string name="askfirst_once">이번만 허용</string>
+    <string name="askfirst_deny">허용 안 함</string>
+    <string name="askfirst_always_permission">Huanger 스마트 권한 허용</string>
+    <string name="askfirst_always_toggle">앞으로 %1$s 스위치는 Huanger가 바꿔도 돼요</string>
+    <string name="askfirst_always_delete">앞으로 Huanger가 알림을 삭제해도 돼요</string>
+    <string name="askfirst_title_permission">%1$s에 %2$s 사용을 허용할까요?</string>
+    <string name="askfirst_title_toggle">시스템 스위치 「%1$s」을(를) 바꿀까요?</string>
+    <string name="askfirst_title_delete">이 알림들을 삭제할까요?</string>
+    <string name="askfirst_detail_permission">Huanger가 다음에 시스템 권한 창에서 허용을 누릅니다. 앱: %1$s, 권한: %2$s. 이런 권한은 처음에 먼저 물어봐요.</string>
+    <string name="askfirst_detail_toggle">Huanger가 다음에 시스템 스위치 「%1$s」(%2$s)을(를) 바꿉니다. 휴대폰 설정이 실제로 바뀌어요.</string>
+    <string name="askfirst_detail_delete">삭제할 항목:\n%1$s</string>
+    <string name="askfirst_detail_delete_unknown">Huanger가 다음에 알림, 알람 또는 일정을 삭제합니다. 삭제하면 더 이상 알려주지 않아요.</string>
+    <string name="askfirst_app_unknown">이 앱</string>
+    <string name="askfirst_where_qs">빠른 설정</string>
+    <string name="askfirst_where_settings">설정</string>
+    <string name="askfirst_where_command">시스템 명령</string>
+    <string name="askfirst_note">이 종류만 묻습니다. “항상 허용”과 “Huanger 스마트 권한 허용”은 안전 센터 › 앱 권한에서 끌 수 있습니다.</string>
+    <string name="askfirst_cat_location">위치</string>
+    <string name="askfirst_cat_camera">카메라</string>
+    <string name="askfirst_cat_microphone">마이크</string>
+    <string name="askfirst_cat_contacts">연락처</string>
+    <string name="askfirst_cat_photos">사진 및 파일</string>
+    <string name="askfirst_cat_notifications">알림</string>
+    <string name="askfirst_cat_phone">전화</string>
+    <string name="askfirst_cat_sms">문자</string>
+    <string name="askfirst_cat_calendar">캘린더</string>
+    <string name="askfirst_cat_nearby">근처 기기</string>
+    <string name="askfirst_cat_any">기타</string>
+    <string name="askfirst_cat_bluetooth">블루투스</string>
+    <string name="askfirst_cat_wifi">Wi-Fi</string>
+    <string name="askfirst_cat_nfc">NFC</string>
+    <string name="askfirst_cat_airplane">비행기 모드</string>
+    <string name="askfirst_cat_mobile_data">모바일 데이터</string>
+    <string name="askfirst_cat_hotspot">핫스팟</string>
+    <string name="askfirst_cat_accessibility">접근성</string>
+    <string name="askfirst_cat_overlay">다른 앱 위에 표시</string>
+    <string name="askfirst_cat_default_app">기본 앱</string>
+    <string name="askfirst_cat_install_unknown">알 수 없는 앱 설치</string>
+    <string name="askfirst_cat_battery">배터리 및 백그라운드</string>
+    <string name="askfirst_cat_developer">개발자 옵션</string>
+    <string name="askfirst_cat_permission">앱 권한</string>
+    <string name="askfirst_cat_delete_reminder">알림·알람·일정 삭제</string>
+    <string name="askfirst_kind_permission">%1$s 권한 허용</string>
+    <string name="askfirst_kind_toggle">%1$s 스위치 변경</string>
+    <string name="askfirst_settings_sub">더 이상 묻지 않는 시스템 권한, 스위치, 알림 삭제</string>
+    <string name="askfirst_settings_intro">Huanger는 시스템 권한 허용, 시스템 스위치 변경, 알림 삭제를 처음 할 때 먼저 물어봐요. 「앞으로 허용」을 고른 종류가 여기 표시되고 이 휴대폰에만 저장돼요(클라우드 동기화를 켜면 종단간 암호화로 동기화돼요). 취소하면 다음에 다시 물어봐요.</string>
+    <string name="askfirst_settings_empty">아직 없어요. 매번 먼저 물어봐요.</string>
+    <string name="askfirst_settings_revoke">취소</string>
+    <string name="askfirst_settings_revoke_all">모두 취소</string>
+    <string name="askfirst_settings_since">%1$s부터 묻지 않음</string>
+    <!-- 进入结算(ADR 0032):只进确认订单 / 付款页,付款仍由用户本人完成 -->
+    <string name="askfirst_cat_checkout">결제 페이지로 이동(결제는 직접)</string>
+    <!-- 付款先问(0.6.18.1 XIAN-438):提交订单、确认付款、免密 / 先用后付 -->
+    <string name="askfirst_title_payment">%1$s에서 「%2$s」 할까요?</string>
+    <string name="askfirst_detail_payment">누르면 바로 결제될 수 있어요(비밀번호 없는 결제, 후불 결제). 매번 허락해 주셔야 Huanger가 눌러요.</string>
+    <string name="askfirst_detail_payment_reorder">지난 주문 재구매인데 이번 옵션이 지난번과 다르거나 지난 옵션을 읽지 못했어요. 확인 후 허락해 주세요:</string>
+    <!-- 发验证码先问(0.7.0.1 g2-B1):登录页上的号码不是用户这次给的 -->
+    <string name="askfirst_title_send_code">%1$s에서 「%2$s」 할까요?</string>
+    <string name="askfirst_detail_send_code">이 로그인 화면의 번호는 이번에 Huanger에게 알려 준 번호가 아니에요. 누르면 이 번호로 인증 문자가 발송되고 되돌릴 수 없어요. 본인 번호이고 Huanger가 로그인하길 원할 때만 허락해 주세요.</string>
+    <string name="askfirst_title_login">%1$s에서 「%2$s」 할까요?</string>
+    <string name="askfirst_detail_login">이 단계는 %1$s 계정에 로그인하거나 이용약관과 개인정보 처리방침에 대신 동의해요(원탭·본인 번호 로그인은 이 휴대폰 번호를 그대로 써요). 허락하기 전에는 Huanger가 누르지 않아요. 허락하면 이번 작업에서 이 앱의 로그인을 끝까지 진행할 수 있어요.</string>
+    <string name="askfirst_title_data_grant">%1$s의 권한 동의 창에서 「%2$s」을(를) 누를까요?</string>
+    <string name="askfirst_detail_data_grant">이 단계는 %1$s이(가) 내 데이터(주문, 전화번호, 위치 등)를 다른 서비스에 넘기거나 푸시 알림을 켜는 데 대신 동의해요. 허락하기 전에는 Huanger가 누르지 않고, 매번 물어봐요.</string>
+    <string name="askfirst_detail_payment_repeat">이번에 이미 한 번 결제했어요(%1$s). 한 번 더 결제할까요?</string>
+    <string name="askfirst_detail_payment_repeat_unknown">이번에 이미 한 번 결제했어요. 한 번 더 결제할까요?</string>
+</resources>

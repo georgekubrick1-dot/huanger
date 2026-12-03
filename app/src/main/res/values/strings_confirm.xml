@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="confirm_note">Anything that spends money needs your OK every time.</string>
+    <string name="confirm_note_cancel">Cancelling costs nothing, but it can\'t be undone, so I\'m checking with you this once.</string>
+    <string name="confirm_note_delete">Deleting can\'t be undone, so I\'m checking with you this once.</string>
+    <string name="confirm_pay">Pay</string>
+    <string name="confirm_delete">Delete</string>
+    <string name="confirm_order">Place order</string>
+    <string name="confirm_ride">Call a ride</string>
+    <string name="confirm_cancel_order">Cancel order</string>
+    <string name="confirm_submit">Submit</string>
+    <string name="confirm_other">Other action</string>
+    <string name="confirm_title">Needs your OK: %1$s</string>
+    <string name="confirm_in_app">In %1$s</string>
+    <string name="confirm_target">To: %1$s</string>
+    <string name="confirm_content">Content: %1$s</string>
+    <string name="confirm_price_change">Earlier at %1$s it was %2$s, now %3$s (%4$s)</string>
+</resources>

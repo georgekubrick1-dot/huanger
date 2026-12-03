@@ -1,0 +1,186 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Share offer under the result card -->
+    <string name="rb_offer_title">Done! Share it as a route guide?</string>
+    <string name="rb_offer_no_points">Earns Pathfinder points and helps others finish faster</string>
+    <string name="rb_offer_go">Share</string>
+    <string name="rb_offer_no">No thanks</string>
+    <string name="rb_offer_shared_plain">Shared as a route guide</string>
+    <string name="rb_offer_withdraw">Withdraw</string>
+    <string name="rb_offer_withdrawn">Route guide withdrawn</string>
+    <string name="rb_offer_reshare">Share again</string>
+    <string name="rb_offer_one_step">Huanger can do this in one step, no route guide needed</string>
+
+    <!-- Preview -->
+    <string name="rb_preview_title">What gets shared</string>
+    <string name="rb_preview_task">Task</string>
+    <string name="rb_preview_steps">Steps (%1$d)</string>
+    <string name="rb_preview_slot_note">___ marks what you typed or personal info; it is covered before upload</string>
+    <string name="rb_preview_not_shared_title">Never shared</string>
+    <string name="rb_preview_not_shared">Screenshots, recordings and your chats with Huanger. Numbers like phone and ID are covered on your phone; other personal info on the screens is removed by Xianhuang\'s server before anyone else sees it</string>
+    <string name="rb_preview_publishable">Confirmed done: it can go live right after you share</string>
+    <string name="rb_preview_unpublishable">Short or not confirmed done: it goes live once someone else gets through too</string>
+    <string name="rb_preview_growth">Sharing a finished task earns Pathfinder points; sharing a stuck one earns Road fixer points</string>
+    <string name="rb_preview_share">Share routebook</string>
+    <string name="rb_preview_skip">Don\'t share</string>
+    <string name="rb_share_question">Share this routebook?</string>
+    <string name="rb_preview_loading">Preparing the route…</string>
+    <string name="rb_rejected_title">Can\'t share this one</string>
+    <string name="rb_route_missing">This route is no longer on this phone</string>
+
+    <!-- Result -->
+    <string name="rb_done_plain">Shared. Thank you!</string>
+    <string name="rb_failed">Not shared: %1$s</string>
+    <string name="rb_failed_generic">Network trouble, please try again later</string>
+    <string name="rb_sign_in_title">Sign in to share</string>
+    <string name="rb_sign_in_note">Route guides and your Pathfinder and Road fixer medals are kept on your Xianhuang account.</string>
+    <string name="rb_sign_in">Sign in</string>
+
+    <!-- My route guides -->
+    <string name="rb_mine_entry_sub">Guides you shared and used, and your medals</string>
+    <string name="rb_loading">Loading…</string>
+    <string name="rb_error">Couldn\'t load: %1$s</string>
+    <string name="rb_item_detail">%1$s · %2$d steps · used %3$d times</string>
+    <string name="rb_pioneer_tag">Pathfinder</string>
+    <string name="rb_withdraw_one_title">Withdraw this route guide?</string>
+    <string name="rb_withdraw_one_text">It will no longer be used as a reference for others.</string>
+    <string name="rb_withdraw_all">Withdraw all</string>
+    <string name="rb_withdraw_all_title">Withdraw all?</string>
+    <string name="rb_withdraw_failed">Withdrawal failed. Please retry. Sharing consent and switch states are unchanged.</string>
+    <string name="rb_withdraw_all_text">Only withdraw all cloud route guides shared by this account. Local guides, chats, screenshots and run history are kept. Sharing consent, route sharing and automatic sharing switches remain unchanged.</string>
+    <string name="rb_withdraw_all_confirm">Withdraw all</string>
+    <string name="rb_withdrawn_n">Withdrew %1$d</string>
+    <string name="rb_task_hidden">Task name removed after withdrawal</string>
+    <string name="rb_not_signed_in">Sign in to your Xianhuang account to see this</string>
+
+    <!-- Plaza -->
+    <string name="rb_plaza_title">Route guide plaza</string>
+    <string name="rb_plaza_hot">Popular</string>
+    <string name="rb_plaza_new">Newest</string>
+    <string name="rb_plaza_search">Search routebooks</string>
+    <string name="rb_plaza_all_apps">All apps</string>
+    <string name="rb_plaza_steps">%1$d steps</string>
+    <string name="rb_plaza_contributors">%1$d contributors</string>
+    <string name="rb_plaza_success">%1$s success</string>
+    <string name="rb_plaza_uses">used %1$d times</string>
+    <string name="rb_plaza_pioneer">Pathfinder %1$s</string>
+    <string name="rb_plaza_empty">No route guides here yet</string>
+    <string name="rb_plaza_more">Load more</string>
+    <string name="rb_plaza_login">Sign in to see the plaza</string>
+    <string name="rb_detail_steps">Steps</string>
+    <string name="rb_detail_no_steps">This route guide has no public steps</string>
+    <string name="rb_detail_note">The plaza only shows summaries. Huanger uses guides as a reference and never replays them blindly.</string>
+
+    <!-- Settings -->
+    <string name="rb_settings_title">Route guide sharing</string>
+    <string name="rb_settings_on">On: tasks can be shared as route guides and earn Pathfinder or Road fixer points</string>
+    <string name="rb_settings_off">Off: you won\'t be asked under results</string>
+    <string name="rb_settings_note">A route guide only records which button was tapped on which screen. No words, screenshots or chats. Route guide sharing is on by default; turn it off and route guides are no longer created, uploaded or auto-shared. Turning off referencing others’ guides only stops referencing. Withdraw shared guides in My route guides.</string>
+    <string name="rb_settings_off_title">Turn off route guide sharing?</string>
+    <string name="rb_settings_off_text">Route guides will no longer be created or uploaded, and you won\'t be asked. Guides you already shared stay until you withdraw them in My route guides.</string>
+    <string name="rb_settings_off_confirm">Turn off</string>
+
+    <!-- 0.6.2 rework -->
+    <string name="rb_done_auto_prefix">Auto-published</string>
+    <string name="rb_role_pioneer">Pathfinder</string>
+    <string name="rb_level_default_name">Pathfinder</string>
+    <string name="rb_level_title">%1$s L%2$d</string>
+    <string name="rb_level_points_next">%1$s / %2$s points to the next level</string>
+    <string name="rb_level_points">%1$s points</string>
+    <string name="rb_level_up_title">Medal level up</string>
+    <string name="rb_level_up">Congrats, you are now %1$s</string>
+    <string name="rb_offer_auto_shared">Auto-published as a route guide</string>
+    <string name="rb_auto_share">Auto-publish route guides from now on</string>
+    <string name="rb_auto_share_note">Finished tasks that can be shared are shared without asking. Turn it off in Settings.</string>
+    <string name="rb_auto_share_on">On: guides are published without asking</string>
+    <string name="rb_auto_share_already">Auto-publish is on, so guides are published without asking. Turn it off in Settings › Route guide sharing.</string>
+    <string name="rb_reference_title">Use other users\' route guides</string>
+    <string name="rb_reference_on">On: Huanger may look at route guides, yours and other users\'</string>
+    <string name="rb_reference_off">Off: no route guides are used</string>
+    <string name="rb_pending_note">Tasks done in the last 7 days that haven\'t been shared. Tap one to preview it; nothing is sent until you confirm.</string>
+    <string name="rb_done_new_book_growth">Shared: Pathfinder points counted</string>
+    <string name="rb_done_new_path_growth">Shared: you added a new route, Pathfinder points counted</string>
+    <string name="rb_done_same_path">Same as an existing route: you verified it once</string>
+    <string name="rb_role_contributor">Contributor</string>
+    <string name="rb_detail_paths">Routes (%1$d)</string>
+    <string name="rb_path_steps">%1$d-step route</string>
+    <string name="rb_late_too_short">Too few taps and inputs in the app to make a routebook (needs at least 3, not counting opening the app or looking back at the end)</string>
+    <string name="rb_late_unrecordable">This run used something that can\'t be replayed (handover, payment confirmation, web or sandbox tools, or typed text not in your request), so it can\'t be shared</string>
+    <string name="rb_setting_confirm_on">Huanger is following someone else\'s routebook and is about to turn ON the system setting “%1$s”. This really changes your phone\'s settings. Go ahead?</string>
+    <string name="rb_setting_confirm_off">Huanger is following someone else\'s routebook and is about to turn OFF the system setting “%1$s”. This really changes your phone\'s settings. Go ahead?</string>
+    <string name="rb_setting_confirm_yes">Switch it</string>
+    <string name="rb_setting_confirm_no">Leave it</string>
+    <string name="rb_preview_blind_note">This app has no readable buttons, so the route only records where to tap. Others may tap the wrong spot when following it.</string>
+    <string name="rb_detail_sec_paths">Paths</string>
+    <string name="rb_detail_sec_steps">Steps</string>
+    <string name="rb_detail_sec_builders">Builders</string>
+    <string name="rb_detail_sec_mine">My contribution</string>
+    <string name="rb_detail_status_tag">ROUTEBOOK · PUBLISHED</string>
+    <string name="rb_detail_kpi_paths">Paths</string>
+    <string name="rb_detail_kpi_steps">Fewest steps</string>
+    <string name="rb_detail_kpi_uses">Uses</string>
+    <string name="rb_detail_kpi_likes">Likes</string>
+    <string name="rb_detail_like">Like</string>
+    <string name="rb_detail_unlike">Unlike</string>
+    <string name="rb_detail_fixed_badge">Fixed</string>
+    <string name="rb_detail_fixed_by">Fixed by %1$s</string>
+    <string name="rb_detail_split_title">Contribution share</string>
+    <string name="rb_detail_others">%1$d other Huanger users</string>
+    <string name="rb_detail_others_hint">Verified the same path</string>
+    <string name="rb_detail_line_pioneer">Opened the first path</string>
+    <string name="rb_detail_line_fixer">Fixed step %1$s</string>
+    <string name="rb_detail_line_fixer_path">Opened a new path</string>
+    <string name="rb_detail_line_verifier">Verified an existing path</string>
+    <string name="rb_role_fixer">Fixer</string>
+    <string name="rb_role_verifier">Verifier</string>
+    <string name="rb_detail_me_short">Me</string>
+    <string name="rb_detail_mine_line">You: %1$s · %2$d shares</string>
+    <string name="rb_detail_mine_hint">Fix a step or find a shorter path to earn more</string>
+    <string name="rb_detail_mine_hint_verifier">Fix a step or find a shorter path to become a fixer</string>
+    <string name="rb_detail_note_builders">Nicknames are masked. Percentages show each builder’s contribution share in this routebook; likes are for display only.</string>
+    <string name="rb_plaza_likes">Most liked</string>
+    <string name="rb_tab_mine">My route guides</string>
+    <string name="rb_tab_plaza">Route guide plaza</string>
+    <string name="rb_valid">Valid guides</string>
+    <string name="rb_filter_all">All</string>
+    <string name="rb_filter_pending">To share</string>
+    <string name="rb_filter_shared">Shared</string>
+    <string name="rb_mine_empty">Nothing here yet</string>
+    <string name="rb_sharing_sub">Auto-publish, use others\' guides, withdraw all</string>
+    <string name="rb_auto_share_off">Off: you\'ll be asked under each finished task; tap to turn it on</string>
+    <string name="rb_reason_goal">Huanger hasn’t finished it yet</string>
+    <string name="rb_reason_steps">Too few route actions (%1$d/%2$d, counting taps and typing only)</string>
+    <string name="rb_reason_sep">", "</string>
+    <string name="rb_shared_updated">Updated · %1$s</string>
+    <string name="rb_mine_detail_close">Close</string>
+    <string name="rb_mine_detail_plaza">View in plaza</string>
+    <string name="rb_mine_detail_withdraw">Withdraw this routebook</string>
+    <string name="rb_detail_device">Recorded on %1$s</string>
+    <string name="rb_filter_status">Status</string>
+    <string name="rb_auto_share_banner">Turn on auto-publish route guides</string>
+    <string name="rb_auto_share_banner_note">Guides from your tasks are published automatically. Required for the contest.</string>
+    <string name="rb_auto_share_enable">Turn on</string>
+    <string name="rb_auto_share_confirm_title">Turn on auto-publish route guides?</string>
+    <string name="rb_auto_share_confirm_text">Guides from your tasks will be published to the plaza after the privacy check, with personal details shown as ___. You can turn this off in Settings › Guide sharing.</string>
+    <string name="rb_auto_share_failed">Couldn\'t change auto-publish. Try again later</string>
+    <string name="rb_auto_share_void_title">Turning off voids this contest entry</string>
+    <string name="rb_auto_share_void_text">Turning off auto-publish voids your entry and points for this contest, and you can\'t enter this contest again. Turn it off?</string>
+    <string name="rb_auto_share_void_confirm">Void this entry and turn off</string>
+    <string name="rb_offer_auto_status">Auto-publish is on · This routebook: %1$s</string>
+    <string name="rb_offer_status_pending">Pending</string>
+    <string name="rb_offer_status_shared">Shared</string>
+    <string name="rb_offer_auto_ask">Turn on to publish route guides automatically</string>
+    <string name="rb_done_logged">Recorded</string>
+    <string name="rb_done_pending">Saved to My route guides. Share it there when you\'re ready</string>
+    <string name="rb_status_pending">To share</string>
+    <string name="rb_status_shared">Shared</string>
+    <string name="rb_offer_logged">Recorded</string>
+    <string name="rb_offer_shared_pending">Saved to My route guides · To share</string>
+    <string name="rb_shared_mine">Shared</string>
+    <string name="rb_already_shared">This one is already shared</string>
+    <string name="rb_mine_pending_note">Not shared yet. Once shared, others can use it in the plaza; personal info is removed first</string>
+    <string name="rb_mine_detail_share">Share</string>
+    <!-- 0.7.1.2 法务 v4:路书随协议同意,默认开 -->
+    <string name="rb_rules_full">How route guides are handled</string>
+    <string name="rb_share_off">Route guide sharing is off. Turn it on in Settings › General › Route guide sharing to share.</string>
+</resources>
