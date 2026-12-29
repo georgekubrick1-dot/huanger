@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- 包名迁移(ai.xianhuang.agent → xianhuang.mobile) -->
+    <string name="migrate_update_title">Перейти на новый Xianhuang</string>
+    <string name="migrate_install_hint">У Xianhuang новое имя пакета. Новая версия устанавливается как отдельное приложение; после установки откройте её и войдите. Чаты, сохранённые на этом телефоне, не переносятся.</string>
+    <string name="migrate_ready_title">Новый Xianhuang установлен</string>
+    <string name="migrate_ready_body">Откройте новый Xianhuang и войдите в тот же аккаунт. Старая версия больше не обновляется; удалите её, чтобы две копии не конкурировали за спецвозможности и уведомления. Чаты, сохранённые на этом телефоне, не переносятся.</string>
+    <string name="migrate_open_new">Открыть новую версию</string>
+    <string name="migrate_uninstall_old">Удалить старую версию</string>
+    <string name="migrate_offer_title">Доступен новый Xianhuang</string>
+    <string name="migrate_offer_body">У нового Xianhuang другое имя пакета, поэтому он один раз устанавливается как отдельное приложение. Скачать сейчас?</string>
+    <string name="migrate_offer_go">Скачать</string>
+    <string name="legacy_left_title">Удалить старый Xianhuang</string>
+    <string name="legacy_left_body">Старый Xianhuang всё ещё установлен и больше не обновляется. Удалите его, чтобы две копии не конкурировали за спецвозможности и уведомления. Его чаты не переносятся.</string>
+</resources>

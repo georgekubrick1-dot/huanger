@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- 路书授权升到 lushu-v5(0.7.3.9:不设步数门槛,一步办成的也算路书、自动发到广场)后的重新同意弹窗;口语、只说要点,细节放到「了解更多」打开的隐私政策第六部分。上一轮是 0.7.3.7 的 lushu-v4(办成即上传) -->
+    <string name="rb_reconsent_title">루트 가이드 공유가 바뀌어요</string>
+    <string name="rb_reconsent_text">앞으로는 앱에서 한 번이라도 누르거나 입력해서 완료한 일은 루트 가이드로 광장에 자동으로 올라가요. 저장하기 전에 개인 정보를 지우고, 스크린샷과 다른 대화는 담지 않아요. 공유한 루트 가이드는 저희가 확인한 뒤 Huanger가 여러 앱을 더 잘 쓰도록 하는 데에도 써요.\n공유하고 싶지 않으면 설정 › 자주 사용 › 루트 가이드 공유에서 언제든 끌 수 있어요. ‘나중에’를 누르면 짧은 루트 가이드는 자동으로 올리지 않고, 끝난 뒤에 물어볼게요.</string>
+    <string name="rb_reconsent_more">자세히 보기</string>
+    <string name="rb_reconsent_agree">동의</string>
+    <string name="rb_reconsent_later">나중에</string>
+</resources>

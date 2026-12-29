@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- 0.7.1 安全设置呈现:应用访问三档、解除限制、确认卡超时按取消 -->
+    <string name="askfirst_title_app_step">هل يمكن لـ Huanger العمل داخل %1$s خلال هذه المهمة؟</string>
+    <string name="askfirst_detail_app_step">ضبطت %1$s على «السؤال مرة لكل مهمة» في مركز الأمان › أذونات التطبيقات › الوصول إلى التطبيقات. إذا وافقت، يستطيع Huanger النقر والكتابة فيه حتى نهاية هذه المهمة دون السؤال مجددًا. ما كان يُسأل عنه مسبقًا من قبل، مثل الدفع، يبقى يُسأل عنه على حدة. سيُسأل من جديد في المهمة التالية.</string>
+    <string name="askfirst_app_agree">موافق، في هذه المهمة</string>
+    <string name="askfirst_app_decline">غير موافق، ليس في هذه المهمة</string>
+    <string name="askfirst_app_note">يسري على هذه المهمة فقط. يمكنك تغيير القاعدة من مركز الأمان › أذونات التطبيقات › الوصول إلى التطبيقات.</string>
+    <string name="appaccess_tier_off">منع الوصول</string>
+    <string name="appaccess_tier_step">السؤال مرة لكل مهمة</string>
+    <string name="appaccess_tier_normal">السماح بالوصول</string>
+    <string name="appaccess_tier_suggested">مقترح: %1$s</string>
+    <string name="appaccess_tier_title">قاعدة %1$s</string>
+    <string name="appaccess_apply_advice">تطبيق الاقتراحات</string>
+    <string name="appaccess_apply_advice_body">تصبح تطبيقات الدفع والبنوك والوساطة «منع الوصول» ويصبح تطبيق الدردشة «السؤال مرة لكل مهمة». ما ضبطته أشد يبقى كما هو. لا يتغير شيء حتى تنقر تطبيق.</string>
+    <string name="appaccess_apply">تطبيق</string>
+    <string name="appaccess_loosen_title">تخفيف هذه القاعدة؟</string>
+    <string name="appaccess_loosen_body">%1$s: %2$s ← %3$s. سيقل التحقق في هذا التطبيق، وما يُرسَل أو يُقدَّم فيه لا يمكن التراجع عنه.</string>
+    <string name="appaccess_loosen_confirm">التخفيف على أي حال</string>
+    <string name="unlock_risk_title">قبل الرفع: %1$s</string>
+    <string name="unlock_risk_body">سيتولى Huanger هذه الخطوات بنفسه ولن يتوقف لسؤالك.\n• قد تحتوي صفحة أو محادثة أو ملف على تعليمات مكتوبة لخداع الذكاء الاصطناعي.\n• خطوة خاطئة هنا قد تمس حساباتك أو أموالك أو بياناتك أو الهاتف نفسه.\n• شغّله للمهمة الحالية ثم أوقفه.\n• تأكيد الدفع يبقى دائمًا بيدك.</string>
+    <string name="unlock_hold">اضغط مطولًا للتشغيل</string>
+    <string name="unlock_hold_hint">واصل الضغط نحو 1.5 ثانية</string>
+    <string name="card_expiry_title">البطاقات بلا رد تُحسب إلغاء</string>
+    <string name="card_expiry_sub_off">مغلق: ينتظر Huanger اختيارك (حتى 10 دقائق)</string>
+    <string name="card_expiry_sub_on">دون اختيار خلال %1$d ثانية تُلغى تلك الخطوة</string>
+</resources>

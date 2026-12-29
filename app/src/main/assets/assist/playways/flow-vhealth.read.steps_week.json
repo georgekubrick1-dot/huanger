@@ -1,0 +1,66 @@
+{
+  "id": "flow-vhealth.read.steps_week",
+  "template": "vivo 健康上看看我这周一共走了多少步，哪天走得最多",
+  "packageName": "com.vivo.health",
+  "steps": [
+    {
+      "action": "launch",
+      "target": null,
+      "text": null,
+      "page": [],
+      "vars": {},
+      "note": null,
+      "name": null,
+      "resourceId": null,
+      "role": null,
+      "index": null,
+      "near": null,
+      "bounds": null,
+      "searchBox": false
+    },
+    {
+      "action": "tap",
+      "target": "步数",
+      "text": null,
+      "page": [
+        "周"
+      ],
+      "vars": {},
+      "note": null,
+      "name": null,
+      "resourceId": null,
+      "role": "ViewGroup",
+      "index": 0,
+      "near": null,
+      "bounds": [
+        101,
+        136,
+        393,
+        175
+      ],
+      "searchBox": false
+    },
+    {
+      "action": "tap",
+      "target": "周",
+      "text": null,
+      "page": [],
+      "vars": {},
+      "note": null,
+      "name": "周",
+      "resourceId": null,
+      "role": "TextView",
+      "index": null,
+      "near": null,
+      "bounds": [
+        395,
+        148,
+        431,
+        167
+      ],
+      "searchBox": false
+    }
+  ],
+  "followable": false,
+  "cardId": "vhealth.read.steps_week"
+}

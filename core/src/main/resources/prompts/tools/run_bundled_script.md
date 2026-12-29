@@ -1,0 +1,1 @@
+Run a script bundled with a skill/knowledge. knowledge_read and skill_read list such scripts with scriptSource: pass that as source and the script's path as script. The file extension picks the interpreter (.py python3, .mjs/.js node, .sh sh). Each item of args reaches the script unchanged; there is no shell in between.

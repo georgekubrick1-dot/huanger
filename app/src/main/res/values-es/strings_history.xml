@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="chat_read_aloud_on">Lectura en voz alta: activada</string>
+    <string name="chat_read_aloud_off">Lectura en voz alta: desactivada</string>
+    <string name="chat_history">Historial</string>
+    <string name="history_title">Historial</string>
+    <string name="history_new_topic">Nuevo chat</string>
+    <string name="history_new_topic_hint">Empieza de cero: no incluye el historial de este chat; la memoria, las habilidades y las herramientas siguen disponibles.</string>
+    <string name="history_empty">Aún no hay temas</string>
+    <string name="history_topics_count">%1$d temas</string>
+    <string name="history_delete_topic">Eliminar este tema</string>
+    <string name="history_delete_topic_title">¿Eliminar este tema?</string>
+    <string name="history_delete_topic_body">Los mensajes de «%1$s» se eliminarán de este teléfono. El resto del chat se conserva.</string>
+    <string name="history_select">Seleccionar</string>
+    <string name="history_select_all">Seleccionar todo</string>
+    <string name="history_select_none">Quitar selección</string>
+    <string name="history_selected">%1$d seleccionados</string>
+    <string name="history_delete_selected">Eliminar (%1$d)</string>
+    <string name="history_select_running">Tarea en curso. Detenla primero</string>
+    <string name="history_search_hint">Buscar chats</string>
+    <string name="history_search_results">Resultados de la búsqueda</string>
+    <string name="history_search_empty">Ningún chat coincide con «%1$s»</string>
+    <string name="history_search_empty_hint">Solo busca en los títulos y en los mensajes que se ven en los chats</string>
+    <string name="history_searching">Buscando…</string>
+    <string name="history_search_clear">Borrar búsqueda</string>
+    <string name="history_search_truncated">Se muestran los primeros %1$d resultados</string>
+</resources>

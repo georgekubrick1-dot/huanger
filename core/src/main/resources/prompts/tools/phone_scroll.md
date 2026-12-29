@@ -1,0 +1,1 @@
+Scroll Android app (down/up/left/right; moves finger opposite; amount 1-20 or x/y). Stop on atEnd. For 「哪些有 X」 read only the items whose state matches. When the page states a count, a list matching it is complete: skip scrolling to end, recount item by item or reread the list; stop once ready.

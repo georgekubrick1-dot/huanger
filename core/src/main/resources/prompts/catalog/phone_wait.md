@@ -1,0 +1,1 @@
+Wait text/activity/idle.

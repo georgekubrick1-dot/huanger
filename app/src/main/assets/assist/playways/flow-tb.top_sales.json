@@ -1,0 +1,24 @@
+{
+  "id": "flow-tb.top_sales",
+  "template": "想买{query}，淘宝上卖得最多的三个各多少钱",
+  "packageName": "com.taobao.taobao",
+  "steps": [
+    {
+      "action": "launch",
+      "target": null,
+      "text": null,
+      "page": [],
+      "vars": {},
+      "note": "fastest: phone_open_link taobao://s.taobao.com/search?q={keyword} (package com.taobao.taobao, fill {keyword} with this request's query); it lands on the results directly. After the link: tap 「销量,未选中」 → 搜索结果; then read: check 「销量,已选中」. The grid is the app's sales ranking: first three cards in order (row 1 left, row 1 right, row 2 left), skip 广告. Never re-rank by 付款/收货 numbers, never merge same-brand cards. Each: title, ¥ price, shop (card's shop line; if missing open that item once).",
+      "name": null,
+      "resourceId": null,
+      "role": null,
+      "index": null,
+      "near": null,
+      "bounds": null,
+      "searchBox": false
+    }
+  ],
+  "followable": false,
+  "cardId": "tb.top_sales"
+}

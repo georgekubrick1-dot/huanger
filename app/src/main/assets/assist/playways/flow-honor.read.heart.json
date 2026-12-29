@@ -1,0 +1,88 @@
+{
+  "id": "flow-honor.read.heart",
+  "template": "荣耀运动健康里我最近一次测的心率是多少",
+  "packageName": "com.hihonor.health",
+  "steps": [
+    {
+      "action": "launch",
+      "target": null,
+      "text": null,
+      "page": [],
+      "vars": {},
+      "note": null,
+      "name": null,
+      "resourceId": null,
+      "role": null,
+      "index": null,
+      "near": null,
+      "bounds": null,
+      "searchBox": false
+    },
+    {
+      "action": "tap",
+      "target": "我的",
+      "text": null,
+      "page": [
+        "所有数据"
+      ],
+      "vars": {},
+      "note": null,
+      "name": "我的",
+      "resourceId": null,
+      "role": "LinearLayout",
+      "index": null,
+      "near": null,
+      "bounds": [
+        750,
+        921,
+        999,
+        999
+      ],
+      "searchBox": false
+    },
+    {
+      "action": "tap",
+      "target": "所有数据",
+      "text": null,
+      "page": [
+        "心脏健康"
+      ],
+      "vars": {},
+      "note": null,
+      "name": "所有数据",
+      "resourceId": null,
+      "role": "ViewGroup",
+      "index": null,
+      "near": null,
+      "bounds": [
+        32,
+        948,
+        967,
+        999
+      ],
+      "searchBox": false
+    },
+    {
+      "action": "tap",
+      "target": "心脏健康",
+      "text": null,
+      "page": [],
+      "vars": {},
+      "note": "then read: the day view shows the latest heart rate and its time (timeTV); if it says 「无数据」, check 周 and 月 once; if still 「无数据」 / 「--」, answer now that there is no heart-rate record",
+      "name": "心脏健康",
+      "resourceId": null,
+      "role": "ViewGroup",
+      "index": null,
+      "near": null,
+      "bounds": [
+        32,
+        127,
+        967,
+        190
+      ],
+      "searchBox": false
+    }
+  ],
+  "followable": false,
+  "cardId": "honor.read.heart"
+}

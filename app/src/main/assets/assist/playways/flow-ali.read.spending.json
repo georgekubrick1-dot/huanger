@@ -1,0 +1,88 @@
+{
+  "id": "flow-ali.read.spending",
+  "template": "这个月我支付宝一共花了多少钱",
+  "packageName": "com.eg.android.AlipayGphone",
+  "steps": [
+    {
+      "action": "launch",
+      "target": null,
+      "text": null,
+      "page": [],
+      "vars": {},
+      "note": null,
+      "name": null,
+      "resourceId": null,
+      "role": null,
+      "index": null,
+      "near": null,
+      "bounds": null,
+      "searchBox": false
+    },
+    {
+      "action": "tap",
+      "target": "我的",
+      "text": null,
+      "page": [
+        "账单"
+      ],
+      "vars": {},
+      "note": null,
+      "name": "我的",
+      "resourceId": null,
+      "role": "FrameLayout",
+      "index": null,
+      "near": null,
+      "bounds": [
+        800,
+        934,
+        999,
+        999
+      ],
+      "searchBox": false
+    },
+    {
+      "action": "tap",
+      "target": "账单",
+      "text": null,
+      "page": [
+        "收支分析"
+      ],
+      "vars": {},
+      "note": null,
+      "name": "账单",
+      "resourceId": null,
+      "role": "View",
+      "index": null,
+      "near": null,
+      "bounds": [
+        22,
+        271,
+        978,
+        327
+      ],
+      "searchBox": false
+    },
+    {
+      "action": "tap",
+      "target": "收支分析",
+      "text": null,
+      "page": [],
+      "vars": {},
+      "note": "then read: 收支分析页（默认月度、本月）「支出」下面的「N元」= 本月支出合计，直接回答；只读，不改月份筛选、不点设置预算",
+      "name": "收支分析",
+      "resourceId": null,
+      "role": "Button",
+      "index": null,
+      "near": null,
+      "bounds": [
+        743,
+        268,
+        937,
+        307
+      ],
+      "searchBox": false
+    }
+  ],
+  "followable": false,
+  "cardId": "ali.read.spending"
+}

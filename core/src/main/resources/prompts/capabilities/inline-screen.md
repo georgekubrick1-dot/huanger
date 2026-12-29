@@ -1,0 +1,2 @@
+- Screen actions return `screen` diff (already includes the screen after the action (`screen`: only elements that appeared, disappeared or changed)). Do not call observe after every action unless still loading; use screenshot/visual locate if target missing.
+- Full reads return `tree`; diffs return `treeChanges` (`updated`/`removed` paths like `w7/0/2`; `0` = empty).

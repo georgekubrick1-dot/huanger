@@ -1,0 +1,24 @@
+{
+  "id": "flow-pdd.read.subsidy",
+  "template": "拼多多百亿补贴的{query}现在多少钱",
+  "packageName": "com.xunmeng.pinduoduo",
+  "steps": [
+    {
+      "action": "launch",
+      "target": null,
+      "text": null,
+      "page": [],
+      "vars": {},
+      "note": "fastest: phone_open_link pinduoduo://com.xunmeng.pinduoduo/search_result.html?search_key={keyword} (package com.xunmeng.pinduoduo, fill {keyword} with this request's query); it lands on the results directly. After the link: then read: cards with the red 百亿补贴 badge (an image: check the screenshot) are the subsidy items. Take the first such card whose title is exactly the asked model; its ¥ is the subsidy price. Capacity: from title/card (128GB/256GB); if not shown, open it once and read 已选/规格 text, never tap 免拼购买/单独购买. Answer within 8 steps; if capacity stays unknown, say so.",
+      "name": null,
+      "resourceId": null,
+      "role": null,
+      "index": null,
+      "near": null,
+      "bounds": null,
+      "searchBox": false
+    }
+  ],
+  "followable": false,
+  "cardId": "pdd.read.subsidy"
+}

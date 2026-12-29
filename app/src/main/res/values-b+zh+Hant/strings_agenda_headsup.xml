@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 0.6.17 生成安排时申请安排提醒的悬浮(横幅)通知 -->
+<resources>
+    <string name="channel_agenda">日程提醒</string>
+    <string name="notif_agenda_when">日程到點時</string>
+    <string name="agenda_headsup_title">讓日程提醒彈出來</string>
+    <string name="agenda_headsup_body">日程到點時在螢幕頂部彈出提醒，不會錯過。</string>
+    <string name="agenda_headsup_hint_permission">點「去開啟」，再允許閒晃傳送通知。</string>
+    <string name="agenda_headsup_hint_app">點「去開啟」，開啟閒晃的「允許通知」。</string>
+    <string name="agenda_headsup_hint_channel">點「去開啟」，開啟「%2$s」的「%1$s」。</string>
+    <string name="agenda_headsup_hint_brand">如果日程到點時沒在螢幕頂部彈出，點「去看看」，在閒晃的通知設定裡開啟「%1$s」；已經開著就不用管。</string>
+    <string name="agenda_headsup_go">去開啟</string>
+    <string name="agenda_headsup_later">以後再說</string>
+    <string name="headsup_switch_xiaomi">懸浮通知</string>
+    <string name="headsup_switch_huawei">橫幅通知</string>
+    <string name="headsup_switch_oppo">橫幅通知</string>
+    <string name="headsup_switch_vivo">懸浮通知</string>
+    <string name="headsup_switch_samsung">彈出式通知</string>
+    <string name="headsup_switch_other">在螢幕上彈出</string>
+    <string name="agenda_headsup_alarm_title">讓日程提醒準時到</string>
+    <string name="agenda_headsup_alarm_body">閒晃還沒有「鬧鐘和提醒」權限，日程提醒、外送追蹤到點可能晚到，甚至不提醒。</string>
+    <string name="agenda_headsup_hint_alarm">點「去開啟」，開啟「允許設定鬧鐘和提醒」。它和通知裡的「%1$s」不是同一個開關。</string>
+    <string name="agenda_headsup_brand_title">日程提醒有彈出來嗎？</string>
+    <string name="agenda_headsup_brand_body">閒晃能查到的通知設定都已開好；「%1$s」這個開關閒晃查不到。</string>
+    <string name="agenda_headsup_look">去看看</string>
+    <string name="agenda_headsup_ok">知道了</string>
+    <!-- 跳系统设置后，无障碍浮层在要点的那一行旁边写的字（只画，不点） -->
+    <string name="settings_spot_hint">點這裡</string>
+    <string name="settings_spot_scroll_down">往下滑</string>
+    <string name="settings_spot_scroll_up">往上滑</string>
+    <string name="settings_spot_find">在這一頁找「%1$s」</string>
+    <string name="settings_spot_missing">這一頁沒找到「%1$s」，可能要先在上一層開啟。返回閒晃再點一次，會帶你過去。</string>
+</resources>

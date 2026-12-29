@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="conversation_export">Ekspor</string>
+    <string name="conversation_export_title">Ekspor obrolan</string>
+    <string name="conversation_export_pdf">PDF</string>
+    <string name="conversation_export_pdf_note">Menata pesan menjadi halaman dan membuka layar cetak sistem; pilih “Simpan sebagai PDF” di sana. Hanya yang Anda dan Huanger katakan, tanpa catatan tindakan atau tangkapan layar. Tidak ada yang diunggah.</string>
+    <string name="conversation_export_zip">Catatan lengkap (ZIP)</string>
+    <string name="conversation_export_go">Ekspor</string>
+    <string name="conversation_export_you">Anda</string>
+    <string name="conversation_export_agent">Huanger</string>
+    <string name="conversation_export_at">Diekspor %1$s</string>
+    <string name="conversation_export_empty">Obrolan ini belum punya pesan untuk diekspor</string>
+</resources>

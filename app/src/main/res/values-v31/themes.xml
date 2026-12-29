@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!--
+    Android 12 起冷启动由系统画启动页:它拿桌面自适应图标,按直径 2/3 的圆形遮罩去切。
+    桌面图标前景是一整块方形白底字标,方角超出这个圆,于是启动页上白块四角被切成斜角(OPPO/vivo 等可见)。
+    这里给启动页单独一张图标:同一字标缩到圆内、自带圆角,四角全在遮罩里,任何机型都不再被切。
+    -->
+    <style name="Theme.Huanger" parent="@android:style/Theme.Material.Light.NoActionBar">
+        <item name="android:windowBackground">@color/huanger_bg</item>
+        <item name="android:windowSplashScreenBackground">@color/huanger_bg</item>
+        <item name="android:windowSplashScreenAnimatedIcon">@drawable/xh_splash_icon</item>
+    </style>
+</resources>

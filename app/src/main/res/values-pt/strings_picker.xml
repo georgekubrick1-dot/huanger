@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="picker_today">Hoje</string>
+    <string name="picker_tomorrow">Amanhã</string>
+    <string name="picker_month_day">%2$d/%1$d</string>
+    <string name="picker_year_month_day">%3$d/%2$d/%1$d</string>
+    <string name="picker_answer">%1$s (%2$s) %3$s</string>
+    <string name="picker_confirm">OK</string>
+    <string name="picker_pick_time">Escolher horário</string>
+    <string name="picker_title">Escolher horário</string>
+    <string name="picker_date">Data</string>
+    <string name="picker_hour">Hora</string>
+    <string name="picker_minute">Minuto</string>
+</resources>

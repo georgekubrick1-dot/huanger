@@ -1,0 +1,86 @@
+{
+  "id": "flow-mt.takeout.rating",
+  "template": "中午想吃{query}，美团外卖上附近哪几家评分高？给我挑三家，起送价和配送费各多少",
+  "packageName": "com.sankuai.meituan",
+  "steps": [
+    {
+      "action": "launch",
+      "target": null,
+      "text": null,
+      "page": [],
+      "vars": {},
+      "note": null,
+      "name": null,
+      "resourceId": null,
+      "role": null,
+      "index": null,
+      "near": null,
+      "bounds": null,
+      "searchBox": false
+    },
+    {
+      "action": "tap",
+      "target": "外卖",
+      "text": null,
+      "page": [],
+      "vars": {},
+      "note": null,
+      "name": "外卖",
+      "resourceId": null,
+      "role": "View",
+      "index": null,
+      "near": null,
+      "bounds": [
+        16,
+        143,
+        209,
+        235
+      ],
+      "searchBox": false
+    },
+    {
+      "action": "tap",
+      "target": "外卖搜索框",
+      "text": null,
+      "page": [
+        "黄焖鸡米饭"
+      ],
+      "vars": {},
+      "note": null,
+      "name": null,
+      "resourceId": "f6c",
+      "role": "LinearLayout",
+      "index": null,
+      "near": null,
+      "bounds": [
+        33,
+        137,
+        965,
+        178
+      ],
+      "searchBox": false
+    },
+    {
+      "action": "type",
+      "target": "黄焖鸡米饭",
+      "text": "{query}",
+      "page": [],
+      "vars": {},
+      "note": "then read: the sort menu has no rating option — keep 综合. Rows show 起送 ¥N, 配送约 ¥N/免配送费, N.N 分. Read the first 2 screens (scroll once), list shops that sell the dish, pick the 3 highest 分 (ties: earlier first), answer. No more scrolling, no shop pages.",
+      "name": "黄焖鸡米饭",
+      "resourceId": "search_edit_text",
+      "role": "EditText",
+      "index": null,
+      "near": null,
+      "bounds": [
+        144,
+        48,
+        738,
+        82
+      ],
+      "searchBox": false
+    }
+  ],
+  "followable": false,
+  "cardId": "mt.takeout.rating"
+}

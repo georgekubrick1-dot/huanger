@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- 注销最终确认里的权益作废提醒(0.6.17,后端 ADR 0054);拼法见 AccountDeleteCopy -->
+    <string name="account_delete_final_title">Excluir a conta?</string>
+    <string name="account_delete_checking">Verificando sua assinatura e seus pontos…</string>
+    <string name="account_delete_generic">Após a exclusão, sua assinatura, todos os seus pontos e o presente de boas-vindas serão anulados e não poderão ser recuperados. Pedidos pagos não serão reembolsados.</string>
+    <string name="account_delete_item_member">sua %1$s (restam %2$d dias)</string>
+    <string name="account_delete_member_fallback">assinatura</string>
+    <string name="account_delete_item_points">todos os seus %1$s pontos</string>
+    <string name="account_delete_item_gift">o presente de boas-vindas</string>
+    <string name="account_delete_separator">", "</string>
+    <string name="account_delete_forfeit_one">Após a exclusão, %1$s será anulado e não poderá ser recuperado.</string>
+    <string name="account_delete_forfeit_many">Após a exclusão, %1$s serão anulados e não poderão ser recuperados.</string>
+    <string name="account_delete_purchased">Inclui %1$s pontos comprados.</string>
+    <string name="account_delete_no_refund">Pedidos pagos não serão reembolsados.</string>
+    <string name="account_delete_nothing">Você não tem assinatura nem pontos agora, então nada será anulado.</string>
+    <string name="account_delete_rejoin">Se você se cadastrar de novo com o mesmo número, não receberá o presente de boas-vindas outra vez.</string>
+    <string name="account_delete_final_tail">Sua conta e seus dados na nuvem serão excluídos permanentemente em 7 dias.</string>
+    <string name="account_delete_confirm_forfeit">Abrir mão e excluir</string>
+    <string name="account_delete_confirm">Excluir conta</string>
+</resources>

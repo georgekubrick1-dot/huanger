@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 对话页附件:相机拍的照片、点开已发附件时复制出来的那一份(缓存目录下),系统分享进来复制成草稿的私有副本;工作区本身不开放 -->
+<paths>
+    <cache-path name="camera" path="attach/camera/" />
+    <cache-path name="viewing" path="attach/viewing/" />
+    <files-path name="drafts" path="chat_drafts/files/" />
+</paths>

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="location_ask_title">位置情報を使ってもいいですか?</string>
+    <string name="location_ask_places">Xianhuang は位置情報を使って、いまいる都市を選び、お店や撮影スポットまでの距離を出して近い順に並べます。許可しなくても見て回れますし、都市は自分で選べます。</string>
+    <string name="location_ask_task">Xianhuang に頼んだタスクには現在地が必要です(周辺のお店、ルート、天気など)。許可しなくても、いまいる場所を Xianhuang に伝えれば大丈夫です。</string>
+    <string name="location_ask_general">この操作では現在地を使います。許可しなくても Xianhuang は引き続き使えます。</string>
+    <string name="location_ask_continue">続ける</string>
+    <string name="location_ask_decline">使わない</string>
+</resources>

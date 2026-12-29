@@ -1,0 +1,10 @@
+# 提示词指令白名单(PromptDirectiveLintTest):键	句子(逐字)	理由	负责人 + 下线条件。F5 B11 起列满存量,只许减不许增;各批迁走自己的键后删行并改小 directive-baseline.txt。
+unconfirmed_source	answer check	存量 F5 清点 L0:标签/模板片段,不是行为规则	F5 B9:复核后保留
+language_source	answer language	存量 F5 清点 L0:标签/模板片段,不是行为规则	F5 B9:复核后保留
+raw_output_source	answer format	存量 F5 清点 L0:标签/模板片段,不是行为规则	F5 B9:复核后保留
+lushu.visual_expect	Afterwards {{signs}} should appear.	存量 F5 清点 L0:标签/模板片段,不是行为规则	F5 B9:复核后保留
+lushu.step_unidentified	do not tap based on this missing description.	存量 F5 清点 L0:标签/模板片段,不是行为规则	F5 B9:复核后保留
+lushu.step_back	Go back	存量 F5 清点 L0:标签/模板片段,不是行为规则	F5 B9:复核后保留
+whereabouts.location_unknown	Do not request the permission for this;	存量 F5 清点 L0:标签/模板片段,不是行为规则	F5 B9:复核后保留
+whereabouts.agenda	- By the agenda the user should be in {{city}} now.	存量 F5 清点 L0:标签/模板片段,不是行为规则	F5 B9:复核后保留
+lushu_card_ask_ambiguous	- {{label}} [{{key}}, {{type}}] (only if unclear){{options}}	存量 F5 清点 L0:标签/模板片段,不是行为规则	F5 B9:复核后保留

@@ -1,0 +1,1 @@
+Read screen text/rows.

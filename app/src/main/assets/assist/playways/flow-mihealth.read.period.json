@@ -1,0 +1,101 @@
+{
+  "id": "flow-mihealth.read.period",
+  "template": "小米运动健康上我的经期周期一般多少天，下次大概哪天来",
+  "packageName": "com.mi.health",
+  "steps": [
+    {
+      "action": "launch",
+      "target": null,
+      "text": null,
+      "page": [],
+      "vars": {},
+      "note": null,
+      "name": null,
+      "resourceId": null,
+      "role": null,
+      "index": null,
+      "near": null,
+      "bounds": null,
+      "searchBox": false
+    },
+    {
+      "action": "scroll",
+      "target": null,
+      "text": "down",
+      "page": [],
+      "vars": {},
+      "note": null,
+      "name": null,
+      "resourceId": null,
+      "role": null,
+      "index": null,
+      "near": null,
+      "bounds": null,
+      "searchBox": false
+    },
+    {
+      "action": "tap",
+      "target": "女性健康",
+      "text": null,
+      "page": [],
+      "vars": {},
+      "note": null,
+      "name": null,
+      "resourceId": null,
+      "role": "LinearLayoutCompat",
+      "index": null,
+      "near": null,
+      "bounds": [
+        31,
+        420,
+        500,
+        682
+      ],
+      "searchBox": false
+    },
+    {
+      "action": "tap",
+      "target": "更多 ⋮",
+      "text": null,
+      "page": [
+        "经期历史"
+      ],
+      "vars": {},
+      "note": null,
+      "name": null,
+      "resourceId": null,
+      "role": "ImageView",
+      "index": null,
+      "near": null,
+      "bounds": [
+        864,
+        13,
+        949,
+        50
+      ],
+      "searchBox": false
+    },
+    {
+      "action": "tap",
+      "target": "经期历史",
+      "text": null,
+      "page": [],
+      "vars": {},
+      "note": "then read: 经期历史第一行 tv_subtitle「周期N天」= 周期天数；下次 = 第一行起始日 + N 天（也可返回女性健康月历左滑到下月看「预测经期」第一天，两者应一致）。不点添加经期、标记结束、日格；不要自己按别的公式推",
+      "name": "经期历史",
+      "resourceId": null,
+      "role": "LinearLayout",
+      "index": null,
+      "near": null,
+      "bounds": [
+        440,
+        50,
+        949,
+        113
+      ],
+      "searchBox": false
+    }
+  ],
+  "followable": false,
+  "cardId": "mihealth.read.period"
+}

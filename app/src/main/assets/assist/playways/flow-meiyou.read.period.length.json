@@ -1,0 +1,66 @@
+{
+  "id": "flow-meiyou.read.period.length",
+  "template": "美柚上我平均每次经期来几天",
+  "packageName": "com.lingan.seeyou",
+  "steps": [
+    {
+      "action": "launch",
+      "target": null,
+      "text": null,
+      "page": [],
+      "vars": {},
+      "note": null,
+      "name": null,
+      "resourceId": null,
+      "role": null,
+      "index": null,
+      "near": null,
+      "bounds": null,
+      "searchBox": false
+    },
+    {
+      "action": "tap",
+      "target": "日历",
+      "text": null,
+      "page": [
+        "分析"
+      ],
+      "vars": {},
+      "note": null,
+      "name": "日历",
+      "resourceId": null,
+      "role": "ViewGroup",
+      "index": null,
+      "near": null,
+      "bounds": [
+        200,
+        942,
+        400,
+        999
+      ],
+      "searchBox": false
+    },
+    {
+      "action": "tap",
+      "target": "分析",
+      "text": null,
+      "page": [],
+      "vars": {},
+      "note": "then read: scroll down to the 经期变化 card and tap its title 「经期变化」; that page shows 「平均经期天数 N天」 (and 最长经期 / 最短经期). That average is the answer, not 本次经期. Read only",
+      "name": "分析",
+      "resourceId": null,
+      "role": "TextView",
+      "index": null,
+      "near": null,
+      "bounds": [
+        900,
+        85,
+        961,
+        102
+      ],
+      "searchBox": false
+    }
+  ],
+  "followable": false,
+  "cardId": "meiyou.read.period.length"
+}

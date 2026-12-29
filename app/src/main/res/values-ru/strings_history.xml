@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="chat_read_aloud_on">Чтение вслух: вкл.</string>
+    <string name="chat_read_aloud_off">Чтение вслух: выкл.</string>
+    <string name="chat_history">История</string>
+    <string name="history_title">История</string>
+    <string name="history_new_topic">Новый чат</string>
+    <string name="history_new_topic_hint">Начать заново: история этого чата не учитывается; память, навыки и инструменты остаются.</string>
+    <string name="history_empty">Тем пока нет</string>
+    <string name="history_topics_count">Тем: %1$d</string>
+    <string name="history_delete_topic">Удалить эту тему</string>
+    <string name="history_delete_topic_title">Удалить эту тему?</string>
+    <string name="history_delete_topic_body">Сообщения «%1$s» будут удалены с этого телефона. Остальная часть чата сохранится.</string>
+    <string name="history_select">Выбрать</string>
+    <string name="history_select_all">Выбрать все</string>
+    <string name="history_select_none">Снять выбор</string>
+    <string name="history_selected">Выбрано: %1$d</string>
+    <string name="history_delete_selected">Удалить (%1$d)</string>
+    <string name="history_select_running">Идёт задача. Сначала остановите её</string>
+    <string name="history_search_hint">Поиск чатов</string>
+    <string name="history_search_results">Результаты поиска</string>
+    <string name="history_search_empty">Нет чатов, совпадающих с «%1$s»</string>
+    <string name="history_search_empty_hint">Поиск только по названиям и сообщениям, видимым в чатах</string>
+    <string name="history_searching">Идёт поиск…</string>
+    <string name="history_search_clear">Очистить поиск</string>
+    <string name="history_search_truncated">Показаны первые %1$d результатов</string>
+</resources>

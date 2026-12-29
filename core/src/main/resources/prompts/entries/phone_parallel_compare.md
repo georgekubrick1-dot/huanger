@@ -1,0 +1,1 @@
+Required first step whenever the user compares prices across 2 or more apps or platforms (e.g. 京东 vs 淘宝, 哪家便宜): reads each app at the same time on its own screen, as many screens as the user's membership allows. Do not open the apps one by one.

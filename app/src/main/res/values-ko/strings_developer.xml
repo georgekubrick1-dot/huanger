@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="dev_adaptive">요소를 먼저 읽고, 필요할 때만 이미지 사용</string>
+    <string name="dev_adaptive_sub">UI 트리로 충분하면 이미지를 보내지 않고, 부족하면 하나 추가해요</string>
+    <string name="dev_inline">동작 후 화면 변화 함께 반환</string>
+    <string name="dev_inline_sub">동작할 때마다 화면을 살펴봐서 따로 읽는 과정을 줄여요</string>
+    <string name="dev_batch">확실할 때 여러 단계 한 번에 실행</string>
+    <string name="dev_batch_sub">확실한 단계는 모델에 묻지 않고 한 번에 처리해요</string>
+    <string name="dev_deep_links">목표 페이지 바로 열기</string>
+    <string name="dev_deep_links_sub">앱 안의 페이지를 일일이 누르지 않고 링크로 바로 이동해요</string>
+    <string name="dev_light">쉬운 단계는 경량 모델이 처리</string>
+    <string name="dev_light_sub">더 빠른 경량 모델이 쉬운 단계를 처리하고, 어려운 단계는 메인 모델이 맡아요</string>
+    <string name="dev_replay">지난번에 통했던 방법 반복</string>
+    <string name="dev_replay_sub">전에 해 본 일은 저장한 경로로 재생하고, 맞지 않으면 모델에 다시 넘겨요</string>
+    <string name="dev_replay_auto">서버 허용 목록 따르기</string>
+    <string name="dev_replay_auto_sub">서버가 허용한 앱에서만 경로 재생(기본)</string>
+    <string name="dev_replay_on">모든 앱에서 재생</string>
+    <string name="dev_replay_off">이 기기에서는 재생 안 함</string>
+    <string name="dev_replay_off_sub">허용된 앱이라도 이 기기에서는 재생하지 않아요</string>
+    <string name="dev_parallel">채팅 동시에 실행</string>
+    <string name="dev_parallel_sub">서로 다른 채팅의 작업이 각각 가상 화면을 받아 함께 실행돼요</string>
+    <string name="dev_compaction">긴 작업을 구조화해 요약</string>
+    <string name="dev_compaction_sub">단계가 많아 압축해야 할 때 목표, 사실, 진행 상황, 다음 단계를 정리해요</string>
+    <string name="dev_rn_biz">비즈니스 페이지를 React Native로</string>
+    <string name="dev_rn_biz_sub">React Native로 옮긴 페이지는 새 구현을 써요. 끄면 모두 기존 페이지로 돌아가요</string>
+    <string name="dev_rn_gallery">비즈니스 페이지 컴포넌트 갤러리</string>
+    <string name="dev_rn_gallery_sub">React Native 공통 컴포넌트를 라이트·다크로 모두 보여 줘요(스크린샷 확인용)</string>
+    <string name="dev_note">이 스위치들은 Xianhuang가 일하는 방식과 속도에 영향을 줘요. 보통은 기본값 그대로 두세요.</string>
+    <string name="dev_grounding">비전 위치 인식 검증됨</string>
+    <string name="dev_grounding_sub">비전 모델 %1$s이(가) 위치를 정확히 찾는지 테스트했다면 켜세요. 끄면 모델이 표시한 위치를 누르기 전에 Xianhuang가 다른 근거를 더 확인해요.</string>
+    <string name="dev_speed">속도</string>
+    <string name="dev_experiments">실험</string>
+    <string name="dev_run_log">실행 기록</string>
+    <string name="dev_decision">판단 모델</string>
+    <string name="dev_decision_off">끄기</string>
+    <string name="dev_decision_off_sub">사용하지 않고 모든 판단을 대형 모델에 맡깁니다</string>
+    <string name="dev_decision_shadow">섀도</string>
+    <string name="dev_decision_shadow_sub">판단은 그대로 대형 모델이 하고, 판단 모델에도 함께 물어 두 결론을 기록해 비교합니다</string>
+    <string name="dev_decision_on">켜기</string>
+    <string name="dev_decision_on_sub">판단 모델이 확신할 때는 그 결론을 바로 쓰고, 아니면 대형 모델에 맡깁니다</string>
+</resources>

@@ -1,0 +1,1 @@
+- When consecutive steps on one screen are certain (e.g. tap→type→search), give them in one do_steps call with expect/wait on loads; inspect before new fields; end on send/post/order/delete/pay.

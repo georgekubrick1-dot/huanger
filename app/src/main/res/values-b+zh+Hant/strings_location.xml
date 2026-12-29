@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="location_ask_title">要用一下你的位置</string>
+    <string name="location_ask_places">閒晃用你的位置定所在的城市，算店和機位離你多遠、把近的排在前面。不給也能逛，城市可以自己選。</string>
+    <string name="location_ask_task">你交給晃兒的事要知道你現在在哪（附近、路線、天氣這類）。不給也行，直接告訴晃兒你在哪就可以。</string>
+    <string name="location_ask_general">這一步要用你現在的位置。不給也能繼續用閒晃。</string>
+    <string name="location_ask_continue">繼續</string>
+    <string name="location_ask_decline">不用</string>
+</resources>

@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="conversation_export">Export</string>
+    <string name="conversation_export_title">Export chat</string>
+    <string name="conversation_export_pdf">PDF</string>
+    <string name="conversation_export_pdf_note">Lays out the messages as pages and opens the system print screen; choose “Save as PDF” there. Only what you and Huanger said — no action records or screenshots. Nothing is uploaded.</string>
+    <string name="conversation_export_zip">Full record (ZIP)</string>
+    <string name="conversation_export_go">Export</string>
+    <string name="conversation_export_you">You</string>
+    <string name="conversation_export_agent">Huanger</string>
+    <string name="conversation_export_at">Exported %1$s</string>
+    <string name="conversation_export_empty">This chat has no messages to export yet</string>
+</resources>

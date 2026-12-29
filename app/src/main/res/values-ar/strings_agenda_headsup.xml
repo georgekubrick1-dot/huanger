@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 0.6.17 生成安排时申请安排提醒的悬浮(横幅)通知 -->
+<resources>
+    <string name="channel_agenda">تذكيرات الخطط</string>
+    <string name="notif_agenda_when">عند حلول موعد شيء خططت له</string>
+    <string name="agenda_headsup_title">اجعل تذكيرات الخطط تظهر منبثقة</string>
+    <string name="agenda_headsup_body">عند حلول موعد شيء خططت له، يظهر التذكير منبثقًا أعلى الشاشة حتى لا يفوتك.</string>
+    <string name="agenda_headsup_hint_permission">اضغط «تفعيل» ثم اسمح لـ Xianhuang بإرسال الإشعارات.</string>
+    <string name="agenda_headsup_hint_app">اضغط «تفعيل» ثم فعّل «السماح بالإشعارات» لـ Xianhuang.</string>
+    <string name="agenda_headsup_hint_channel">اضغط «تفعيل» ثم فعّل «%1$s» لـ «%2$s».</string>
+    <string name="agenda_headsup_hint_brand">إذا لم يظهر التذكير أعلى الشاشة، فاضغط «إلقاء نظرة» وفعّل «%1$s» في إعدادات إشعارات Xianhuang. إذا كان مفعّلًا بالفعل فلا داعي لشيء.</string>
+    <string name="agenda_headsup_go">تفعيل</string>
+    <string name="agenda_headsup_later">ليس الآن</string>
+    <string name="headsup_switch_xiaomi">الإشعارات العائمة</string>
+    <string name="headsup_switch_huawei">إشعارات اللافتة</string>
+    <string name="headsup_switch_oppo">إشعارات اللافتة</string>
+    <string name="headsup_switch_vivo">الإشعارات العائمة</string>
+    <string name="headsup_switch_samsung">الإشعارات المنبثقة</string>
+    <string name="headsup_switch_other">الظهور على الشاشة</string>
+    <string name="agenda_headsup_alarm_title">تلقَّ تذكيرات الخطط في وقتها</string>
+    <string name="agenda_headsup_alarm_body">لا يملك Xianhuang بعد إذن «المنبهات والتذكيرات»، لذا قد تتأخر تذكيرات الخطط ومتابعة الطلبات أو لا تصل.</string>
+    <string name="agenda_headsup_hint_alarm">اضغط «تفعيل» ثم فعّل «السماح بضبط المنبهات والتذكيرات». هذا مفتاح مختلف عن «%1$s» في الإشعارات.</string>
+    <string name="agenda_headsup_brand_title">هل ظهر التذكير على الشاشة؟</string>
+    <string name="agenda_headsup_brand_body">إعدادات الإشعارات التي يمكن لـ Xianhuang التحقق منها مفعّلة كلها؛ أما مفتاح «%1$s» فلا يمكنه التحقق منه.</string>
+    <string name="agenda_headsup_look">إلقاء نظرة</string>
+    <string name="agenda_headsup_ok">حسنًا</string>
+    <!-- 跳系统设置后，无障碍浮层在要点的那一行旁边写的字（只画，不点） -->
+    <string name="settings_spot_hint">انقر هنا</string>
+    <string name="settings_spot_scroll_down">مرّر لأسفل</string>
+    <string name="settings_spot_scroll_up">مرّر لأعلى</string>
+    <string name="settings_spot_find">ابحث عن «%1$s» في هذه الصفحة</string>
+    <string name="settings_spot_missing">لم يُعثر على «%1$s» في هذه الصفحة؛ قد يلزم تفعيله أولًا في المستوى الأعلى. ارجع إلى Xianhuang واضغط مرة أخرى للانتقال إليه.</string>
+</resources>

@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="chat_read_aloud_on">朗讀：已開啟</string>
+    <string name="chat_read_aloud_off">朗讀：已關閉</string>
+    <string name="chat_history">歷史記錄</string>
+    <string name="history_title">歷史記錄</string>
+    <string name="history_new_topic">新對話</string>
+    <string name="history_new_topic_hint">重新開始：不帶之前的聊天內容，記憶、技能和工具照常可用</string>
+    <string name="history_empty">還沒有話題</string>
+    <string name="history_topics_count">%1$d 個話題</string>
+    <string name="history_delete_topic">刪除這個話題</string>
+    <string name="history_delete_topic_title">刪除這個話題？</string>
+    <string name="history_delete_topic_body">「%1$s」這幾輪聊天記錄會從手機上刪除，同一對話裡的其他內容保留。</string>
+    <string name="history_select">多選</string>
+    <string name="history_select_all">全選</string>
+    <string name="history_select_none">取消全選</string>
+    <string name="history_selected">已選 %1$d 個</string>
+    <string name="history_delete_selected">刪除（%1$d）</string>
+    <string name="history_select_running">任務進行中，先停掉再刪</string>
+    <string name="history_search_hint">搜尋對話</string>
+    <string name="history_search_results">搜尋結果</string>
+    <string name="history_search_empty">找不到「%1$s」</string>
+    <string name="history_search_empty_hint">只搜尋標題和對話裡顯示的訊息</string>
+    <string name="history_searching">正在搜尋…</string>
+    <string name="history_search_clear">清除搜尋</string>
+    <string name="history_search_truncated">只顯示前 %1$d 筆結果</string>
+</resources>

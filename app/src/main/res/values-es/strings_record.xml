@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 录制路书(docs/dev/route-recording.md) -->
+<resources>
+    <string name="rb_recorded_share">Compartir</string>
+    <string name="rb_done_recorded">Guía grabada compartida</string>
+    <string name="rec_notice_busy">Hay una tarea en curso. Graba cuando termine</string>
+    <string name="rec_confirm_card">Esto graba como ruta los pasos que muestres tú mismo a mano.\nConfirma qué grabar:\nApp: %1$s\nObjetivo: %2$s\nTerminado cuando: %3$s\nParar para confirmar en: %4$s\nLa app se abrirá en la pantalla secundaria de Xianhuang y la usarás tú mismo allí. No se guarda lo que escribas ni contraseñas ni códigos. Al terminar, toca «Terminé de grabar» arriba a la izquierda para acabar la grabación.</string>
+    <string name="rec_confirm_card_foreground">Esto graba como ruta los pasos que muestres tú mismo a mano.\nConfirma qué grabar:\nApp: %1$s\nObjetivo: %2$s\nTerminado cuando: %3$s\nParar para confirmar en: %4$s\nLa app se abrirá en la pantalla de tu teléfono y la usarás tú mismo allí. No se guarda lo que escribas ni contraseñas ni códigos. Al terminar, toca «Terminé de grabar» arriba a la izquierda para acabar la grabación.</string>
+    <string name="rec_offer_title">Grabación lista. ¿La compartes como ruta?</string>
+    <string name="rec_save_skill">Guardar los puntos de confirmación como mi habilidad</string>
+    <string name="rec_save_skill_note">Crea un borrador en «Pendientes»; solo se usa si lo aceptas</string>
+    <string name="rec_save_skill_done">Añadida a «Pendientes» en Habilidades; solo se usa si la aceptas</string>
+</resources>

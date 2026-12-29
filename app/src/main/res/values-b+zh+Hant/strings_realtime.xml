@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="realtime_channel">訊息連線</string>
+    <string name="realtime_channel_desc">在背景保持連線，新訊息才能及時收到</string>
+    <string name="realtime_notif_title">正在接收訊息</string>
+    <string name="realtime_notif_body">保持連線以接收新的私訊</string>
+    <string name="im_channel">私訊</string>
+    <string name="im_channel_desc">別人傳給你的私訊</string>
+    <string name="im_send_failed">傳送失敗，點一下重試</string>
+    <string name="im_peer_unavailable">對方帳號無法使用，暫時不能傳訊息</string>
+    <string name="im_conversation_closed">這個對話已關閉</string>
+</resources>

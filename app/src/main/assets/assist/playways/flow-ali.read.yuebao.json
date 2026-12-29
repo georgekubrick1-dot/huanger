@@ -1,0 +1,44 @@
+{
+  "id": "flow-ali.read.yuebao",
+  "template": "支付宝余额宝里现在有多少钱，昨天赚了多少",
+  "packageName": "com.eg.android.AlipayGphone",
+  "steps": [
+    {
+      "action": "launch",
+      "target": null,
+      "text": null,
+      "page": [],
+      "vars": {},
+      "note": null,
+      "name": null,
+      "resourceId": null,
+      "role": null,
+      "index": null,
+      "near": null,
+      "bounds": null,
+      "searchBox": false
+    },
+    {
+      "action": "tap",
+      "target": "余额宝",
+      "text": null,
+      "page": [],
+      "vars": {},
+      "note": "then read: 落到「为开通余额宝服务，请阅读并确认以下内容」= 没开通余额宝：直接回答没有开通、所以没有余额和昨日收益，算办成；不点同意、不交给用户",
+      "name": "余额宝",
+      "resourceId": null,
+      "role": "RelativeLayout",
+      "index": null,
+      "near": null,
+      "bounds": [
+        209,
+        202,
+        402,
+        282
+      ],
+      "searchBox": false
+    }
+  ],
+  "followable": false,
+  "cardId": "ali.read.yuebao"
+}

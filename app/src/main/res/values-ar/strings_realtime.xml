@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="realtime_channel">اتصال الرسائل</string>
+    <string name="realtime_channel_desc">يبقي الاتصال مفتوحًا لتصل الرسائل الجديدة والتطبيق في الخلفية</string>
+    <string name="realtime_notif_title">جارٍ استقبال الرسائل</string>
+    <string name="realtime_notif_body">متصل لاستقبال الرسائل الخاصة الجديدة</string>
+    <string name="im_channel">الرسائل الخاصة</string>
+    <string name="im_channel_desc">رسائل خاصة جديدة من الآخرين</string>
+    <string name="im_send_failed">تعذر الإرسال. انقر لإعادة المحاولة</string>
+    <string name="im_peer_unavailable">هذا المستخدم غير متاح. لا يمكنك إرسال رسائل الآن</string>
+    <string name="im_conversation_closed">تم إغلاق هذه المحادثة</string>
+</resources>

@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 0.6.17 生成安排时申请安排提醒的悬浮(横幅)通知 -->
+<resources>
+    <string name="channel_agenda">Напоминания о планах</string>
+    <string name="notif_agenda_when">Когда наступает время запланированного</string>
+    <string name="agenda_headsup_title">Пусть напоминания о планах всплывают</string>
+    <string name="agenda_headsup_body">Когда наступает время запланированного, напоминание всплывает вверху экрана, и вы его не пропустите.</string>
+    <string name="agenda_headsup_hint_permission">Нажмите «Включить» и разрешите Xianhuang отправлять уведомления.</string>
+    <string name="agenda_headsup_hint_app">Нажмите «Включить» и включите «Разрешить уведомления» для Xianhuang.</string>
+    <string name="agenda_headsup_hint_channel">Нажмите «Включить» и включите «%1$s» для «%2$s».</string>
+    <string name="agenda_headsup_hint_brand">Если напоминание не всплыло вверху экрана, нажмите «Посмотреть» и включите «%1$s» в настройках уведомлений Xianhuang. Если он уже включён, ничего делать не нужно.</string>
+    <string name="agenda_headsup_go">Включить</string>
+    <string name="agenda_headsup_later">Не сейчас</string>
+    <string name="headsup_switch_xiaomi">Плавающие уведомления</string>
+    <string name="headsup_switch_huawei">Баннеры</string>
+    <string name="headsup_switch_oppo">Баннерные уведомления</string>
+    <string name="headsup_switch_vivo">Плавающие уведомления</string>
+    <string name="headsup_switch_samsung">Всплывающие уведомления</string>
+    <string name="headsup_switch_other">Показывать поверх экрана</string>
+    <string name="agenda_headsup_alarm_title">Напоминания о планах — вовремя</string>
+    <string name="agenda_headsup_alarm_body">У Xianhuang пока нет разрешения «Будильники и напоминания», поэтому напоминания о планах и проверка доставки могут приходить с опозданием или не приходить.</string>
+    <string name="agenda_headsup_hint_alarm">Нажмите «Включить» и включите «Разрешить установку будильников и напоминаний». Это другой переключатель, не «%1$s» в уведомлениях.</string>
+    <string name="agenda_headsup_brand_title">Напоминание всплыло?</string>
+    <string name="agenda_headsup_brand_body">Все настройки уведомлений, которые Xianhuang может проверить, включены; переключатель «%1$s» он проверить не может.</string>
+    <string name="agenda_headsup_look">Посмотреть</string>
+    <string name="agenda_headsup_ok">Понятно</string>
+    <!-- 跳系统设置后，无障碍浮层在要点的那一行旁边写的字（只画，不点） -->
+    <string name="settings_spot_hint">Нажмите здесь</string>
+    <string name="settings_spot_scroll_down">Прокрутите вниз</string>
+    <string name="settings_spot_scroll_up">Прокрутите вверх</string>
+    <string name="settings_spot_find">Найдите «%1$s» на этой странице</string>
+    <string name="settings_spot_missing">На этой странице не найдено «%1$s»; возможно, сначала его нужно включить уровнем выше. Вернитесь в Xianhuang и нажмите ещё раз — вы попадёте туда.</string>
+</resources>

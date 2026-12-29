@@ -1,0 +1,24 @@
+{
+  "id": "flow-ele.shop.rank",
+  "template": "想吃{query}，淘宝闪购上附近哪几家卖得好，挑三家，起送多少、多久能送到",
+  "packageName": "com.taobao.taobao",
+  "steps": [
+    {
+      "action": "launch",
+      "target": null,
+      "text": null,
+      "page": [],
+      "vars": {},
+      "note": "fastest: phone_open_link eleme://search?keyword={keyword} (package me.ele, fill {keyword} with this request's query); it lands on the results directly. tap the search box at the top of the home page — the words inside it (e.g. 奶茶) are a rotating placeholder, not a button; type the keyword, then tap 搜索. After the link: then read: this is the 淘宝闪购 search result list. Tap 「销量」 in the sort bar and check it is highlighted (still 综合 → tap again). The first three shops after sorting by 销量 are the best sellers; do not skip shops at the top to pick ones further down, and do not pick shops 5 km+ away when the question says 附近. For each of the three read from its card: 店名, 月售, 起送￥N, 配送时间 (N分钟). Do not enter shops. Write all four val",
+      "name": null,
+      "resourceId": null,
+      "role": null,
+      "index": null,
+      "near": null,
+      "bounds": null,
+      "searchBox": false
+    }
+  ],
+  "followable": false,
+  "cardId": "ele.shop.rank"
+}

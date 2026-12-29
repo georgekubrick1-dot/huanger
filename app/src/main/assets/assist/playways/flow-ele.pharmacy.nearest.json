@@ -1,0 +1,24 @@
+{
+  "id": "flow-ele.pharmacy.nearest",
+  "template": "淘宝闪购上最近的药店{query}卖多少钱，多久能送到",
+  "packageName": "com.taobao.taobao",
+  "steps": [
+    {
+      "action": "launch",
+      "target": null,
+      "text": null,
+      "page": [],
+      "vars": {},
+      "note": "fastest: phone_open_link eleme://search?keyword={keyword} (package me.ele, fill {keyword} with this request's query); it lands on the results directly. tap the search box at the top of the home page — the words inside it (e.g. 奶茶) are a rotating placeholder, not a button; type the keyword, then tap 搜索. After the link: then read: this is the 淘宝闪购 search result list of 药店. Every shop card shows a distance as N m or N.N km. First list each shop with its distance converted to km (765m = 0.765 km, which is nearer than 2.4 km), then pick the smallest number — not the first card, not the best seller. For that shop read the item's ¥ price and 配送时间 (N分钟). Answer: shop, distance, price, delivery time. Read only: never add to cart o",
+      "name": null,
+      "resourceId": null,
+      "role": null,
+      "index": null,
+      "near": null,
+      "bounds": null,
+      "searchBox": false
+    }
+  ],
+  "followable": false,
+  "cardId": "ele.pharmacy.nearest"
+}

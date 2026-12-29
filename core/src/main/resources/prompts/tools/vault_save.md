@@ -1,0 +1,1 @@
+Save secret (login password, digits, account, id_number, card_number, api_key) to local encrypted vault for phone_vault_fill (when asked, agreed, or vault_missing). Pass short entry + type (user types value on card; same name overwrites); values stay local, never asked for or typed in chat.

@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="ime_label">Xianhuang 代理入力</string>
+    <string name="ime_not_a_keyboard">Xianhuang が代わりに入力するときだけ使います。いつものキーボードに戻す:</string>
+    <string name="ime_switch_keyboard">キーボードを切り替え</string>
+</resources>

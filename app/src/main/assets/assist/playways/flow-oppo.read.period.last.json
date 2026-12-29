@@ -1,0 +1,81 @@
+{
+  "id": "flow-oppo.read.period.last",
+  "template": "OPPO 健康里看看我最近一次经期是哪天开始的，来了几天",
+  "packageName": "com.heytap.health",
+  "steps": [
+    {
+      "action": "launch",
+      "target": null,
+      "text": null,
+      "page": [],
+      "vars": {},
+      "note": null,
+      "name": null,
+      "resourceId": null,
+      "role": null,
+      "index": null,
+      "near": null,
+      "bounds": null,
+      "searchBox": false
+    },
+    {
+      "action": "scroll",
+      "target": null,
+      "text": "down",
+      "page": [],
+      "vars": {},
+      "note": null,
+      "name": null,
+      "resourceId": null,
+      "role": null,
+      "index": null,
+      "near": null,
+      "bounds": null,
+      "searchBox": false
+    },
+    {
+      "action": "tap",
+      "target": "生理周期",
+      "text": null,
+      "page": [
+        "所有记录"
+      ],
+      "vars": {},
+      "note": null,
+      "name": null,
+      "resourceId": "rootView",
+      "role": "ViewGroup",
+      "index": 7,
+      "near": null,
+      "bounds": [
+        44,
+        665,
+        483,
+        862
+      ],
+      "searchBox": false
+    },
+    {
+      "action": "tap",
+      "target": "所有记录",
+      "text": null,
+      "page": [],
+      "vars": {},
+      "note": "then read: the first line 「当前周期：开始于MM月DD日」 is the latest period start and the 「N 天月经」 under it is its length. Each later line 「X 天：A-B」 is one older cycle, newest first: that period starts on A and lasts its own 「N 天月经」, so it ends on A+N-1, not on B. Answer now; read only",
+      "name": "所有记录",
+      "resourceId": null,
+      "role": "View",
+      "index": null,
+      "near": null,
+      "bounds": [
+        722,
+        807,
+        911,
+        867
+      ],
+      "searchBox": false
+    }
+  ],
+  "followable": false,
+  "cardId": "oppo.read.period.last"
+}

@@ -1,0 +1,39 @@
+{
+  "id": "flow-shealth.read.period",
+  "template": "三星健康上我的经期周期一般多少天，下次大概哪天来",
+  "packageName": "com.sec.android.app.shealth",
+  "steps": [
+    {
+      "action": "launch",
+      "target": null,
+      "text": null,
+      "page": [],
+      "vars": {},
+      "note": null,
+      "name": null,
+      "resourceId": null,
+      "role": null,
+      "index": null,
+      "near": null,
+      "bounds": null,
+      "searchBox": false
+    },
+    {
+      "action": "tap",
+      "target": "经期跟踪",
+      "text": null,
+      "page": [],
+      "vars": {},
+      "note": "the 经期跟踪 card is below the first screen: scroll down once, then tap it then read: scroll down this page once to 「平均月经周期天数」 (cycle length) and 「平均经期天数」 (period length); the 预计的下一个经期 / 预计 date is on the same page or the calendar marks it. Answer with the numbers shown here — do not compute your own from the 闲晃 schedule. Read only: never tap 记录经期 or a calendar day.",
+      "name": null,
+      "resourceId": null,
+      "role": null,
+      "index": null,
+      "near": null,
+      "bounds": null,
+      "searchBox": false
+    }
+  ],
+  "followable": false,
+  "cardId": "shealth.read.period"
+}

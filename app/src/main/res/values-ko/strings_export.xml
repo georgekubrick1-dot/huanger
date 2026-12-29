@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="conversation_export">내보내기</string>
+    <string name="conversation_export_title">대화 내보내기</string>
+    <string name="conversation_export_pdf">PDF</string>
+    <string name="conversation_export_pdf_note">메시지를 페이지로 정리해 시스템 인쇄 화면을 엽니다. 거기서 \'PDF로 저장\'을 선택하세요. 나와 Huanger가 한 말만 포함하며 작업 기록과 스크린샷은 포함하지 않습니다. 업로드하지 않습니다.</string>
+    <string name="conversation_export_zip">전체 기록(ZIP)</string>
+    <string name="conversation_export_go">내보내기</string>
+    <string name="conversation_export_you">나</string>
+    <string name="conversation_export_agent">Huanger</string>
+    <string name="conversation_export_at">내보낸 시각 %1$s</string>
+    <string name="conversation_export_empty">이 대화에는 아직 내보낼 메시지가 없습니다</string>
+</resources>

@@ -1,0 +1,1 @@
+Open the open uri (and package, when given) of an item returned by biz_union_search on the phone's virtual display, copied exactly. From your next call on you also get the tools that read and operate the phone screen.

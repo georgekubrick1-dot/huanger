@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 录制路书(docs/dev/route-recording.md) -->
+<resources>
+    <string name="rb_recorded_share">共有する</string>
+    <string name="rb_done_recorded">録画したルートガイドを共有しました</string>
+    <string name="rec_notice_busy">タスクの実行中です。終わってから録画してください</string>
+    <string name="rec_confirm_card">これは、あなたが自分で操作して見せた手順をルートブックとして録画するものです。\n録画する内容の確認：\nアプリ：%1$s\n目的：%2$s\n完了の目安：%3$s\n確認のため止める所：%4$s\n開始するとXianhuang のサブ画面でこのアプリが開きます。サブ画面で自分で操作してください。入力した文字やパスワード、認証コードは保存しません。録画が終わったら左上の「録画終了」をタップしてください。</string>
+    <string name="rec_confirm_card_foreground">これは、あなたが自分で操作して見せた手順をルートブックとして録画するものです。\n録画する内容の確認：\nアプリ：%1$s\n目的：%2$s\n完了の目安：%3$s\n確認のため止める所：%4$s\n開始するとスマートフォンの画面でこのアプリが開きます。そのまま自分で操作してください。入力した文字やパスワード、認証コードは保存しません。録画が終わったら左上の「録画終了」をタップしてください。</string>
+    <string name="rec_offer_title">録画しました。ルートブックとして共有しますか？</string>
+    <string name="rec_save_skill">確認ポイントを自分のスキルとして保存</string>
+    <string name="rec_save_skill_note">スキルの下書きを「確認待ち」に入れます。承認するまで使われません</string>
+    <string name="rec_save_skill_done">スキルページの「確認待ち」に入れました。承認するまで使われません</string>
+</resources>

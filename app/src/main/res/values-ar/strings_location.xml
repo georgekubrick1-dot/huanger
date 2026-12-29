@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="location_ask_title">هل نستخدم موقعك؟</string>
+    <string name="location_ask_places">يستخدم Xianhuang موقعك لتحديد مدينتك وحساب بُعد المتاجر وأماكن التصوير عنك وعرض الأقرب أولاً. يمكنك التصفح من دونه واختيار المدينة بنفسك.</string>
+    <string name="location_ask_task">المهمة التي أوكلتها إلى Xianhuang تحتاج إلى معرفة مكانك الآن (الأماكن القريبة أو المسارات أو الطقس). يمكنك التخطي وإخبار Xianhuang بمكانك مباشرة.</string>
+    <string name="location_ask_general">تستخدم هذه الخطوة موقعك الحالي. يمكنك متابعة استخدام Xianhuang من دونه.</string>
+    <string name="location_ask_continue">متابعة</string>
+    <string name="location_ask_decline">لا، شكراً</string>
+</resources>

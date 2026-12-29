@@ -1,0 +1,30 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "properties": {
+    "applicationId": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 64,
+      "description": "id from biz_route_applications"
+    },
+    "decision": {
+      "type": "string",
+      "enum": [
+        "approve",
+        "reject"
+      ]
+    },
+    "reason": {
+      "description": "Only for reject: shown to the applicant",
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 200
+    }
+  },
+  "required": [
+    "applicationId",
+    "decision"
+  ],
+  "additionalProperties": false
+}

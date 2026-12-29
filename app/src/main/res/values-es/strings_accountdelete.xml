@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- 注销最终确认里的权益作废提醒(0.6.17,后端 ADR 0054);拼法见 AccountDeleteCopy -->
+    <string name="account_delete_final_title">¿Eliminar la cuenta?</string>
+    <string name="account_delete_checking">Comprobando tu membresía y tus puntos…</string>
+    <string name="account_delete_generic">Tras eliminarla, tu membresía, todos tus puntos y el regalo de bienvenida se anularán y no se podrán recuperar. Los pedidos pagados no se reembolsan.</string>
+    <string name="account_delete_item_member">tu %1$s (quedan %2$d días)</string>
+    <string name="account_delete_member_fallback">membresía</string>
+    <string name="account_delete_item_points">todos tus %1$s puntos</string>
+    <string name="account_delete_item_gift">el regalo de bienvenida</string>
+    <string name="account_delete_separator">", "</string>
+    <string name="account_delete_forfeit_one">Tras eliminarla, %1$s se anulará y no se podrá recuperar.</string>
+    <string name="account_delete_forfeit_many">Tras eliminarla, %1$s se anularán y no se podrán recuperar.</string>
+    <string name="account_delete_purchased">Incluye %1$s puntos comprados.</string>
+    <string name="account_delete_no_refund">Los pedidos pagados no se reembolsan.</string>
+    <string name="account_delete_nothing">Ahora no tienes membresía ni puntos, así que no se anulará nada.</string>
+    <string name="account_delete_rejoin">Si vuelves a registrarte con el mismo número, no recibirás otra vez el regalo de bienvenida.</string>
+    <string name="account_delete_final_tail">Tu cuenta y tus datos en la nube se eliminarán para siempre en 7 días.</string>
+    <string name="account_delete_confirm_forfeit">Renunciar y eliminar</string>
+    <string name="account_delete_confirm">Eliminar cuenta</string>
+</resources>

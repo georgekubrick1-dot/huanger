@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- 包名迁移(ai.xianhuang.agent → xianhuang.mobile) -->
+    <string name="migrate_update_title">新しい閑晃に移行</string>
+    <string name="migrate_install_hint">閑晃のパッケージ名が変わりました。新しい版は別のアプリとしてインストールされます。インストール後に開いてログインしてください。この端末のチャット履歴は引き継がれません。</string>
+    <string name="migrate_ready_title">新しい閑晃をインストールしました</string>
+    <string name="migrate_ready_body">新しい閑晃を開き、同じアカウントでログインしてください。旧版は今後更新されません。ユーザー補助や通知の取り合いを避けるため、アンインストールをおすすめします。この端末のチャット履歴は引き継がれません。</string>
+    <string name="migrate_open_new">新しい版を開く</string>
+    <string name="migrate_uninstall_old">旧版をアンインストール</string>
+    <string name="migrate_offer_title">新しい閑晃があります</string>
+    <string name="migrate_offer_body">新しい閑晃はパッケージ名が変わったため、別アプリとして一度インストールが必要です。今すぐダウンロードしますか?</string>
+    <string name="migrate_offer_go">ダウンロード</string>
+    <string name="legacy_left_title">旧版の閑晃をアンインストール</string>
+    <string name="legacy_left_body">旧版の閑晃がまだ入っていますが、今後は更新されません。ユーザー補助や通知の取り合いを避けるため、アンインストールしてください。旧版のチャット履歴は引き継がれません。</string>
+</resources>

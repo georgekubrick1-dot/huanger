@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- 路书授权升到 lushu-v5(0.7.3.9:不设步数门槛,一步办成的也算路书、自动发到广场)后的重新同意弹窗;口语、只说要点,细节放到「了解更多」打开的隐私政策第六部分。上一轮是 0.7.3.7 的 lushu-v4(办成即上传) -->
+    <string name="rb_reconsent_title">Route guide sharing is changing</string>
+    <string name="rb_reconsent_text">From now on, the guide from any finished task goes to the guide plaza automatically as long as something was tapped or typed in an app, even just once. Your personal info is removed before anything is kept, screenshots and your other chats are left out, and after we check them, shared guides also help Huanger get better at using apps.\nDon\'t want to share? Turn it off anytime in Settings › Common › Route guide sharing. Tap “Not now” and shorter guides won\'t be published automatically; we\'ll ask you after the task instead.</string>
+    <string name="rb_reconsent_more">Learn more</string>
+    <string name="rb_reconsent_agree">Agree</string>
+    <string name="rb_reconsent_later">Not now</string>
+</resources>

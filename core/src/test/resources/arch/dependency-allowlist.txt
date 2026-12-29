@@ -1,0 +1,25 @@
+# 依赖方向守卫的存量违规(PackageDependencyTest)。只许减不许增。
+# 格式:规则 文件(相对仓库根) 目标包
+app-runtime-no-ui app/src/main/java/ai/xianhuang/agent/cap/phone/a11y/ScreenShareConsent.kt app.ui
+app-runtime-no-ui app/src/main/java/ai/xianhuang/agent/cap/phone/setup/HelperDropNotifier.kt app.ui
+app-runtime-no-ui app/src/main/java/ai/xianhuang/agent/cap/phone/setup/PairingCoordinator.kt app.ui
+app-runtime-no-ui app/src/main/java/ai/xianhuang/agent/cap/phone/setup/PairingNotifier.kt app.ui
+app-runtime-no-ui app/src/main/java/ai/xianhuang/agent/cap/phone/setup/RestoreWishSync.kt app.capsule
+app-runtime-no-ui app/src/main/java/ai/xianhuang/agent/chat/ConversationSearch.kt app.ui
+app-runtime-no-ui app/src/main/java/ai/xianhuang/agent/task/ComparisonHands.kt app.ui
+app-runtime-no-ui app/src/main/java/ai/xianhuang/agent/task/PlanLedger.kt app.ui
+app-runtime-no-ui app/src/main/java/ai/xianhuang/agent/task/TaskRun.kt app.ui
+app-runtime-no-ui app/src/main/java/ai/xianhuang/agent/task/TaskService.kt app.ui
+app-runtime-no-ui app/src/main/java/ai/xianhuang/agent/task/TriggerRuntime.kt app.ui
+cap-isolated core/src/main/kotlin/ai/xianhuang/agent/core/cap/biz/UnionLinks.kt core.cap.phone
+core-not-cap core/src/main/kotlin/ai/xianhuang/agent/core/action/ConfirmDecision.kt core.assembly
+core-not-cap core/src/main/kotlin/ai/xianhuang/agent/core/action/ConfirmDecision.kt core.cap.phone
+core-not-cap core/src/main/kotlin/ai/xianhuang/agent/core/agent/MessageRouter.kt core.cap.web
+core-not-cap core/src/main/kotlin/ai/xianhuang/agent/core/agent/RuleTakeover.kt core.cap.phone
+core-not-cap core/src/main/kotlin/ai/xianhuang/agent/core/eval/SideAccelTier.kt core.cap.phone
+core-not-cap core/src/main/kotlin/ai/xianhuang/agent/core/tool/ToolContext.kt core.cap.phone
+core-not-cap core/src/main/kotlin/ai/xianhuang/agent/core/tool/ToolDisclosure.kt core.cap.biz
+core-not-cap core/src/main/kotlin/ai/xianhuang/agent/core/uistate/ScreenContext.kt core.cap.phone
+core-not-cap core/src/main/kotlin/ai/xianhuang/agent/core/uistate/ScreenSession.kt core.cap.phone
+tool-no-uistate core/src/main/kotlin/ai/xianhuang/agent/core/tool/ToolContext.kt core.uistate
+tool-no-uistate core/src/main/kotlin/ai/xianhuang/agent/core/tool/ToolDispatcher.kt core.uistate

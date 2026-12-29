@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- 账号与会员页「送点活动」(0.6.15):按后端 /me 的 pointsPromos 动态生成,不写死数额 -->
+    <string name="pointspromo_weekly_title">%1$s نقطة مجانية كل أسبوع</string>
+    <string name="pointspromo_weekly_sub">تُضاف عند أول استخدام لـ Huanger كل أسبوع، وتنتهي يوم الأحد الساعة 24:00 ولا تُرحَّل</string>
+    <string name="pointspromo_weekly_left">المتبقي هذا الأسبوع %1$s</string>
+    <string name="pointspromo_weekly_pending">تُضاف عند أول استخدام لـ Huanger هذا الأسبوع</string>
+    <string name="pointspromo_weekly_expires">تنتهي %1$s الساعة 24:00</string>
+    <string name="pointspromo_daily_title">%1$s نقطة مجانية كل يوم</string>
+    <string name="pointspromo_daily_sub">تُضاف عند أول استخدام لـ Huanger كل يوم، وتنتهي الساعة 24:00 من اليوم نفسه</string>
+    <string name="pointspromo_daily_left">المتبقي اليوم %1$s</string>
+    <string name="pointspromo_signup_title">الحسابات الجديدة تحصل على %1$s نقطة</string>
+    <string name="pointspromo_signup_until">ينتهي العرض %1$s</string>
+    <string name="pointspromo_signup_left">نقاط التسجيل: المتبقي %1$s، تنتهي %2$s</string>
+    <plurals name="pointspromo_signup_sub">
+        <item quantity="zero">تُضاف عند أول تسجيل دخول للحسابات المسجلة خلال العرض، وصالحة لمدة %1$d يوم</item>
+        <item quantity="one">تُضاف عند أول تسجيل دخول للحسابات المسجلة خلال العرض، وصالحة لمدة %1$d يوم</item>
+        <item quantity="two">تُضاف عند أول تسجيل دخول للحسابات المسجلة خلال العرض، وصالحة لمدة %1$d يوم</item>
+        <item quantity="few">تُضاف عند أول تسجيل دخول للحسابات المسجلة خلال العرض، وصالحة لمدة %1$d أيام</item>
+        <item quantity="many">تُضاف عند أول تسجيل دخول للحسابات المسجلة خلال العرض، وصالحة لمدة %1$d يومًا</item>
+        <item quantity="other">تُضاف عند أول تسجيل دخول للحسابات المسجلة خلال العرض، وصالحة لمدة %1$d يوم</item>
+    </plurals>
+</resources>

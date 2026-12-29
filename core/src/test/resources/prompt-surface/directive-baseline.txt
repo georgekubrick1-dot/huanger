@@ -1,0 +1,6 @@
+# PromptDirectiveLintTest 的基线:白名单条目数(lines)和字节数(bytes,不含 # 注释行)只许减不许增,减了就改成新值;
+# feedback-bytes 是 feedback/ 两个文件的总字节上限(与 sizes.txt 的 feedback 同口径),迁移批合入后改成新值。
+# 要加白名单条目须附 ADR 编号,并在同一提交里删掉等量旧条目。F5 B11 起点 release/0.7.2.12 b64cb1044。
+lines: 9
+bytes: 1201
+feedback-bytes: 147871

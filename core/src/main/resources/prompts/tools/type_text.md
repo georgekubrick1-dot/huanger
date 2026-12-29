@@ -1,0 +1,1 @@
+Type full text in one call, replacing draft by default (replace=false appends). Target: focused field, ref+snapshotId, element, or x+y, or the @vN ref from {{find_visually}} (tapped first). pressEnter submits; {{clear_text}} clears. effect: readback/readbackMatches/residual_draft + done/small_change/no_effect/place_changed.

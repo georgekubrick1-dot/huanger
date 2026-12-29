@@ -1,0 +1,1 @@
+Search earlier-conversation task summaries (up to {{limit}} matches; space-AND keywords, optional app/since). For earlier turns of this conversation use history_read. Open steps via task_memory_read; verify live state.

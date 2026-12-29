@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- 0.7.1.2 设置拆分:任务运行里的确认与安全、确认卡超时;安全中心的应用权限、验证码 -->
+    <string name="work_group_confirm">确认与安全</string>
+    <string name="work_system_settings">允许更改系统设置</string>
+    <string name="work_system_settings_sub">授权框「允许」、系统开关不再先问。开启需长按确认</string>
+    <string name="work_card_wait">确认卡等待时长</string>
+    <string name="work_card_wait_sub">确认卡、先问卡等你选的最长时间</string>
+    <string name="work_card_wait_value">%1$s</string>
+    <string name="work_card_wait_seconds">%1$d 秒</string>
+    <string name="work_card_wait_minutes">%1$d 分钟</string>
+    <string name="work_card_timeout">超时后</string>
+    <string name="work_card_timeout_unanswered">按未回答</string>
+    <string name="work_card_timeout_unanswered_sub">只作废这一张卡，晃儿接着做不需要它的部分</string>
+    <string name="work_card_timeout_cancel">按任务取消</string>
+    <string name="work_card_timeout_cancel_sub">这次任务停下，交代停在哪一步</string>
+    <string name="settings_lab_group">功能开关</string>
+    <string name="app_perm_title">应用权限</string>
+    <string name="app_perm_sub">智能授权、应用授权列表、应用访问</string>
+    <string name="otp_switch_title">允许晃儿发送验证码</string>
+    <string name="otp_switch_sub">可点「获取验证码」，发出后在对话里弹验证卡</string>
+    <string name="app_perm_unknown_app">未识别的应用</string>
+    <string name="app_perm_scope_always">始终允许</string>
+    <string name="app_perm_scope_while">仅在使用期间允许</string>
+    <string name="app_perm_scope_once">仅限本次允许</string>
+    <string name="app_perm_scope_deny">拒绝</string>
+    <string name="app_perm_by_once">晃儿：允许点一次</string>
+    <string name="app_perm_by_always">晃儿：以后都允许</string>
+    <string name="app_perm_by_unlocked">晃儿：已解除限制</string>
+    <string name="app_perm_row_sub">%1$s · %2$s · %3$s</string>
+    <string name="app_perm_revoke_system">撤销</string>
+    <string name="app_perm_revoke_prompt">撤销%1$s应用的%2$s%3$s权限。</string>
+    <string name="askfirst_cat_sms_read">读验证码短信</string>
+    <string name="verify_card_title">验证码已发送</string>
+    <string name="verify_card_detail">%1$s发了验证码，晃儿从哪拿？</string>
+    <string name="verify_card_fill">填写验证码</string>
+    <string name="verify_card_read_once">本次允许读短信</string>
+    <string name="verify_card_read_always">以后都允许读短信</string>
+    <string name="verify_card_type_hint">请输入收到的验证码</string>
+    <string name="verify_card_note">验证码只填进这一个输入框；读短信只看发码后收到的那一条。</string>
+    <string name="app_perm_menu_access_sub">晃儿能对哪些应用操作手机</string>
+    <!-- 0.7.2.1 安全中心四模块、全部允许、任务运行使用习惯 -->
+    <string name="work_group_habits">使用习惯</string>
+    <string name="safety_mod_pay">付款安全</string>
+    <string name="safety_mod_op">操作安全</string>
+    <string name="safety_mod_op_note">晃儿在哪块屏上做、删东西和发验证码前先不先问你</string>
+    <string name="safety_mod_data">数据安全</string>
+    <string name="safety_mod_data_note">你的密码、记录和同步数据怎么保护</string>
+    <string name="safety_mod_app">应用安全</string>
+    <string name="safety_mod_app_note">晃儿替应用点过的授权、能操作哪些应用</string>
+    <string name="safety_askdel_explain">要删除提醒、闹钟、文件这类删了找不回的东西前，晃儿先停下问你。关掉后这一步不再先问。</string>
+    <string name="app_perm_all_title">全部允许</string>
+    <string name="app_perm_all_sub">所有应用的系统授权框「允许」、系统开关都不再先问。开启需长按确认</string>
+    <string name="app_perm_all_running">有任务在跑，先停下任务再开启</string>
+    <string name="app_perm_all_covered">已被「全部允许」覆盖</string>
+    <!-- 0.7.2.2 安全中心 › 应用权限 一页铺开:允许晃儿智能授权、应用授权列表、其他授权 -->
+    <string name="app_perm_smart_title">允许晃儿智能授权</string>
+    <string name="app_perm_smart_sub">允许晃儿根据App的场景判断进行最小化授权，比如地图、打车、点餐类软件，晃儿给它们授权位置</string>
+    <string name="app_perm_list_title">应用授权列表</string>
+    <string name="app_perm_list_sub">已授权、晃儿授权的、以后允许智能授权的</string>
+    <string name="app_perm_list_intro">按应用列出：系统里此刻已授予的权限（包括你自己给的）、其中晃儿替它点过允许的，以及晃儿以后可以自动替它授权的。</string>
+    <string name="app_perm_list_loading">正在读取应用…</string>
+    <string name="app_perm_list_empty">还没有可显示权限的应用。</string>
+    <string name="app_perm_list_none">无</string>
+    <string name="app_perm_list_granted">已授权</string>
+    <string name="app_perm_list_huanger">晃儿授权的</string>
+    <string name="app_perm_list_smart">以后允许智能授权的</string>
+    <string name="app_perm_other_label">其他授权</string>
+    <string name="app_perm_other_note">全部允许，以及你以前选过「以后都允许」的。撤销后下次又会先问你。</string>
+    <string name="app_perm_by_smart">晃儿：智能授权</string>
+</resources>

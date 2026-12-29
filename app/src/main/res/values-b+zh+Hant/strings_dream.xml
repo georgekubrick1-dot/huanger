@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="dream_tab">懂你</string>
+    <string name="dream_intro">晃兒在手機充電、閒置時每天整理一次:從做過的事裡歸納你的習慣(每條都帶依據),合併重複的記憶,清理很久沒用的。每一項都能撤銷。</string>
+    <string name="dream_off">定期整理已關閉,可在「設定 › 記憶」開啟。</string>
+    <string name="dream_no_points">點數不夠,這次沒有整理。補充點數後會在下次充電閒置時再試。</string>
+    <string name="dream_profile_title">我對你的了解</string>
+    <string name="dream_profile_empty">還沒有整理出來的習慣</string>
+    <string name="dream_evidence">依據:%1$s</string>
+    <string name="dream_profile_by_you">你或晃兒在任務裡記下的</string>
+    <string name="dream_running">正在整理…</string>
+    <string name="dream_now">立即整理一次</string>
+    <string name="dream_now_sub">用輕量模型,按實際用量扣點數</string>
+    <string name="dream_records_title">整理記錄</string>
+    <string name="dream_records_empty">還沒有整理過</string>
+    <string name="dream_dropped">丟掉無依據 %1$d 條、敏感 %2$d 條</string>
+    <string name="dream_hide_detail">收起明細</string>
+    <string name="dream_show_detail">看明細</string>
+    <string name="dream_undo_all">整體撤銷</string>
+    <string name="dream_undone_all">已全部撤銷</string>
+    <string name="dream_undone">已撤銷</string>
+    <string name="dream_undo_all_q">撤銷這次整理的全部變更?合併的記憶會拆回原樣,清理的記憶會放回來,新增的畫像會去掉。</string>
+    <string name="dream_trigger_manual">手動</string>
+    <string name="dream_trigger_auto">充電閒置時</string>
+    <string name="dream_summary">新增畫像 %1$d 條、合併 %2$d 組、清理 %3$d 條</string>
+    <string name="dream_skipped_points">點數不夠,略過</string>
+    <string name="dream_skipped_material">近 30 天沒有可整理的內容</string>
+    <string name="dream_skipped_model">沒有可用的模型</string>
+    <string name="dream_failed">這次沒整理成,下次再試</string>
+    <string name="dream_points_own">用自己的模型,不扣閒晃點數</string>
+    <string name="dream_points_none">沒有扣點數</string>
+    <string name="dream_points_pending">點數統計中…</string>
+    <string name="dream_points">本次用了 %1$s 點</string>
+    <string name="dream_change_profile">新增畫像:%1$s</string>
+    <string name="dream_change_merge">合併 %1$d 條為:%2$s</string>
+    <string name="dream_change_cleanup">清理:%1$s</string>
+    <string name="dream_cleanup_never">用過 %1$d 次,沒有最後使用時間</string>
+    <string name="dream_cleanup_detail">最後使用 %1$s,用過 %2$d 次</string>
+    <string name="memory_settings_title">記憶</string>
+    <string name="memory_settings_sub">記憶、學技能、定期整理的開關</string>
+    <string name="dream_switch">定期整理</string>
+    <string name="dream_switch_sub">手機充電、閒置時每天整理一次,扣少量點數</string>
+    <string name="memory_tasks_off_in_settings">「記住做過的事」已在設定 › 記憶裡關閉</string>
+</resources>

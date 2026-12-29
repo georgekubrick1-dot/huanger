@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="conversation_export">导出</string>
+    <string name="conversation_export_title">导出对话</string>
+    <string name="conversation_export_pdf">PDF</string>
+    <string name="conversation_export_pdf_note">把对话正文排成页面，交给系统打印，在打印界面选「另存为 PDF」。只含你和晃儿说的话，不含操作记录和截图；不上传。</string>
+    <string name="conversation_export_zip">完整记录（ZIP）</string>
+    <string name="conversation_export_go">导出</string>
+    <string name="conversation_export_you">我</string>
+    <string name="conversation_export_agent">晃儿</string>
+    <string name="conversation_export_at">导出于 %1$s</string>
+    <string name="conversation_export_empty">这个对话还没有可导出的消息</string>
+</resources>

@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- 奖励弹窗(0.6.16):注册送会员到账提醒 + 会员升级,共用 RewardDialog 外观 -->
+    <string name="signup_welcome_eyebrow">新人礼物，已到账</string>
+    <string name="signup_welcome_title">欢迎来闲晃</string>
+    <string name="signup_welcome_name_lite">已送你 %1$d 天轻享会员</string>
+    <string name="signup_welcome_name_member">已送你 %1$d 天会员</string>
+    <string name="signup_welcome_until">有效期至 %1$s</string>
+    <string name="signup_welcome_hint">会员权益和每月点数已经可以用了</string>
+    <string name="signup_welcome_ok">知道了</string>
+    <string name="signup_welcome_benefits">去看看会员权益</string>
+    <string name="signup_welcome_card_tier_lite">轻享会员</string>
+    <string name="signup_welcome_card_days">%1$d 天</string>
+    <string name="levelup_eyebrow">新的里程，已点亮</string>
+    <string name="levelup_title">升级啦</string>
+    <string name="levelup_name">%1$s L%2$d</string>
+    <string name="levelup_desc">你走出的路，正在成为别人的方向</string>
+    <string name="levelup_also">同时升级：%1$s</string>
+    <string name="levelup_total">总等级</string>
+    <string name="levelup_ok">好的</string>
+    <string name="levelup_open">去看看</string>
+    <string name="levelup_separator">"、"</string>
+</resources>

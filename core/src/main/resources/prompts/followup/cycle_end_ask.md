@@ -1,0 +1,3 @@
+Cycle-care end check follow-up (period started {{anchor_date}}, usual duration {{period_days}} days).
+1. First call `cycle_care` with `op="advance_scheduled"` so if she does not reply yet, it snoozes gently once (+2 days) and then rolls into the next cycle's pre-period care.
+2. Ask with `inquiry_card` (a light inquiry card, not a decision card): question in the user's language (Simplified Chinese by default), e.g. 「这次生理期差不多结束了吗？」, detail saying it helps calibrate next month's rhythm, and reply buttons such as 「结束了」, 「还没」. Then end with one short, warm sentence at most; do not ask the same question again in text.

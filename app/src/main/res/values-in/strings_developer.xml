@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="dev_adaptive">Baca elemen dulu, gambar jika perlu</string>
+    <string name="dev_adaptive_sub">Tidak mengirim gambar jika pohon UI sudah cukup; menambahkan satu jika belum</string>
+    <string name="dev_inline">Kembalikan perubahan layar setelah tindakan</string>
+    <string name="dev_inline_sub">Melirik layar setelah tiap tindakan, jadi tidak perlu pembacaan terpisah</string>
+    <string name="dev_batch">Kerjakan beberapa langkah jika yakin</string>
+    <string name="dev_batch_sub">Mengerjakan langkah yang pasti sekaligus tanpa berhenti bertanya ke model</string>
+    <string name="dev_deep_links">Buka halaman tujuan secara langsung</string>
+    <string name="dev_deep_links_sub">Memakai tautan untuk langsung ke halaman di dalam aplikasi, bukan mengetuk satu per satu</string>
+    <string name="dev_light">Langkah mudah diserahkan ke model ringan</string>
+    <string name="dev_light_sub">Model ringan yang lebih cepat mengerjakan langkah mudah; model utama menangani yang sulit</string>
+    <string name="dev_replay">Ulangi yang berhasil sebelumnya</string>
+    <string name="dev_replay_sub">Memutar ulang rute tersimpan untuk hal yang pernah dikerjakan; diserahkan kembali ke model jika tidak cocok</string>
+    <string name="dev_replay_auto">Ikuti daftar server</string>
+    <string name="dev_replay_auto_sub">Putar ulang rute hanya di aplikasi yang diizinkan server (bawaan)</string>
+    <string name="dev_replay_on">Putar ulang di semua aplikasi</string>
+    <string name="dev_replay_off">Jangan putar ulang</string>
+    <string name="dev_replay_off_sub">Matikan putar ulang di ponsel ini, termasuk aplikasi yang diizinkan</string>
+    <string name="dev_parallel">Jalankan obrolan secara paralel</string>
+    <string name="dev_parallel_sub">Tugas dari obrolan berbeda masing-masing mendapat layar virtual dan berjalan bersamaan</string>
+    <string name="dev_compaction">Ringkasan terstruktur untuk tugas panjang</string>
+    <string name="dev_compaction_sub">Saat banyak langkah perlu dipadatkan, mencatat tujuan, fakta, kemajuan, dan langkah berikutnya</string>
+    <string name="dev_rn_biz">Halaman bisnis dengan React Native</string>
+    <string name="dev_rn_biz_sub">Halaman yang sudah dipindah ke React Native memakai versi baru; matikan untuk kembali ke halaman lama</string>
+    <string name="dev_rn_gallery">Galeri komponen halaman bisnis</string>
+    <string name="dev_rn_gallery_sub">Semua komponen bersama React Native dalam mode terang dan gelap, untuk cek tangkapan layar</string>
+    <string name="dev_note">Pengaturan ini memengaruhi cara dan kecepatan kerja Xianhuang. Biasanya biarkan di nilai default.</string>
+    <string name="dev_grounding">Penentuan posisi visual terverifikasi</string>
+    <string name="dev_grounding_sub">Aktifkan setelah model visual %1$s teruji menemukan posisi dengan akurat; jika nonaktif, posisi yang ditandainya perlu bukti lain sebelum Xianhuang mengetuk.</string>
+    <string name="dev_speed">Kecepatan</string>
+    <string name="dev_experiments">Eksperimen</string>
+    <string name="dev_run_log">Catatan eksekusi</string>
+    <string name="dev_decision">Model keputusan</string>
+    <string name="dev_decision_off">Mati</string>
+    <string name="dev_decision_off_sub">Tidak dipakai; semua penilaian diserahkan ke model besar</string>
+    <string name="dev_decision_shadow">Bayangan</string>
+    <string name="dev_decision_shadow_sub">Model besar tetap memutuskan; model keputusan ikut ditanya dan kedua jawaban dicatat untuk dibandingkan</string>
+    <string name="dev_decision_on">Aktif</string>
+    <string name="dev_decision_on_sub">Jika model keputusan yakin, jawabannya langsung dipakai; jika tidak, model besar yang memutuskan</string>
+</resources>

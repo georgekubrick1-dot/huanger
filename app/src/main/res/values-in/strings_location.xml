@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="location_ask_title">Gunakan lokasi Anda?</string>
+    <string name="location_ask_places">Xianhuang memakai lokasi Anda untuk menentukan kota Anda dan menghitung jarak ke toko dan spot foto, dengan yang terdekat lebih dulu. Anda tetap bisa menjelajah tanpa lokasi dan memilih kota sendiri.</string>
+    <string name="location_ask_task">Tugas yang Anda berikan ke Xianhuang perlu tahu di mana Anda sekarang (tempat terdekat, rute, atau cuaca). Anda bisa melewati ini dan langsung memberi tahu Xianhuang di mana Anda.</string>
+    <string name="location_ask_general">Langkah ini memakai lokasi Anda saat ini. Anda tetap bisa memakai Xianhuang tanpa lokasi.</string>
+    <string name="location_ask_continue">Lanjutkan</string>
+    <string name="location_ask_decline">Tidak perlu</string>
+</resources>

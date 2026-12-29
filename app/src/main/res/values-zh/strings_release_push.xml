@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 新版本提醒(app.release)的系统通知与 App 内提示 -->
+<resources>
+    <string name="release_channel">新版本提醒</string>
+    <string name="release_channel_desc">闲晃发布新版本时提醒你</string>
+    <string name="release_notify_title">闲晃有新版本 %1$s</string>
+    <string name="release_notify_body">点一下查看更新内容并更新</string>
+    <string name="release_notify_force">当前版本已停止服务，请更新后继续使用。</string>
+    <!-- 0.6.17 版本更新浮层 -->
+    <string name="release_sheet_current">当前 %1$s</string>
+    <string name="release_sheet_whats_new">更新内容</string>
+    <string name="release_sheet_no_notes">修复问题，体验更顺手。</string>
+    <string name="release_sheet_checking">正在准备更新…</string>
+    <string name="release_sheet_update_now">立即更新</string>
+    <string name="release_sheet_later">稍后</string>
+    <string name="release_sheet_downloading">正在下载</string>
+    <string name="release_sheet_paused">已暂停，网络恢复后自动继续</string>
+    <string name="release_sheet_install_now">立即安装</string>
+    <string name="release_sheet_retry">重新下载</string>
+    <string name="release_sheet_up_to_date_body">你已经是 %1$s 或更新的版本。</string>
+    <string name="release_sheet_done">知道了</string>
+    <string name="release_sheet_open_site">去官网下载</string>
+    <string name="release_sheet_notify_off">打开通知，新版本第一时间告诉你</string>
+    <string name="release_sheet_title">发现新版本 %1$s</string>
+    <string name="release_sheet_size">安装包 %1$s</string>
+    <string name="release_headsup_title">让新版本提醒弹出来</string>
+    <string name="release_headsup_body">闲晃发布新版本时在屏幕顶部弹出提醒，不会错过。</string>
+</resources>

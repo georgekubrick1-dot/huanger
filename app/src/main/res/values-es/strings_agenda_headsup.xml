@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 0.6.17 生成安排时申请安排提醒的悬浮(横幅)通知 -->
+<resources>
+    <string name="channel_agenda">Recordatorios de planes</string>
+    <string name="notif_agenda_when">Cuando llega la hora de algo que planeaste</string>
+    <string name="agenda_headsup_title">Haz que los recordatorios de planes aparezcan en pantalla</string>
+    <string name="agenda_headsup_body">Cuando llega la hora de algo que planeaste, el recordatorio aparece en la parte superior de la pantalla para que no se te pase.</string>
+    <string name="agenda_headsup_hint_permission">Toca «Activar» y permite que Xianhuang envíe notificaciones.</string>
+    <string name="agenda_headsup_hint_app">Toca «Activar» y activa «Permitir notificaciones» para Xianhuang.</string>
+    <string name="agenda_headsup_hint_channel">Toca «Activar» y activa «%1$s» en «%2$s».</string>
+    <string name="agenda_headsup_hint_brand">Si un recordatorio no apareció en la parte superior de la pantalla, toca «Echar un vistazo» y activa «%1$s» en los ajustes de notificaciones de Xianhuang. Si ya está activado, no hace falta nada más.</string>
+    <string name="agenda_headsup_go">Activar</string>
+    <string name="agenda_headsup_later">Ahora no</string>
+    <string name="headsup_switch_xiaomi">Notificaciones flotantes</string>
+    <string name="headsup_switch_huawei">Banners</string>
+    <string name="headsup_switch_oppo">Notificaciones de banner</string>
+    <string name="headsup_switch_vivo">Notificaciones flotantes</string>
+    <string name="headsup_switch_samsung">Notificaciones emergentes</string>
+    <string name="headsup_switch_other">Mostrar en pantalla</string>
+    <string name="agenda_headsup_alarm_title">Recibe los recordatorios de planes a tiempo</string>
+    <string name="agenda_headsup_alarm_body">Xianhuang aún no tiene el permiso «Alarmas y recordatorios», así que los recordatorios de planes y el seguimiento de pedidos pueden llegar tarde o no llegar.</string>
+    <string name="agenda_headsup_hint_alarm">Toca «Activar» y activa «Permitir configurar alarmas y recordatorios». Es un interruptor distinto de «%1$s» en las notificaciones.</string>
+    <string name="agenda_headsup_brand_title">¿Apareció el recordatorio en pantalla?</string>
+    <string name="agenda_headsup_brand_body">Los ajustes de notificaciones que Xianhuang puede comprobar están activados; el interruptor «%1$s» no lo puede comprobar.</string>
+    <string name="agenda_headsup_look">Echar un vistazo</string>
+    <string name="agenda_headsup_ok">Entendido</string>
+    <!-- 跳系统设置后，无障碍浮层在要点的那一行旁边写的字（只画，不点） -->
+    <string name="settings_spot_hint">Toca aquí</string>
+    <string name="settings_spot_scroll_down">Desliza hacia abajo</string>
+    <string name="settings_spot_scroll_up">Desliza hacia arriba</string>
+    <string name="settings_spot_find">Busca «%1$s» en esta página</string>
+    <string name="settings_spot_missing">No se encontró «%1$s» en esta página; puede que haya que activarlo antes un nivel más arriba. Vuelve a Xianhuang y toca otra vez para ir allí.</string>
+</resources>

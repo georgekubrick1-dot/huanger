@@ -1,0 +1,44 @@
+{
+  "id": "flow-ctrip.train.search",
+  "template": "携程上看看明天下午武汉到长沙的高铁有哪几班，二等座多少钱",
+  "packageName": "ctrip.android.view",
+  "steps": [
+    {
+      "action": "launch",
+      "target": null,
+      "text": null,
+      "page": [],
+      "vars": {},
+      "note": null,
+      "name": null,
+      "resourceId": null,
+      "role": null,
+      "index": null,
+      "near": null,
+      "bounds": null,
+      "searchBox": false
+    },
+    {
+      "action": "tap",
+      "target": "火车票",
+      "text": null,
+      "page": [],
+      "vars": {},
+      "note": "then read: this is the 火车票 home; 出发/到达/日期 keep the LAST search, so set them first (选择出发城市/选择到达城市/选择出发日期; never tap the city names in the title bar), tick 高铁动车, then 查询. For 上午/下午/晚上 open 高级筛选 → 出发时间 → 06:00-12:00 / 12:00-18:00 / 18:00-24:00 → 确定. The FIRST screen after 确定 holds the earliest trains of the window and is the part most often lost: before any scroll, reply with a progress message starting 「起点：」 listing every row on it (车次 发车 ¥二等座; 「¥xx 起」 is the 二等座 price). Then scroll amount 2 and send 「续：」 with only new rows after each screen, until the window ends. Build the final answer by copying 起点 + every 续 in order — it must begin with the 起点 rows; if you no longer see the 起点 message, scroll back to the top and re-read before answering. If asked 有哪几班 in a window, also say how many there are. Read only: never tap 抢票, 预订 or a seat.",
+      "name": "火车票",
+      "resourceId": null,
+      "role": "ViewGroup",
+      "index": null,
+      "near": null,
+      "bounds": [
+        600,
+        100,
+        775,
+        171
+      ],
+      "searchBox": false
+    }
+  ],
+  "followable": false,
+  "cardId": "ctrip.train.search"
+}

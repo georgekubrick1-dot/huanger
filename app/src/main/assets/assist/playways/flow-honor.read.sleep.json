@@ -1,0 +1,88 @@
+{
+  "id": "flow-honor.read.sleep",
+  "template": "荣耀运动健康里看看我昨晚睡了多久",
+  "packageName": "com.hihonor.health",
+  "steps": [
+    {
+      "action": "launch",
+      "target": null,
+      "text": null,
+      "page": [],
+      "vars": {},
+      "note": null,
+      "name": null,
+      "resourceId": null,
+      "role": null,
+      "index": null,
+      "near": null,
+      "bounds": null,
+      "searchBox": false
+    },
+    {
+      "action": "tap",
+      "target": "我的",
+      "text": null,
+      "page": [
+        "所有数据"
+      ],
+      "vars": {},
+      "note": null,
+      "name": "我的",
+      "resourceId": null,
+      "role": "LinearLayout",
+      "index": null,
+      "near": null,
+      "bounds": [
+        750,
+        921,
+        999,
+        999
+      ],
+      "searchBox": false
+    },
+    {
+      "action": "tap",
+      "target": "所有数据",
+      "text": null,
+      "page": [
+        "睡眠"
+      ],
+      "vars": {},
+      "note": null,
+      "name": "所有数据",
+      "resourceId": null,
+      "role": "ViewGroup",
+      "index": null,
+      "near": null,
+      "bounds": [
+        32,
+        948,
+        967,
+        999
+      ],
+      "searchBox": false
+    },
+    {
+      "action": "tap",
+      "target": "睡眠",
+      "text": null,
+      "page": [],
+      "vars": {},
+      "note": "then read: the day view for today's date is last night's sleep; total duration is the big value under the date; 「无数据」 means no sleep was recorded — say so and answer now, do not page back day by day",
+      "name": "睡眠",
+      "resourceId": null,
+      "role": "ViewGroup",
+      "index": null,
+      "near": null,
+      "bounds": [
+        32,
+        190,
+        967,
+        254
+      ],
+      "searchBox": false
+    }
+  ],
+  "followable": false,
+  "cardId": "honor.read.sleep"
+}

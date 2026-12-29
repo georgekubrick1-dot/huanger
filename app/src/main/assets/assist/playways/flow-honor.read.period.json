@@ -1,0 +1,110 @@
+{
+  "id": "flow-honor.read.period",
+  "template": "荣耀运动健康上我的经期周期一般多少天，下次大概哪天来",
+  "packageName": "com.hihonor.health",
+  "steps": [
+    {
+      "action": "launch",
+      "target": null,
+      "text": null,
+      "page": [],
+      "vars": {},
+      "note": null,
+      "name": null,
+      "resourceId": null,
+      "role": null,
+      "index": null,
+      "near": null,
+      "bounds": null,
+      "searchBox": false
+    },
+    {
+      "action": "tap",
+      "target": "我的",
+      "text": null,
+      "page": [
+        "所有数据"
+      ],
+      "vars": {},
+      "note": null,
+      "name": "我的",
+      "resourceId": null,
+      "role": "LinearLayout",
+      "index": null,
+      "near": null,
+      "bounds": [
+        750,
+        921,
+        999,
+        999
+      ],
+      "searchBox": false
+    },
+    {
+      "action": "tap",
+      "target": "所有数据",
+      "text": null,
+      "page": [
+        "生理周期"
+      ],
+      "vars": {},
+      "note": null,
+      "name": "所有数据",
+      "resourceId": null,
+      "role": "ViewGroup",
+      "index": null,
+      "near": null,
+      "bounds": [
+        32,
+        948,
+        967,
+        999
+      ],
+      "searchBox": false
+    },
+    {
+      "action": "tap",
+      "target": "生理周期",
+      "text": null,
+      "page": [
+        "统计"
+      ],
+      "vars": {},
+      "note": null,
+      "name": "生理周期",
+      "resourceId": null,
+      "role": "ViewGroup",
+      "index": null,
+      "near": null,
+      "bounds": [
+        32,
+        634,
+        967,
+        697
+      ],
+      "searchBox": false
+    },
+    {
+      "action": "tap",
+      "target": "统计",
+      "text": null,
+      "page": [],
+      "vars": {},
+      "note": "then read: 平均周期 = cycle length",
+      "name": "统计",
+      "resourceId": null,
+      "role": "ImageView",
+      "index": null,
+      "near": null,
+      "bounds": [
+        78,
+        151,
+        143,
+        180
+      ],
+      "searchBox": false
+    }
+  ],
+  "followable": true,
+  "cardId": "honor.read.period"
+}

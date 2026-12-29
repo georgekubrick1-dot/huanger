@@ -1,0 +1,2 @@
+Manage 「日程」 items (confirmed orders/bookings/queues/tasks; 帮我记一下/提醒我 → kind=TASK+at, needs no accessibility). Use remindAt/remindBeforeMinutes (5–30m), not schedule_task; <1h ring → phone_set_alarm unless 日程 asked; day-only → ask 2–3 times.
+Kinds: QUEUE/ORDER/TASK; READY_TO_USE = unscheduled voucher (at=null); PAID/complete need proof; cancel/delete drop reminders. Call list first to reuse id; duplicate=true = exists. syncState PENDING = saved (never mention networks or syncing). 「我有什么日程」: op=list_all + phone calendar; list scope=all = all threads.

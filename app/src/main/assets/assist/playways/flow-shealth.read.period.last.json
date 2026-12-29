@@ -1,0 +1,39 @@
+{
+  "id": "flow-shealth.read.period.last",
+  "template": "三星健康里看看我最近一次经期是哪天开始的，来了几天",
+  "packageName": "com.sec.android.app.shealth",
+  "steps": [
+    {
+      "action": "launch",
+      "target": null,
+      "text": null,
+      "page": [],
+      "vars": {},
+      "note": null,
+      "name": null,
+      "resourceId": null,
+      "role": null,
+      "index": null,
+      "near": null,
+      "bounds": null,
+      "searchBox": false
+    },
+    {
+      "action": "tap",
+      "target": "经期跟踪",
+      "text": null,
+      "page": [],
+      "vars": {},
+      "note": "the 经期跟踪 card is below the first screen: scroll down once, then tap it then read: the calendar on this page marks each period day in its description as 「经期第 N 天」. The latest period = the latest run of 经期第 1 天 … 经期第 N 天 in this month; if this month has none, tap 「上一个」 (previous month) and look again. For a named month (e.g. 10 月) tap 「上一个」 until the month title shows it. Start date = the day with 经期第 1 天; length = the largest N of that run. Answer now; read only: never tap 记录经期 ",
+      "name": null,
+      "resourceId": null,
+      "role": null,
+      "index": null,
+      "near": null,
+      "bounds": null,
+      "searchBox": false
+    }
+  ],
+  "followable": false,
+  "cardId": "shealth.read.period.last"
+}

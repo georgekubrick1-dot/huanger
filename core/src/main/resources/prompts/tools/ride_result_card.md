@@ -1,0 +1,1 @@
+Show ride card for every ride-hailing app (e.g. 滴滴出行, 高德打车) once driver accepts (not waiting/cancelled). Copy verbatim, omit missing: status (default 司机已接单), platform, eta, distance, plate, pickup, dropoff, price, phoneTail (last 4 digits), screenshotId (int) + mapBox ([l,t,r,b] 0-999).

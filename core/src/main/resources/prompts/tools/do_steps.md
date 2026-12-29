@@ -1,0 +1,1 @@
+Run up to 20 same-screen actions (mixed_surface refused). Stops on failure, review, app switch, popup, or unmet wait (expect/expect_gone/expect_app/wait_stable; timeout_s=8). Pre-batch refs; outward acts (send/post/order/delete/pay) only last; charge taps prompt card.

@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- 账号与会员页「送点活动」(0.6.15):按后端 /me 的 pointsPromos 动态生成,不写死数额 -->
+    <string name="pointspromo_weekly_title">毎週初回利用で %1$s ポイント</string>
+    <string name="pointspromo_weekly_sub">毎週最初に使ったときに付与。日曜 24:00 に失効し、翌週へ繰り越されません</string>
+    <string name="pointspromo_weekly_left">今週の残り %1$s ポイント</string>
+    <string name="pointspromo_weekly_pending">今週最初に使ったときに付与されます</string>
+    <string name="pointspromo_weekly_expires">%1$s 24:00 に失効</string>
+    <string name="pointspromo_daily_title">毎日初回利用で %1$s ポイント</string>
+    <string name="pointspromo_daily_sub">毎日最初に使ったときに付与。当日 24:00 に失効します</string>
+    <string name="pointspromo_daily_left">今日の残り %1$s ポイント</string>
+    <string name="pointspromo_signup_title">新規登録で %1$s ポイント</string>
+    <string name="pointspromo_signup_until">%1$s まで</string>
+    <string name="pointspromo_signup_left">登録ポイントの残り %1$s、%2$s に失効</string>
+    <plurals name="pointspromo_signup_sub">
+        <item quantity="other">キャンペーン期間中に登録した新しいアカウントに初回ログイン時に付与。%1$d 日間有効</item>
+    </plurals>
+</resources>

@@ -1,0 +1,1 @@
+Read a text file under /workspace or /opt/huanger/skills, by byte offset and limit. A cut never splits a character: the content ends on a whole character, and nextOffset is the offset for the next part (eof true: nothing more). Binary files return only their size and type; images are returned as images when you can see images.

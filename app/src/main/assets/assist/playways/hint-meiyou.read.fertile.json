@@ -1,0 +1,44 @@
+{
+  "id": "hint-meiyou.read.fertile",
+  "template": "美柚上我这个月的易孕期是哪几天",
+  "packageName": "com.lingan.seeyou",
+  "steps": [
+    {
+      "action": "launch",
+      "target": null,
+      "text": null,
+      "page": [],
+      "vars": {},
+      "note": null,
+      "name": null,
+      "resourceId": null,
+      "role": null,
+      "index": null,
+      "near": null,
+      "bounds": null,
+      "searchBox": false
+    },
+    {
+      "action": "tap",
+      "target": "日历",
+      "text": null,
+      "page": [],
+      "vars": {},
+      "note": "then read: this is the month calendar. The dates are only in the screenshot, not in the element list, so take one phone_screenshot. A purple flower above a date = 排卵日 D; dates whose NUMBER is purple (no fill) = 排卵期 i.e. 易孕期; pink-filled cells = 月经期/预测经期; green numbers are ordinary days. 易孕期 runs from 5 days before D to 4 days after D (美柚's own rule, 10 days, it may cross into the next month), and the purple numbers on the grid match it. To see another month, drag the grid sideways. Answer with the dates read from this calendar; cycle_care's ovulation date is its own estimate, not what 美柚 shows. Read only: never tap 月经来了 是/否, a date cell or 计划.",
+      "name": "日历",
+      "resourceId": null,
+      "role": "ViewGroup",
+      "index": null,
+      "near": null,
+      "bounds": [
+        200,
+        942,
+        400,
+        999
+      ],
+      "searchBox": false
+    }
+  ],
+  "followable": false,
+  "cardId": "meiyou.record"
+}

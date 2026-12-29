@@ -1,0 +1,88 @@
+{
+  "id": "flow-honor.read.workout",
+  "template": "荣耀运动健康里我最近一次运动是什么时候，做的什么",
+  "packageName": "com.hihonor.health",
+  "steps": [
+    {
+      "action": "launch",
+      "target": null,
+      "text": null,
+      "page": [],
+      "vars": {},
+      "note": null,
+      "name": null,
+      "resourceId": null,
+      "role": null,
+      "index": null,
+      "near": null,
+      "bounds": null,
+      "searchBox": false
+    },
+    {
+      "action": "tap",
+      "target": "我的",
+      "text": null,
+      "page": [
+        "所有数据"
+      ],
+      "vars": {},
+      "note": null,
+      "name": "我的",
+      "resourceId": null,
+      "role": "LinearLayout",
+      "index": null,
+      "near": null,
+      "bounds": [
+        750,
+        921,
+        999,
+        999
+      ],
+      "searchBox": false
+    },
+    {
+      "action": "tap",
+      "target": "所有数据",
+      "text": null,
+      "page": [
+        "运动记录"
+      ],
+      "vars": {},
+      "note": null,
+      "name": "所有数据",
+      "resourceId": null,
+      "role": "ViewGroup",
+      "index": null,
+      "near": null,
+      "bounds": [
+        32,
+        948,
+        967,
+        999
+      ],
+      "searchBox": false
+    },
+    {
+      "action": "tap",
+      "target": "运动记录",
+      "text": null,
+      "page": [],
+      "vars": {},
+      "note": "then read: this is 所有运动 (all sport types); under 全部 the first row is the latest workout (date, type); 「没有数据」 means there is no workout record — say so and answer now, no need to check other pages",
+      "name": "运动记录",
+      "resourceId": null,
+      "role": "ViewGroup",
+      "index": null,
+      "near": null,
+      "bounds": [
+        32,
+        819,
+        967,
+        883
+      ],
+      "searchBox": false
+    }
+  ],
+  "followable": false,
+  "cardId": "honor.read.workout"
+}

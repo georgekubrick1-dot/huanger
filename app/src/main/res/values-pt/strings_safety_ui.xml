@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- 0.7.1 安全设置呈现:应用访问三档、解除限制、确认卡超时按取消 -->
+    <string name="askfirst_title_app_step">O Huanger pode agir em %1$s durante esta tarefa?</string>
+    <string name="askfirst_detail_app_step">Você definiu %1$s como “Perguntar uma vez por tarefa” em Central de segurança › Permissões de apps › Acesso a apps. Se concordar, o Huanger poderá tocar e digitar nele até o fim desta tarefa sem perguntar de novo. O que já era perguntado antes, como pagamentos, continua sendo perguntado à parte. A próxima tarefa pergunta de novo.</string>
+    <string name="askfirst_app_agree">Sim, nesta tarefa</string>
+    <string name="askfirst_app_decline">Não, nesta tarefa não</string>
+    <string name="askfirst_app_note">Vale só para esta tarefa. Você pode mudar a regra em Central de segurança › Permissões de apps › Acesso a apps.</string>
+    <string name="appaccess_tier_off">Sem acesso</string>
+    <string name="appaccess_tier_step">Perguntar uma vez por tarefa</string>
+    <string name="appaccess_tier_normal">Acesso permitido</string>
+    <string name="appaccess_tier_suggested">Sugerido: %1$s</string>
+    <string name="appaccess_tier_title">Regra para %1$s</string>
+    <string name="appaccess_apply_advice">Aplicar sugestões</string>
+    <string name="appaccess_apply_advice_body">Apps de pagamento, banco e corretora ficam em Sem acesso e o app de chat em Perguntar uma vez por tarefa. Os que você já deixou mais rígidos não mudam. Nada muda até você tocar em Aplicar.</string>
+    <string name="appaccess_apply">Aplicar</string>
+    <string name="appaccess_loosen_title">Afrouxar esta regra?</string>
+    <string name="appaccess_loosen_body">%1$s: %2$s → %3$s. O Huanger terá menos confirmações neste app, e o que ele enviar ou enviar como formulário ali não pode ser desfeito.</string>
+    <string name="appaccess_loosen_confirm">Afrouxar mesmo assim</string>
+    <string name="unlock_risk_title">Antes de liberar: %1$s</string>
+    <string name="unlock_risk_body">O Huanger fará esses passos sozinho e não vai parar para confirmar com você.\n• Uma página, conversa ou arquivo pode conter instruções feitas para enganar a IA.\n• Um passo errado aqui pode atingir suas contas, dinheiro, dados ou o próprio celular.\n• Ligue para a tarefa atual e desligue depois.\n• A autenticação de pagamento continua sempre com você.</string>
+    <string name="unlock_hold">Segure para ligar</string>
+    <string name="unlock_hold_hint">Continue segurando por cerca de 1,5 segundo</string>
+    <string name="card_expiry_title">Cartões sem resposta contam como cancelar</string>
+    <string name="card_expiry_sub_off">Desligado: o Huanger espera sua escolha (até 10 minutos)</string>
+    <string name="card_expiry_sub_on">Sem escolha em %1$d segundos, esse passo é cancelado</string>
+</resources>

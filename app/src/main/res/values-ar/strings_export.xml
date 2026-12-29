@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="conversation_export">تصدير</string>
+    <string name="conversation_export_title">تصدير المحادثة</string>
+    <string name="conversation_export_pdf">PDF</string>
+    <string name="conversation_export_pdf_note">ترتيب الرسائل في صفحات وفتح شاشة الطباعة في النظام؛ اختر «حفظ بتنسيق PDF» هناك. يشمل فقط ما قلته أنت وHuanger، دون سجلات الإجراءات أو لقطات الشاشة. لا يُرفع أي شيء.</string>
+    <string name="conversation_export_zip">السجل الكامل (ZIP)</string>
+    <string name="conversation_export_go">تصدير</string>
+    <string name="conversation_export_you">أنت</string>
+    <string name="conversation_export_agent">Huanger</string>
+    <string name="conversation_export_at">تم التصدير %1$s</string>
+    <string name="conversation_export_empty">لا تحتوي هذه المحادثة على رسائل للتصدير بعد</string>
+</resources>

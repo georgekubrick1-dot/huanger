@@ -1,0 +1,84 @@
+{
+  "id": "flow-amap.ride.to",
+  "template": "高德地图打车去{destination}大概多少钱，最便宜的是哪种车，先别叫",
+  "packageName": "com.autonavi.minimap",
+  "steps": [
+    {
+      "action": "launch",
+      "target": null,
+      "text": null,
+      "page": [],
+      "vars": {},
+      "note": "Taxi tab first shows a 悦享模式 agreement sheet: tap 「暂不同意」 at its bottom (the text, not the close X). The destination box on the taxi home reads 「您要去哪儿」 — tap that row (not 你要去哪儿). The list under 请输入终点 often already has the place (e.g. 汉口站): tap it instead of typing; type only if it is not there. Next page 「选择你的目的地」 lists entrances with a blue 「在这下车」 on the first row: tap 「在这下车」 to reach the price list (已选N个车型). There the 经济型 row shows only a range: tap the small 「N/M ▼」 right after the word 经济型 (never the tick box on the right) and read the first concrete car under it (e.g. 曹操出行 预估 X 元) — that first row is the cheapest. Answer that car and price. Never tap 立即打车 and never change ticks.",
+      "name": null,
+      "resourceId": null,
+      "role": null,
+      "index": null,
+      "near": null,
+      "bounds": null,
+      "searchBox": false
+    },
+    {
+      "action": "tap",
+      "target": "打车",
+      "text": null,
+      "page": [],
+      "vars": {},
+      "note": null,
+      "name": null,
+      "resourceId": "tab_bar_item_parent",
+      "role": "RelativeLayout",
+      "index": 3,
+      "near": null,
+      "bounds": [
+        599,
+        948,
+        799,
+        1005
+      ],
+      "searchBox": false
+    },
+    {
+      "action": "tap",
+      "target": "您要去哪儿",
+      "text": null,
+      "page": [],
+      "vars": {},
+      "note": null,
+      "name": "您要去哪儿",
+      "resourceId": null,
+      "role": "ViewGroup",
+      "index": 33,
+      "near": null,
+      "bounds": [
+        58,
+        596,
+        940,
+        664
+      ],
+      "searchBox": false
+    },
+    {
+      "action": "type",
+      "target": "请输入终点",
+      "text": "{destination}",
+      "page": [],
+      "vars": {},
+      "note": "then read: pick the first suggestion, then tap 在这下车. On the price page the cheapest group (经济型) shows only a range: expand it (its ▼, not the group checkbox) and answer the cheapest concrete car in it (e.g. 曹操出行 X元). Never quote a group range or a 拼车 price; never tap 立即打车 or change ticks",
+      "name": "请输入终点",
+      "resourceId": null,
+      "role": "EditText",
+      "index": null,
+      "near": null,
+      "bounds": [
+        239,
+        65,
+        742,
+        112
+      ],
+      "searchBox": false
+    }
+  ],
+  "followable": false,
+  "cardId": "amap.ride.to"
+}

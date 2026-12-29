@@ -1,0 +1,66 @@
+{
+  "id": "flow-honor.read.steps.month",
+  "template": "荣耀运动健康上看看我这个月一共走了多少步，哪天走得最多",
+  "packageName": "com.hihonor.health",
+  "steps": [
+    {
+      "action": "launch",
+      "target": null,
+      "text": null,
+      "page": [],
+      "vars": {},
+      "note": null,
+      "name": null,
+      "resourceId": null,
+      "role": null,
+      "index": null,
+      "near": null,
+      "bounds": null,
+      "searchBox": false
+    },
+    {
+      "action": "tap",
+      "target": "步数",
+      "text": null,
+      "page": [
+        "月"
+      ],
+      "vars": {},
+      "note": null,
+      "name": null,
+      "resourceId": null,
+      "role": "ViewGroup",
+      "index": null,
+      "near": null,
+      "bounds": [
+        32,
+        850,
+        967,
+        972
+      ],
+      "searchBox": false
+    },
+    {
+      "action": "tap",
+      "target": "月",
+      "text": null,
+      "page": [],
+      "vars": {},
+      "note": "then read: 步数总览 总步数 (tv_start_outline) is this month's total; the highest bar in the chart is the day with most steps; 「无数据」 means no steps were recorded — say so and answer now",
+      "name": "月",
+      "resourceId": null,
+      "role": "LinearLayout",
+      "index": null,
+      "near": null,
+      "bounds": [
+        500,
+        68,
+        630,
+        128
+      ],
+      "searchBox": false
+    }
+  ],
+  "followable": false,
+  "cardId": "honor.read.steps.month"
+}

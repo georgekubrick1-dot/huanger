@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="dev_adaptive">Ler os elementos primeiro, imagens quando precisar</string>
+    <string name="dev_adaptive_sub">Não envia imagens quando a árvore da interface basta; adiciona uma quando não basta</string>
+    <string name="dev_inline">Devolver as mudanças da tela após as ações</string>
+    <string name="dev_inline_sub">Dá uma olhada na tela após cada ação, evitando uma leitura separada</string>
+    <string name="dev_batch">Fazer vários passos quando tiver certeza</string>
+    <string name="dev_batch_sub">Faz passos certos de uma vez, sem parar para consultar o modelo</string>
+    <string name="dev_deep_links">Abrir direto a página de destino</string>
+    <string name="dev_deep_links_sub">Usa links para ir direto às páginas dentro dos apps, em vez de tocar passo a passo</string>
+    <string name="dev_light">Passos fáceis vão para o modelo leve</string>
+    <string name="dev_light_sub">O modelo leve, mais rápido, faz os passos fáceis; o modelo principal fica com os difíceis</string>
+    <string name="dev_replay">Repetir o que deu certo da última vez</string>
+    <string name="dev_replay_sub">Reproduz roteiros salvos de coisas já feitas; devolve ao modelo se não corresponderem</string>
+    <string name="dev_replay_auto">Seguir a lista do servidor</string>
+    <string name="dev_replay_auto_sub">Só reproduz roteiros em apps liberados pelo servidor (padrão)</string>
+    <string name="dev_replay_on">Reproduzir em todos os apps</string>
+    <string name="dev_replay_off">Nunca reproduzir</string>
+    <string name="dev_replay_off_sub">Desliga a reprodução neste telefone, mesmo em apps liberados</string>
+    <string name="dev_parallel">Executar conversas em paralelo</string>
+    <string name="dev_parallel_sub">As tarefas de conversas diferentes ganham cada uma uma tela virtual e rodam juntas</string>
+    <string name="dev_compaction">Resumos estruturados para tarefas longas</string>
+    <string name="dev_compaction_sub">Quando muitos passos precisam ser comprimidos, anota objetivo, fatos, progresso e próximo passo</string>
+    <string name="dev_rn_biz">Páginas de negócio em React Native</string>
+    <string name="dev_rn_biz_sub">As páginas já migradas para React Native usam a nova versão; desative para voltar às antigas</string>
+    <string name="dev_rn_gallery">Galeria de componentes das páginas de negócio</string>
+    <string name="dev_rn_gallery_sub">Todos os componentes compartilhados de React Native em claro e escuro, para conferir capturas</string>
+    <string name="dev_note">Estas opções afetam como e com que rapidez o Xianhuang trabalha. Normalmente, deixe nos valores padrão.</string>
+    <string name="dev_grounding">Localização visual verificada</string>
+    <string name="dev_grounding_sub">Ative depois de testar que o modelo de visão %1$s localiza as coisas com precisão; desligado, as posições que ele marca precisam de outra evidência antes de o Xianhuang tocar nelas.</string>
+    <string name="dev_speed">Velocidade</string>
+    <string name="dev_experiments">Experimentos</string>
+    <string name="dev_run_log">Registros de execução</string>
+    <string name="dev_decision">Modelo de decisão</string>
+    <string name="dev_decision_off">Desligado</string>
+    <string name="dev_decision_off_sub">Não é usado; todas as decisões ficam com o modelo grande</string>
+    <string name="dev_decision_shadow">Sombra</string>
+    <string name="dev_decision_shadow_sub">O modelo grande continua decidindo; o modelo de decisão também é consultado e as duas respostas são registradas para comparação</string>
+    <string name="dev_decision_on">Ligado</string>
+    <string name="dev_decision_on_sub">Quando o modelo de decisão tem certeza, a resposta dele é usada; caso contrário, decide o modelo grande</string>
+</resources>

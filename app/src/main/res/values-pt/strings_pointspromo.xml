@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- 账号与会员页「送点活动」(0.6.15):按后端 /me 的 pointsPromos 动态生成,不写死数额 -->
+    <string name="pointspromo_weekly_title">%1$s pontos grátis por semana</string>
+    <string name="pointspromo_weekly_sub">Creditados na primeira vez que você usa o Huanger na semana; expiram no domingo às 24:00 e não acumulam</string>
+    <string name="pointspromo_weekly_left">Restam %1$s nesta semana</string>
+    <string name="pointspromo_weekly_pending">Creditados na primeira vez que você usar o Huanger nesta semana</string>
+    <string name="pointspromo_weekly_expires">expiram em %1$s às 24:00</string>
+    <string name="pointspromo_daily_title">%1$s pontos grátis por dia</string>
+    <string name="pointspromo_daily_sub">Creditados na primeira vez que você usa o Huanger no dia; expiram às 24:00 do mesmo dia</string>
+    <string name="pointspromo_daily_left">Restam %1$s hoje</string>
+    <string name="pointspromo_signup_title">Contas novas ganham %1$s pontos</string>
+    <string name="pointspromo_signup_until">A oferta termina em %1$s</string>
+    <string name="pointspromo_signup_left">Pontos de cadastro: restam %1$s, expiram em %2$s</string>
+    <plurals name="pointspromo_signup_sub">
+        <item quantity="one">Creditados no primeiro login das contas criadas durante a oferta; válidos por %1$d dia</item>
+        <item quantity="many">Creditados no primeiro login das contas criadas durante a oferta; válidos por %1$d dias</item>
+        <item quantity="other">Creditados no primeiro login das contas criadas durante a oferta; válidos por %1$d dias</item>
+    </plurals>
+</resources>

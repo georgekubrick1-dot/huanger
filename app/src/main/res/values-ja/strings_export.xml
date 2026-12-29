@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="conversation_export">エクスポート</string>
+    <string name="conversation_export_title">チャットをエクスポート</string>
+    <string name="conversation_export_pdf">PDF</string>
+    <string name="conversation_export_pdf_note">メッセージをページに整えてシステムの印刷画面を開きます。そこで「PDF として保存」を選んでください。あなたと晃児の発言のみで、操作記録やスクリーンショットは含みません。アップロードはしません。</string>
+    <string name="conversation_export_zip">完全な記録（ZIP）</string>
+    <string name="conversation_export_go">エクスポート</string>
+    <string name="conversation_export_you">あなた</string>
+    <string name="conversation_export_agent">晃児</string>
+    <string name="conversation_export_at">エクスポート日時 %1$s</string>
+    <string name="conversation_export_empty">このチャットにはまだエクスポートできるメッセージがありません</string>
+</resources>

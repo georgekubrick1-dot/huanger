@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- 路书授权升到 lushu-v5(0.7.3.9:不设步数门槛,一步办成的也算路书、自动发到广场)后的重新同意弹窗;口语、只说要点,细节放到「了解更多」打开的隐私政策第六部分。上一轮是 0.7.3.7 的 lushu-v4(办成即上传) -->
+    <string name="rb_reconsent_title">路书分享有变化</string>
+    <string name="rb_reconsent_text">以后办成的事只要在 App 里点过、输过，哪怕只有一步，生成的路书也会自动发到路书广场。保存前会去掉你的个人信息，不带截图和其他聊天内容；分享的路书经我们验证后，也会用来让晃儿更会用各个 App。\n不想分享，随时可以在「设置 › 常用 › 路书分享」里关掉。点「暂不」，较短的路书就不自动发，办成后在结果下面问你。</string>
+    <string name="rb_reconsent_more">了解更多</string>
+    <string name="rb_reconsent_agree">同意</string>
+    <string name="rb_reconsent_later">暂不</string>
+</resources>

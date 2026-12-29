@@ -1,0 +1,1 @@
+Scroll & collect text.

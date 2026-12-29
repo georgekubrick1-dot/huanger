@@ -1,0 +1,1 @@
+Type full text in one call (replace=true default). Target: focused field, ref+snapshotId, element, or x/y/@vN on custom screens (match/point_not_typed; no_focus → point). pressEnter submits; effect gives readback/readbackMatches/residual_draft.

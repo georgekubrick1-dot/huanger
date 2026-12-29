@@ -1,0 +1,1 @@
+Read-only web search returning titles/links/snippets/dates (leads, not answers; open originals via web_read_page/web_navigate). search_disabled/search_daily_limit/out_of_credits last for the rest of this task (use web_navigate).

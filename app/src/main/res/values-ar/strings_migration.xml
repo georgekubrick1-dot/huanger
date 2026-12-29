@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- 包名迁移(ai.xianhuang.agent → xianhuang.mobile) -->
+    <string name="migrate_update_title">الانتقال إلى Xianhuang الجديد</string>
+    <string name="migrate_install_hint">تغيّر اسم حزمة Xianhuang. يُثبَّت الإصدار الجديد كتطبيق منفصل؛ افتحه وسجّل الدخول بعد التثبيت. لا تنتقل المحادثات المحفوظة على هذا الهاتف.</string>
+    <string name="migrate_ready_title">تم تثبيت Xianhuang الجديد</string>
+    <string name="migrate_ready_body">افتح Xianhuang الجديد وسجّل الدخول بالحساب نفسه. لن يتلقى هذا الإصدار القديم تحديثات بعد الآن؛ أزِل تثبيته حتى لا تتنافس نسختان على إمكانية الوصول والإشعارات. لا تنتقل المحادثات المحفوظة على هذا الهاتف.</string>
+    <string name="migrate_open_new">فتح الإصدار الجديد</string>
+    <string name="migrate_uninstall_old">إزالة الإصدار القديم</string>
+    <string name="migrate_offer_title">يتوفر Xianhuang جديد</string>
+    <string name="migrate_offer_body">لـ Xianhuang الجديد اسم حزمة مختلف، لذا يُثبَّت مرة واحدة كتطبيق منفصل. هل تريد تنزيله الآن؟</string>
+    <string name="migrate_offer_go">تنزيل</string>
+    <string name="legacy_left_title">إزالة Xianhuang القديم</string>
+    <string name="legacy_left_body">لا يزال Xianhuang القديم مثبتًا ولن يتلقى تحديثات. أزِل تثبيته حتى لا تتنافس نسختان على إمكانية الوصول والإشعارات. لا تنتقل محادثاته.</string>
+</resources>

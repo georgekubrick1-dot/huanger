@@ -1,0 +1,11 @@
+# 应用商店精简包(-Pstore)才用:这些 SDK 只参与编译、不打进包,引用它们的代码在商店包里走不到(见 docs/dev/store-build.md)
+-dontwarn com.tencent.mm.**
+-dontwarn com.alipay.**
+-dontwarn org.json.alipay.**
+-dontwarn com.mobile.auth.**
+-dontwarn com.nirvana.**
+-dontwarn com.cmic.**
+-dontwarn com.google.mlkit.**
+-dontwarn com.juggle.**
+-dontwarn com.amap.api.**
+-dontwarn com.autonavi.**

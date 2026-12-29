@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="ime_label">晃儿代打</string>
+    <string name="ime_not_a_keyboard">晃儿代打只在晃儿替你打字时用。换回你的输入法：</string>
+    <string name="ime_switch_keyboard">换输入法</string>
+</resources>

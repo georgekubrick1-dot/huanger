@@ -1,0 +1,66 @@
+{
+  "id": "flow-didi.ride.to",
+  "template": "用滴滴打车去{destination}，看看大概多少钱",
+  "packageName": "com.sdu.didi.psnger",
+  "steps": [
+    {
+      "action": "launch",
+      "target": null,
+      "text": null,
+      "page": [],
+      "vars": {},
+      "note": null,
+      "name": null,
+      "resourceId": null,
+      "role": null,
+      "index": null,
+      "near": null,
+      "bounds": null,
+      "searchBox": false
+    },
+    {
+      "action": "tap",
+      "target": "您想去哪里？",
+      "text": null,
+      "page": [
+        "请输入终点"
+      ],
+      "vars": {},
+      "note": null,
+      "name": "您想去哪里？",
+      "resourceId": "end_click_view",
+      "role": "View",
+      "index": null,
+      "near": null,
+      "bounds": [
+        62,
+        505,
+        936,
+        560
+      ],
+      "searchBox": false
+    },
+    {
+      "action": "type",
+      "target": "请输入终点",
+      "text": "{destination}",
+      "page": [],
+      "vars": {},
+      "note": null,
+      "name": "请输入终点",
+      "resourceId": "way_point_edit_search_address",
+      "role": "EditText",
+      "index": null,
+      "near": null,
+      "bounds": [
+        190,
+        64,
+        743,
+        104
+      ],
+      "searchBox": false
+    }
+  ],
+  "followable": true,
+  "cardId": "didi.ride.to"
+}

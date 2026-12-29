@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- 注销最终确认里的权益作废提醒(0.6.17,后端 ADR 0054);拼法见 AccountDeleteCopy -->
+    <string name="account_delete_final_title">确定注销？</string>
+    <string name="account_delete_checking">正在核对你的会员和点数…</string>
+    <string name="account_delete_generic">注销后，你的会员、全部点数、新人礼都将作废且不可恢复，已支付的订单不予退款。</string>
+    <string name="account_delete_item_member">你的%1$s（剩余 %2$d 天）</string>
+    <string name="account_delete_member_fallback">会员</string>
+    <string name="account_delete_item_points">全部 %1$s 点数</string>
+    <string name="account_delete_item_gift">新人礼</string>
+    <string name="account_delete_separator">、</string>
+    <string name="account_delete_forfeit_one">注销后，%1$s将作废且不可恢复。</string>
+    <string name="account_delete_forfeit_many">注销后，%1$s都将作废且不可恢复。</string>
+    <string name="account_delete_purchased">其中包括购买的 %1$s 点。</string>
+    <string name="account_delete_no_refund">已支付的订单不予退款。</string>
+    <string name="account_delete_nothing">你目前没有会员和点数，注销不会作废任何权益。</string>
+    <string name="account_delete_rejoin">同一手机号注销后重新注册，不会再送新人礼。</string>
+    <string name="account_delete_final_tail">7 天后账号和云端数据将被永久删除。</string>
+    <string name="account_delete_confirm_forfeit">放弃权益，确定注销</string>
+    <string name="account_delete_confirm">确定注销</string>
+</resources>

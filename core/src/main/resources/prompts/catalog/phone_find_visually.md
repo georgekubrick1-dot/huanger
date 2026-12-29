@@ -1,0 +1,1 @@
+Locate target by sight.

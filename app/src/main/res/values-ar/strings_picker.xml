@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="picker_today">اليوم</string>
+    <string name="picker_tomorrow">غدًا</string>
+    <string name="picker_month_day">%2$d/%1$d</string>
+    <string name="picker_year_month_day">%3$d/%2$d/%1$d</string>
+    <string name="picker_answer">%1$s (%2$s) %3$s</string>
+    <string name="picker_confirm">موافق</string>
+    <string name="picker_pick_time">اختر وقتًا</string>
+    <string name="picker_title">اختر وقتًا</string>
+    <string name="picker_date">التاريخ</string>
+    <string name="picker_hour">الساعة</string>
+    <string name="picker_minute">الدقيقة</string>
+</resources>

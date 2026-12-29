@@ -1,0 +1,1 @@
+Change one of 闲晃's own settings and return its new value. Takes exactly a key and a value from settings_list. Model, API keys, network access and deleting data are not settings here. Some changes take effect only for later tasks.

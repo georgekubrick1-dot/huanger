@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="dev_adaptive">قراءة العناصر أولاً والصور عند الحاجة</string>
+    <string name="dev_adaptive_sub">يتجنب إرسال الصور عندما تكفي شجرة واجهة المستخدم؛ ويضيف صورة عندما لا تكفي</string>
+    <string name="dev_inline">عرض تغييرات الشاشة بعد الإجراءات</string>
+    <string name="dev_inline_sub">يلقي نظرة على الشاشة بعد كل إجراء، بدلاً من إجراء قراءة منفصلة</string>
+    <string name="dev_batch">تنفيذ عدة خطوات عند التأكد</string>
+    <string name="dev_batch_sub">ينفذ بعض الخطوات دفعة واحدة من دون التوقف لسؤال النموذج</string>
+    <string name="dev_deep_links">فتح الصفحة المطلوبة مباشرة</string>
+    <string name="dev_deep_links_sub">يستخدم الروابط للانتقال مباشرة إلى صفحات داخل التطبيقات بدلاً من التنقل بالنقر</string>
+    <string name="dev_light">تنفيذ الخطوات السهلة بالنموذج الخفيف</string>
+    <string name="dev_light_sub">ينفذ النموذج الخفيف الأسرع الخطوات السهلة، ويتولى النموذج الرئيسي المهام الصعبة</string>
+    <string name="dev_replay">تكرار ما نجح في المرة السابقة</string>
+    <string name="dev_replay_sub">يعيد تشغيل المسارات المحفوظة للمهام السابقة؛ ويعيد التحكم إلى النموذج إذا لم تتطابق</string>
+    <string name="dev_replay_auto">اتباع قائمة الخادم</string>
+    <string name="dev_replay_auto_sub">إعادة تشغيل المسارات فقط في التطبيقات التي سمح بها الخادم (افتراضي)</string>
+    <string name="dev_replay_on">إعادة التشغيل في كل التطبيقات</string>
+    <string name="dev_replay_off">عدم إعادة التشغيل</string>
+    <string name="dev_replay_off_sub">إيقاف إعادة التشغيل على هذا الهاتف حتى للتطبيقات المسموح بها</string>
+    <string name="dev_parallel">تشغيل المحادثات بالتوازي</string>
+    <string name="dev_parallel_sub">تحصل مهام المحادثات المختلفة على شاشة افتراضية لكل منها وتعمل معاً</string>
+    <string name="dev_compaction">ملخصات منظّمة للمهام الطويلة</string>
+    <string name="dev_compaction_sub">عند الحاجة إلى تلخيص خطوات كثيرة، تسجل الملاحظات الهدف والحقائق والتقدم والخطوة التالية</string>
+    <string name="dev_rn_biz">صفحات الأعمال بـ React Native</string>
+    <string name="dev_rn_biz_sub">تستخدم الصفحات المنقولة إلى React Native التنفيذ الجديد؛ أوقفه للعودة إلى الصفحات القديمة</string>
+    <string name="dev_rn_gallery">معرض مكونات صفحات الأعمال</string>
+    <string name="dev_rn_gallery_sub">جميع مكونات React Native المشتركة بالوضعين الفاتح والداكن، لفحص لقطات الشاشة</string>
+    <string name="dev_note">تؤثر هذه المفاتيح في طريقة عمل Xianhuang وسرعتها. يُفضّل عادةً إبقاؤها على الإعدادات الافتراضية.</string>
+    <string name="dev_grounding">تم التحقق من تحديد المواقع بالرؤية</string>
+    <string name="dev_grounding_sub">فعّل هذا الخيار بعد اختبار نموذج الرؤية %1$s للتأكد من دقته في تحديد العناصر؛ وعند إيقافه، تحتاج المواضع التي يحددها إلى أدلة أخرى قبل أن تنقر عليها Xianhuang.</string>
+    <string name="dev_speed">السرعة</string>
+    <string name="dev_experiments">التجارب</string>
+    <string name="dev_run_log">سجلات التشغيل</string>
+    <string name="dev_decision">نموذج القرار</string>
+    <string name="dev_decision_off">إيقاف</string>
+    <string name="dev_decision_off_sub">لا يُستخدم؛ كل الأحكام للنموذج الكبير</string>
+    <string name="dev_decision_shadow">ظل</string>
+    <string name="dev_decision_shadow_sub">يواصل النموذج الكبير اتخاذ القرار، ويُسأل نموذج القرار معه وتُسجَّل الإجابتان للمقارنة</string>
+    <string name="dev_decision_on">تشغيل</string>
+    <string name="dev_decision_on_sub">عندما يكون نموذج القرار واثقًا تُستخدم إجابته مباشرة، وإلا يقرر النموذج الكبير</string>
+</resources>

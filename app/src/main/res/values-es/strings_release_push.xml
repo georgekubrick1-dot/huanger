@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 新版本提醒(app.release)的系统通知与 App 内提示 -->
+<resources>
+    <string name="release_channel">Avisos de actualización</string>
+    <string name="release_channel_desc">Te avisa cuando hay una nueva versión de Xianhuang</string>
+    <string name="release_notify_title">Xianhuang %1$s ya está disponible</string>
+    <string name="release_notify_body">Toca para ver las novedades y actualizar</string>
+    <string name="release_notify_force">Esta versión ya no es compatible. Actualiza para seguir usando Xianhuang.</string>
+    <!-- 0.6.17 版本更新浮层 -->
+    <string name="release_sheet_current">Actual %1$s</string>
+    <string name="release_sheet_whats_new">Novedades</string>
+    <string name="release_sheet_no_notes">Correcciones y mejoras.</string>
+    <string name="release_sheet_checking">Preparando la actualización…</string>
+    <string name="release_sheet_update_now">Actualizar ahora</string>
+    <string name="release_sheet_later">Más tarde</string>
+    <string name="release_sheet_downloading">Descargando</string>
+    <string name="release_sheet_paused">En pausa, se reanudará automáticamente</string>
+    <string name="release_sheet_install_now">Instalar ahora</string>
+    <string name="release_sheet_retry">Descargar de nuevo</string>
+    <string name="release_sheet_up_to_date_body">Ya tienes la %1$s o una más reciente.</string>
+    <string name="release_sheet_done">Entendido</string>
+    <string name="release_sheet_open_site">Descargar desde la web</string>
+    <string name="release_sheet_notify_off">Activa las notificaciones para enterarte de las nuevas versiones al momento</string>
+    <string name="release_sheet_title">Nueva versión %1$s</string>
+    <string name="release_sheet_size">Instalador %1$s</string>
+    <string name="release_headsup_title">Haz que los avisos de actualización aparezcan en pantalla</string>
+    <string name="release_headsup_body">Cuando sale una nueva versión, el aviso aparece en la parte superior de la pantalla para que no se te pase.</string>
+</resources>

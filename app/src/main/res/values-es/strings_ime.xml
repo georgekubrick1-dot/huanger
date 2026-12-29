@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="ime_label">Escritura de Xianhuang</string>
+    <string name="ime_not_a_keyboard">Solo se usa mientras Xianhuang escribe por ti. Vuelve a tu teclado:</string>
+    <string name="ime_switch_keyboard">Cambiar teclado</string>
+</resources>

@@ -1,0 +1,12 @@
+{
+  "repository": "xianhuang",
+  "commit": "22af8d0d625127dd65434a2d8435128114e62c97",
+  "tokenVersion": "1.10.0",
+  "themePolicy": "light-dark",
+  "files": [
+    "packages/tokens/dist/tokens.ts",
+    "packages/ui-native/src/theme/theme-core.ts",
+    "packages/ui-native/src/theme/XhThemeProvider.tsx",
+    "packages/ui-native/src/theme/index.ts"
+  ]
+}

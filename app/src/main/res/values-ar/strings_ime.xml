@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="ime_label">كتابة Xianhuang</string>
+    <string name="ime_not_a_keyboard">تُستخدم فقط أثناء كتابة Xianhuang نيابةً عنك. عُد إلى لوحة مفاتيحك:</string>
+    <string name="ime_switch_keyboard">تبديل لوحة المفاتيح</string>
+</resources>

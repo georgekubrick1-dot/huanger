@@ -1,0 +1,1 @@
+Manage delivery/meal/group-deal follow-ups on 日程 (default on). op=create: post-order with exact eta + package/app/shop/items/orderId (~5m pre-ETA check + ~30m feedback; turned_off = off). op=cancel (group, keepFeedback); op=feedback (liked/shortlist/feedbackReason/quote); op=off/on (quote); op=status/list.

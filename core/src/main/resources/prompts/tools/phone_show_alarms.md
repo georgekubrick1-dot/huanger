@@ -1,0 +1,1 @@
+Open the phone clock alarm list. Use it to check alarms you set, or to change, switch off or delete an alarm: do that on the list with the screen tools. If it returns not_supported, open the clock app with phone_launch_app instead.

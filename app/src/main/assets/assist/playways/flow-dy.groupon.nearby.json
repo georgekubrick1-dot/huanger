@@ -1,0 +1,24 @@
+{
+  "id": "flow-dy.groupon.nearby",
+  "template": "抖音上附近有什么{query}团购，挑三个，哪家店、多少钱",
+  "packageName": "com.ss.android.ugc.aweme",
+  "steps": [
+    {
+      "action": "launch",
+      "target": null,
+      "text": null,
+      "page": [],
+      "vars": {},
+      "note": "fastest: phone_open_link snssdk1128://search?keyword={keyword} (package com.ss.android.ugc.aweme, fill {keyword} with this request's query); it lands on the results directly. if phone_open_link answers invalid_link, do not try links again: phone_launch_app, tap 「搜索」 at the top right, type the keyword, tap 「搜索」 — same results page. After the link: tap 「团购」 → 搜索结果·团购 — the 「团购」 tab right of 「综合」 in the results tab bar, not 综合 (综合 mixes videos and shops in two columns); then read: 团购 tab, sorted near-first. Take the first three shops in list order (do not re-sort by distance). Under each shop is a row of deals: name + ¥price, custom-drawn — read them from the screenshot. Every deal tile has a ¥ price; never answer 'price not shown'. One deal per shop: shop, deal, price. No deal details. Never tap 抢购/购买/领券.",
+      "name": null,
+      "resourceId": null,
+      "role": null,
+      "index": null,
+      "near": null,
+      "bounds": null,
+      "searchBox": false
+    }
+  ],
+  "followable": false,
+  "cardId": "dy.groupon.nearby"
+}

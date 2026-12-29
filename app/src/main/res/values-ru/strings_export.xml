@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="conversation_export">Экспорт</string>
+    <string name="conversation_export_title">Экспорт чата</string>
+    <string name="conversation_export_pdf">PDF</string>
+    <string name="conversation_export_pdf_note">Сообщения раскладываются по страницам и открывается системный экран печати; выберите «Сохранить как PDF». Только то, что сказали вы и Huanger, без записей действий и скриншотов. Ничего не загружается.</string>
+    <string name="conversation_export_zip">Полная запись (ZIP)</string>
+    <string name="conversation_export_go">Экспортировать</string>
+    <string name="conversation_export_you">Вы</string>
+    <string name="conversation_export_agent">Huanger</string>
+    <string name="conversation_export_at">Экспортировано %1$s</string>
+    <string name="conversation_export_empty">В этом чате пока нет сообщений для экспорта</string>
+</resources>

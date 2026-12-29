@@ -1,0 +1,110 @@
+{
+  "id": "flow-honor.read.period.last",
+  "template": "荣耀运动健康里看看我最近一次经期是哪天开始的，来了几天",
+  "packageName": "com.hihonor.health",
+  "steps": [
+    {
+      "action": "launch",
+      "target": null,
+      "text": null,
+      "page": [],
+      "vars": {},
+      "note": null,
+      "name": null,
+      "resourceId": null,
+      "role": null,
+      "index": null,
+      "near": null,
+      "bounds": null,
+      "searchBox": false
+    },
+    {
+      "action": "tap",
+      "target": "我的",
+      "text": null,
+      "page": [
+        "所有数据"
+      ],
+      "vars": {},
+      "note": null,
+      "name": "我的",
+      "resourceId": null,
+      "role": "LinearLayout",
+      "index": null,
+      "near": null,
+      "bounds": [
+        750,
+        921,
+        999,
+        999
+      ],
+      "searchBox": false
+    },
+    {
+      "action": "tap",
+      "target": "所有数据",
+      "text": null,
+      "page": [
+        "生理周期"
+      ],
+      "vars": {},
+      "note": null,
+      "name": "所有数据",
+      "resourceId": null,
+      "role": "ViewGroup",
+      "index": null,
+      "near": null,
+      "bounds": [
+        32,
+        948,
+        967,
+        999
+      ],
+      "searchBox": false
+    },
+    {
+      "action": "tap",
+      "target": "生理周期",
+      "text": null,
+      "page": [
+        "统计"
+      ],
+      "vars": {},
+      "note": null,
+      "name": "生理周期",
+      "resourceId": null,
+      "role": "ViewGroup",
+      "index": null,
+      "near": null,
+      "bounds": [
+        32,
+        634,
+        967,
+        697
+      ],
+      "searchBox": false
+    },
+    {
+      "action": "tap",
+      "target": "统计",
+      "text": null,
+      "page": [],
+      "vars": {},
+      "note": "then read: 历史记录 rows are newest first; row N is the N-th most recent period: its start date is the date before 「-」 in tv_date, and how many days it lasted is the 「N 天」 inside the pink bar under that row. The 「N 天」 at the right end of the row (tv_cycle) is the cycle length (start to next start), never the period days. Read only, never tap calendar days or the 经期开始了吗 switch",
+      "name": "统计",
+      "resourceId": null,
+      "role": "ImageView",
+      "index": null,
+      "near": null,
+      "bounds": [
+        78,
+        151,
+        143,
+        180
+      ],
+      "searchBox": false
+    }
+  ],
+  "followable": false,
+  "cardId": "honor.read.period.last"
+}

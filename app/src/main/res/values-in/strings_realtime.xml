@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="realtime_channel">Koneksi pesan</string>
+    <string name="realtime_channel_desc">Menjaga koneksi tetap terbuka agar pesan baru masuk saat aplikasi di latar belakang</string>
+    <string name="realtime_notif_title">Menerima pesan</string>
+    <string name="realtime_notif_body">Tetap terhubung untuk menerima pesan pribadi baru</string>
+    <string name="im_channel">Pesan pribadi</string>
+    <string name="im_channel_desc">Pesan pribadi baru dari orang lain</string>
+    <string name="im_send_failed">Gagal mengirim. Ketuk untuk mencoba lagi</string>
+    <string name="im_peer_unavailable">Pengguna ini tidak tersedia. Kamu belum bisa mengirim pesan</string>
+    <string name="im_conversation_closed">Percakapan ini sudah ditutup</string>
+</resources>

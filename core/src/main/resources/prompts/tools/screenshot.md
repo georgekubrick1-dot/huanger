@@ -1,0 +1,1 @@
+Capture the current screen as an image. A whole screen is scaled down; with `region`, that part comes back at full resolution. Use `region` to read small text or a chart, and to see which tab, date or sort option is the chosen one when the elements do not say. Positions used in other tools stay those of the whole screen.

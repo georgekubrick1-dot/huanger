@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- 弹系统定位授权框之前的说明框(LocationPermissionActivity):按用途说一句要位置做什么 -->
+    <string name="location_ask_title">要用一下你的位置</string>
+    <string name="location_ask_places">闲晃用你的位置定所在的城市，算店和机位离你多远、把近的排在前面。不给也能逛，城市可以自己选。</string>
+    <string name="location_ask_task">你交给晃儿的事要知道你现在在哪（附近、路线、天气这类）。不给也行，直接告诉晃儿你在哪就可以。</string>
+    <string name="location_ask_general">这一步要用你现在的位置。不给也能继续用闲晃。</string>
+    <string name="location_ask_continue">继续</string>
+    <string name="location_ask_decline">不用</string>
+</resources>

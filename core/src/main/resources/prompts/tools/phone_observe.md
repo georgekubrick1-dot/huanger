@@ -1,0 +1,1 @@
+Read virtual display: app, elements, window tree, screenshotId (an integer): it only names this screen for view_past_screens and ride_result_card, never an element. Pass ref+snapshotId to {{tap}}; on partial/unusable treeQuality use OCR or {{screenshot}}/{{find_visually}}.

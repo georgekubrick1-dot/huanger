@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="location_ask_title">Использовать ваше местоположение?</string>
+    <string name="location_ask_places">Xianhuang использует ваше местоположение, чтобы выбрать ваш город и посчитать расстояние до заведений и мест для съёмки, показывая ближайшие первыми. Можно обойтись без этого и выбрать город самостоятельно.</string>
+    <string name="location_ask_task">Для задачи, которую вы дали Xianhuang, нужно знать, где вы сейчас (места рядом, маршруты, погода). Можно пропустить и просто сказать Xianhuang, где вы.</string>
+    <string name="location_ask_general">На этом шаге используется ваше текущее местоположение. Xianhuang можно пользоваться и без него.</string>
+    <string name="location_ask_continue">Продолжить</string>
+    <string name="location_ask_decline">Не нужно</string>
+</resources>

@@ -1,0 +1,44 @@
+{
+  "id": "flow-ali.read.member",
+  "template": "我支付宝会员有多少积分，现在是什么等级",
+  "packageName": "com.eg.android.AlipayGphone",
+  "steps": [
+    {
+      "action": "launch",
+      "target": null,
+      "text": null,
+      "page": [],
+      "vars": {},
+      "note": null,
+      "name": null,
+      "resourceId": null,
+      "role": null,
+      "index": null,
+      "near": null,
+      "bounds": null,
+      "searchBox": false
+    },
+    {
+      "action": "tap",
+      "target": "我的",
+      "text": null,
+      "page": [],
+      "vars": {},
+      "note": "then read: 引擎点不了「支付宝会员」(含「支付」二字，客户端永不点)，交还模型：点「我的」页「支付宝会员」这一行进会员页；等级 = 会员等级页顶部图片名「X会员」（如大众会员）；再返回会员首页看「我的积分 N」。「N积分待领取」不算已有积分，不点领取、不兑换",
+      "name": "我的",
+      "resourceId": null,
+      "role": "FrameLayout",
+      "index": null,
+      "near": null,
+      "bounds": [
+        800,
+        934,
+        999,
+        999
+      ],
+      "searchBox": false
+    }
+  ],
+  "followable": false,
+  "cardId": "ali.read.member"
+}

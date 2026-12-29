@@ -1,0 +1,132 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="calls_title">AI phone calls</string>
+    <string name="calls_settings_sub">Let Huanger make calls to confirm things for you</string>
+    <string name="calls_intro">When this is on, give Huanger a number and what to confirm in a chat; it places the call on this phone\'s SIM, asks the questions and organizes the result. It asks you before every call. Huanger tells the other party that it is an AI assistant and that the call is recorded. Carrier charges apply.</string>
+    <string name="calls_enable">AI phone calls</string>
+    <string name="calls_enable_sub">Offer phone calls in tasks</string>
+    <string name="calls_record">Record calls</string>
+    <string name="calls_record_sub">Record both sides, encrypted on this phone, for playback and export</string>
+    <string name="calls_checks">Checklist</string>
+    <string name="calls_check_phone_permission">Phone permission</string>
+    <string name="calls_check_notifications">Notifications</string>
+    <string name="calls_check_helper">Built-in helper connected</string>
+    <string name="calls_check_companion">Call companion registered</string>
+    <string name="calls_check_voice">Voice</string>
+    <string name="calls_check_audio">Call audio</string>
+    <string name="calls_check_ok">Ready</string>
+    <string name="calls_check_fix">Fix</string>
+    <string name="calls_check_checking">Checking…</string>
+    <string name="calls_check_helper_hint">Connect the built-in helper in Settings › Phone operation</string>
+    <string name="calls_check_companion_hint">Tap to register through the built-in helper; redone automatically after a restart</string>
+    <string name="calls_check_companion_unsupported">Not supported on this phone or user profile</string>
+    <string name="calls_check_voice_hint">Sign in and go online to use the cloud voice, or install a voice in the system text-to-speech settings</string>
+    <string name="calls_voice">Voice</string>
+    <string name="calls_voice_zh">Chinese voice</string>
+    <string name="calls_voice_en">English voice</string>
+    <string name="calls_voice_default">Default</string>
+    <string name="calls_voice_female">Female</string>
+    <string name="calls_voice_male">Male</string>
+    <string name="calls_voice_preview">Listen</string>
+    <string name="calls_voice_preview_failed">Could not play the sample</string>
+    <string name="calls_voice_note">Speech on calls is synthesized on Xianhuang\'s servers. If that is unavailable, the phone\'s own voice is used.</string>
+    <string name="calls_detail_language">Language</string>
+    <string name="calls_lang_zh">Chinese</string>
+    <string name="calls_lang_en">English</string>
+    <string name="calls_detail_voice">Voice</string>
+    <string name="calls_voice_engine_backend">Cloud voice</string>
+    <string name="calls_voice_engine_system">Phone voice</string>
+    <string name="calls_voice_engine_mixed">Cloud voice, partly phone voice</string>
+    <string name="calls_check_audio_hint">Call audio cannot be bridged on this phone for now</string>
+    <string name="calls_check_audio_outdated">The built-in helper is from an older version; reopen Xianhuang and try again</string>
+    <string name="calls_fix_failed">Could not finish: %1$s</string>
+    <string name="calls_history">Call history</string>
+    <string name="calls_history_empty">No calls yet</string>
+    <string name="calls_detail_title">Call details</string>
+    <string name="calls_detail_goal">Purpose</string>
+    <string name="calls_detail_result">Result</string>
+    <string name="calls_detail_duration">%1$d s</string>
+    <string name="calls_detail_conclusion">Conclusion</string>
+    <string name="calls_detail_answers">Answers</string>
+    <string name="calls_detail_answered">Confirmed</string>
+    <string name="calls_detail_unconfirmed">Not confirmed</string>
+    <string name="calls_detail_callee_questions">Their questions</string>
+    <string name="calls_detail_q_answered">Answered</string>
+    <string name="calls_detail_q_pending">Not answered, to follow up</string>
+    <string name="calls_detail_follow_up">Follow-up needed</string>
+    <string name="calls_detail_transcript">Transcript</string>
+    <string name="calls_detail_speaker_ai">Huanger</string>
+    <string name="calls_detail_speaker_other">Other party</string>
+    <string name="calls_detail_recording">Recording</string>
+    <string name="calls_detail_no_recording">No recording for this call</string>
+    <string name="calls_detail_play">Play</string>
+    <string name="calls_detail_stop">Stop</string>
+    <string name="calls_detail_export">Export WAV</string>
+    <string name="calls_detail_delete">Delete this record</string>
+    <string name="calls_detail_delete_confirm">The transcript, summary and recording cannot be recovered after deletion.</string>
+    <string name="calls_status_completed">Completed</string>
+    <string name="calls_status_inconvenient">Not a good time</string>
+    <string name="calls_status_cut_off">Cut off</string>
+    <string name="calls_status_no_answer">No answer</string>
+    <string name="calls_status_hung_up">You hung up</string>
+    <string name="calls_status_taken_over">You took over</string>
+    <string name="calls_status_failed">Failed</string>
+    <string name="calls_notif_title">AI call %1$s</string>
+    <string name="calls_notif_dialing">Dialing…</string>
+    <string name="calls_notif_active">Huanger is on the call</string>
+    <string name="calls_notif_ending">Organizing the result…</string>
+    <!-- 对话里的通话卡 -->
+    <string name="calls_feed_ringing">Ringing…</string>
+    <string name="calls_feed_active">On the call</string>
+    <string name="calls_feed_ended">Call ended · %1$s</string>
+    <string name="calls_feed_speaker_ai">Assistant</string>
+    <string name="calls_feed_more">Show full transcript</string>
+    <string name="calls_feed_less">Show less</string>
+    <string name="calls_action_takeover">Take over</string>
+    <string name="calls_action_hangup">Hang up</string>
+    <string name="calls_action_delete">Delete</string>
+    <string name="calls_confirm_note">Every call needs your OK before it is placed.</string>
+    <!-- 工具给人看的名字 -->
+    <string name="tool_call_dial">Place a call</string>
+    <string name="tool_call_state">Call status</string>
+    <string name="tool_call_hangup">Hang up</string>
+    <string name="tool_call_takeover">Hand the call back to you</string>
+    <string name="confirm_action_call">Place a call</string>
+    <!-- 电话里念出来的话和整理结果里的固定说法:按通话语言(中文或英语)取,不随界面语言变;整理结果给用户看,只有中文 -->
+    <!-- 助手在电话里的名字(品牌名的取值入口):中文通话用 calls_assistant_name,英语通话用 calls_assistant_name_en;换品牌的构建覆盖这两条即可。
+         英语开场白不报名字,只说自己是 AI 助手、替谁打来 -->
+    <string name="calls_assistant_name" translatable="false">晃儿</string>
+    <string name="calls_assistant_name_en" translatable="false">Huanger</string>
+    <string name="calls_greeting" translatable="false">您好，我是 AI 助手%2$s，%1$s，通话会录音，请问现在方便吗？</string>
+    <string name="calls_greeting_default_clause" translatable="false">受机主委托，想跟您确认几个情况</string>
+    <string name="calls_line_nudge" translatable="false">喂，您好，请问能听到吗？</string>
+    <string name="calls_line_silence_bye" translatable="false">一直听不到您的声音，先不打扰了，再见。</string>
+    <string name="calls_line_fault_bye" translatable="false">不好意思，我这边出了点故障，只能先说到这里，打扰您了，再见。</string>
+    <string name="calls_line_closing" translatable="false">时间差不多了，今天先确认到这里，情况我会如实转达，谢谢您，再见。</string>
+    <string name="calls_greeting_en" translatable="false">Hi, this is an AI assistant. %1$s. This call is recorded. Is now a good time to talk?</string>
+    <string name="calls_greeting_default_clause_en" translatable="false">I\'m calling on behalf of the owner of this phone to confirm a few things</string>
+    <string name="calls_line_nudge_en" translatable="false">Hello? Can you hear me?</string>
+    <string name="calls_line_silence_bye_en" translatable="false">I can\'t hear anything on the line, so I\'ll let you go for now. Goodbye.</string>
+    <string name="calls_line_fault_bye_en" translatable="false">Sorry, something has gone wrong on my end, so I have to stop here. Thank you for your time. Goodbye.</string>
+    <string name="calls_line_closing_en" translatable="false">We\'re almost out of time, so I\'ll stop here. I\'ll pass along what you\'ve told me. Thank you, goodbye.</string>
+    <!-- 设置里试听音色念的话 -->
+    <string name="calls_voice_sample_zh" translatable="false">您好，我是 AI 助手%1$s，想跟您确认几个情况，请问现在方便吗？</string>
+    <string name="calls_voice_sample_en" translatable="false">Hi, this is an AI assistant. I\'m calling to confirm a few things. Is now a good time to talk?</string>
+    <string name="calls_note_not_connected" translatable="false">电话没有接通，没有问到</string>
+    <string name="calls_note_not_asked" translatable="false">没有听到对方说话，没有问到</string>
+    <string name="calls_note_taken_over" translatable="false">你接过去之前还没问到</string>
+    <string name="calls_note_summary_failed" translatable="false">整理没有完成，请看通话转写</string>
+    <string name="calls_conclusion_no_answer" translatable="false">电话没有接通。</string>
+    <string name="calls_conclusion_not_placed" translatable="false">电话没有打成。</string>
+    <string name="calls_conclusion_nothing_heard" translatable="false">电话接通了，但没有听到对方说话。</string>
+    <string name="calls_conclusion_summary_failed" translatable="false">电话已接通，整理没有完成，请看通话转写。</string>
+    <!-- 界面不是中文时,整理结果里的固定说法用英语 -->
+    <string name="calls_note_not_connected_en" translatable="false">The call did not connect, so this was not asked</string>
+    <string name="calls_note_not_asked_en" translatable="false">The other person was not heard, so this was not asked</string>
+    <string name="calls_note_taken_over_en" translatable="false">Not asked before you took the call over</string>
+    <string name="calls_note_summary_failed_en" translatable="false">The summary could not be completed; see the transcript</string>
+    <string name="calls_conclusion_no_answer_en" translatable="false">The call was not answered.</string>
+    <string name="calls_conclusion_not_placed_en" translatable="false">The call could not be placed.</string>
+    <string name="calls_conclusion_nothing_heard_en" translatable="false">The call connected, but the other person was not heard.</string>
+    <string name="calls_conclusion_summary_failed_en" translatable="false">The call connected, but the summary could not be completed; see the transcript.</string>
+</resources>

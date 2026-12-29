@@ -1,0 +1,66 @@
+{
+  "id": "flow-ctrip.read.fav",
+  "template": "我携程上收藏了哪些酒店或景点",
+  "packageName": "ctrip.android.view",
+  "steps": [
+    {
+      "action": "launch",
+      "target": null,
+      "text": null,
+      "page": [],
+      "vars": {},
+      "note": null,
+      "name": null,
+      "resourceId": null,
+      "role": null,
+      "index": null,
+      "near": null,
+      "bounds": null,
+      "searchBox": false
+    },
+    {
+      "action": "tap",
+      "target": "我的",
+      "text": null,
+      "page": [
+        "收藏"
+      ],
+      "vars": {},
+      "note": null,
+      "name": "我的",
+      "resourceId": null,
+      "role": "ViewGroup",
+      "index": null,
+      "near": null,
+      "bounds": [
+        800,
+        937,
+        999,
+        999
+      ],
+      "searchBox": false
+    },
+    {
+      "action": "tap",
+      "target": "收藏",
+      "text": null,
+      "page": [],
+      "vars": {},
+      "note": "then read: 我的收藏 › 商品 › 全部 lists every saved item, each with a tag (酒店 / 景点) and a name. Scroll amount 2. After every screen send the new names as a progress message, numbering them on from the last number (1, 2, 3 …), skipping names already sent. Stop at 「没有更多收藏了」. The total you state MUST equal the last number you wrote; split it as 酒店 N + 景点 M (+ other such as 机票订阅, named separately) and check the parts add up. 已失效 / 满房 items still count. Read only: never tap the star, 管理 or 删除.",
+      "name": "收藏",
+      "resourceId": null,
+      "role": "TextView",
+      "index": null,
+      "near": null,
+      "bounds": [
+        119,
+        393,
+        181,
+        410
+      ],
+      "searchBox": false
+    }
+  ],
+  "followable": false,
+  "cardId": "ctrip.read.fav"
+}

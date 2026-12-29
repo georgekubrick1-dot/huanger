@@ -1,0 +1,24 @@
+{
+  "id": "flow-ele.goods.cheapest",
+  "template": "淘宝闪购上附近哪家超市的{query}最便宜，多少钱",
+  "packageName": "com.taobao.taobao",
+  "steps": [
+    {
+      "action": "launch",
+      "target": null,
+      "text": null,
+      "page": [],
+      "vars": {},
+      "note": "fastest: phone_open_link eleme://search?keyword={keyword} (package me.ele, fill {keyword} with this request's query); it lands on the results directly. tap the search box at the top of the home page — the words inside it (e.g. 奶茶) are a rotating placeholder, not a button; type the keyword, then tap 搜索. After the link: then read: this is the 淘宝闪购 search result list (超市 / 便利店 rows, each with its goods and ¥ prices). Compare the SAME kind of item across at least three shops: for 矿泉水 only 矿泉水 (纯净水 / 饮用水 is a different thing), for 鸡蛋 compare per egg or per 盒 with the count written. First write the candidates as numbers (shop, item, size, ¥ price), then pick the lowest. Answer: shop, item and size, price. Read only: never add t",
+      "name": null,
+      "resourceId": null,
+      "role": null,
+      "index": null,
+      "near": null,
+      "bounds": null,
+      "searchBox": false
+    }
+  ],
+  "followable": false,
+  "cardId": "ele.goods.cheapest"
+}

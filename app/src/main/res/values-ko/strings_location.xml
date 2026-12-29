@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="location_ask_title">위치 정보를 사용해도 될까요?</string>
+    <string name="location_ask_places">Xianhuang은 위치 정보로 지금 계신 도시를 정하고, 가게와 촬영 명소까지의 거리를 계산해 가까운 순으로 보여 드려요. 허용하지 않아도 둘러볼 수 있고, 도시는 직접 고를 수 있어요.</string>
+    <string name="location_ask_task">Xianhuang에게 맡기신 작업에 지금 계신 위치가 필요해요(주변 장소, 경로, 날씨 등). 허용하지 않고 Xianhuang에게 위치를 직접 알려 주셔도 돼요.</string>
+    <string name="location_ask_general">이 단계에서는 현재 위치를 사용해요. 허용하지 않아도 Xianhuang을 계속 쓸 수 있어요.</string>
+    <string name="location_ask_continue">계속</string>
+    <string name="location_ask_decline">괜찮아요</string>
+</resources>

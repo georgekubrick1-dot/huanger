@@ -1,0 +1,44 @@
+{
+  "id": "flow-mihealth.read.sport",
+  "template": "小米运动健康里我最近一次运动是什么时候，做的什么",
+  "packageName": "com.mi.health",
+  "steps": [
+    {
+      "action": "launch",
+      "target": null,
+      "text": null,
+      "page": [],
+      "vars": {},
+      "note": null,
+      "name": null,
+      "resourceId": null,
+      "role": null,
+      "index": null,
+      "near": null,
+      "bounds": null,
+      "searchBox": false
+    },
+    {
+      "action": "tap",
+      "target": "运动",
+      "text": null,
+      "page": [],
+      "vars": {},
+      "note": "then read: 运动页「运动记录」栏：写「暂无运动记录」= 没有运动记录，马上如实回答并收尾，不要再到别的页找；有记录就读第一条的日期和运动类型",
+      "name": "运动",
+      "resourceId": null,
+      "role": "LinearLayout",
+      "index": null,
+      "near": null,
+      "bounds": [
+        250,
+        925,
+        500,
+        999
+      ],
+      "searchBox": false
+    }
+  ],
+  "followable": false,
+  "cardId": "mihealth.read.sport"
+}

@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 录制路书(docs/dev/route-recording.md) -->
+<resources>
+    <string name="rb_recorded_share">Bagikan</string>
+    <string name="rb_done_recorded">Panduan rekaman dibagikan</string>
+    <string name="rec_notice_busy">Ada tugas yang berjalan. Rekam setelah selesai</string>
+    <string name="rec_confirm_card">Ini merekam langkah yang kamu peragakan sendiri menjadi buku rute.\nKonfirmasi yang akan direkam:\nAplikasi: %1$s\nTujuan: %2$s\nSelesai saat: %3$s\nBerhenti untuk konfirmasi di: %4$s\nAplikasi akan terbuka di layar kedua Xianhuang dan kamu mengoperasikannya sendiri di sana. Teks yang diketik, kata sandi, dan kode tidak disimpan. Setelah selesai, ketuk «Selesai merekam» di kiri atas untuk mengakhiri rekaman.</string>
+    <string name="rec_confirm_card_foreground">Ini merekam langkah yang kamu peragakan sendiri menjadi buku rute.\nKonfirmasi yang akan direkam:\nAplikasi: %1$s\nTujuan: %2$s\nSelesai saat: %3$s\nBerhenti untuk konfirmasi di: %4$s\nAplikasi akan terbuka di layar ponselmu dan kamu mengoperasikannya sendiri di sana. Teks yang diketik, kata sandi, dan kode tidak disimpan. Setelah selesai, ketuk «Selesai merekam» di kiri atas untuk mengakhiri rekaman.</string>
+    <string name="rec_offer_title">Rekaman selesai. Bagikan sebagai buku rute?</string>
+    <string name="rec_save_skill">Simpan titik konfirmasi sebagai keterampilan saya</string>
+    <string name="rec_save_skill_note">Membuat draf di “Menunggu”; baru dipakai setelah Anda menerimanya</string>
+    <string name="rec_save_skill_done">Ditambahkan ke “Menunggu” di halaman Keterampilan; baru dipakai setelah Anda menerimanya</string>
+</resources>

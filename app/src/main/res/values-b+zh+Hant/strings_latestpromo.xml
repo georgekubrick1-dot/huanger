@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- 账号与会员页「最新活动」与页尾账号操作(0.6.16):两条活动截至北京 2026-11-30 23:59:59,过后整块隐藏 -->
+    <string name="latestpromo_label">最新活動</string>
+    <string name="latestpromo_signup_member">首次註冊即送一個月輕享會員</string>
+    <string name="latestpromo_weekly">每週首次贈送 %1$s 點</string>
+    <string name="latestpromo_until">至 %1$s</string>
+    <string name="account_sign_out">登出</string>
+    <string name="account_delete">註銷帳號</string>
+</resources>

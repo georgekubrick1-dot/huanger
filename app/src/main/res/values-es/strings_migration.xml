@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- 包名迁移(ai.xianhuang.agent → xianhuang.mobile) -->
+    <string name="migrate_update_title">Pasar al nuevo Xianhuang</string>
+    <string name="migrate_install_hint">Xianhuang tiene un nuevo nombre de paquete. La nueva versión se instala como otra app; ábrela e inicia sesión cuando esté instalada. Los chats guardados en este teléfono no se trasladan.</string>
+    <string name="migrate_ready_title">El nuevo Xianhuang está instalado</string>
+    <string name="migrate_ready_body">Abre el nuevo Xianhuang e inicia sesión con la misma cuenta. Esta versión antigua ya no recibe actualizaciones; desinstálala para que dos copias no compitan por la accesibilidad y las notificaciones. Los chats guardados en este teléfono no se trasladan.</string>
+    <string name="migrate_open_new">Abrir la nueva versión</string>
+    <string name="migrate_uninstall_old">Desinstalar la versión antigua</string>
+    <string name="migrate_offer_title">Hay un nuevo Xianhuang</string>
+    <string name="migrate_offer_body">El nuevo Xianhuang tiene otro nombre de paquete y se instala una vez como app aparte. ¿Descargarlo ahora?</string>
+    <string name="migrate_offer_go">Descargar</string>
+    <string name="legacy_left_title">Desinstalar el Xianhuang antiguo</string>
+    <string name="legacy_left_body">El Xianhuang antiguo sigue instalado y ya no recibe actualizaciones. Desinstálalo para que dos copias no compitan por la accesibilidad y las notificaciones. Sus chats no se trasladan.</string>
+</resources>

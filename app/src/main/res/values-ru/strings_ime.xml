@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="ime_label">Ввод Xianhuang</string>
+    <string name="ime_not_a_keyboard">Используется, только пока Xianhuang печатает за вас. Вернуть свою клавиатуру:</string>
+    <string name="ime_switch_keyboard">Сменить клавиатуру</string>
+</resources>

@@ -1,0 +1,1 @@
+Stop 晃儿's voice on the call in progress and give the line back to the user: the AI stops listening and speaking, the handset microphone is unmuted, and the call stays connected for the user to continue in person on the phone's own call screen.

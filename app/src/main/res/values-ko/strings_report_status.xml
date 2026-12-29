@@ -1,0 +1,18 @@
+<resources>
+    <string name="devreport_sending">전송 중…</string>
+    <string name="devreport_already">이 기기에서 이미 신고한 대화입니다</string>
+    <string name="devreport_again_sub">지난 신고 이후 새 진행이 있습니다. 다시 신고할 수 있습니다</string>
+    <string name="devreport_success_copied">신고가 접수되었습니다. 대화 ID 복사됨: %1$s</string>
+    <string name="devreport_success_copy_failed">신고가 접수되었지만 복사하지 못했습니다. 대화 ID: %1$s</string>
+    <string name="devreport_copy_failed">대화 ID를 복사하지 못했습니다</string>
+    <string name="devreport_partial">기록은 업로드되었지만 신고 등록은 확인되지 않았습니다. 직접 재시도하세요: %1$s</string>
+    <string name="feedback_received">의견이 접수되었습니다. 감사합니다</string>
+    <string name="feedback_failed">보내지 못했습니다. 재시도하세요: %1$s</string>
+    <string name="feedback_title">셴황에 의견 보내기</string>
+    <string name="feedback_hint">어떤 문제가 있거나 어떤 기능이 필요한가요?</string>
+    <string name="feedback_send">보내기</string>
+    <string name="devreport_again_confirm_title">이 대화는 이미 신고했습니다. 다시 신고할까요?</string>
+    <string name="devreport_again_confirm_body">새 신고로 전송되며 새 신고 ID가 발급됩니다. 이전 신고는 그대로 유지됩니다. 아래에 보충 설명을 적을 수 있습니다.</string>
+    <string name="devreport_again_description_hint">보충 설명(선택): 이번에 확인해 줬으면 하는 점</string>
+    <string name="devreport_again_ok">다시 신고</string>
+</resources>

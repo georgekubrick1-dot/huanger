@@ -1,0 +1,149 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "properties": {
+    "routeId": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 64
+    },
+    "maxParticipants": {
+      "type": "integer",
+      "minimum": 2,
+      "maximum": 6,
+      "description": "Including the organizer, 2 to 6"
+    },
+    "perPersonPriceCents": {
+      "description": "Expected cost per person in fen (AA split); omit when unknown",
+      "type": "integer",
+      "minimum": 0,
+      "maximum": 10000000
+    },
+    "meetingPlace": {
+      "anyOf": [
+        {
+          "type": "object",
+          "properties": {
+            "entityType": {
+              "type": "string",
+              "enum": [
+                "shop",
+                "scenic",
+                "hotel"
+              ]
+            },
+            "entityId": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 64
+            }
+          },
+          "required": [
+            "entityType",
+            "entityId"
+          ],
+          "additionalProperties": false,
+          "description": "A place returned by a search tool"
+        },
+        {
+          "type": "object",
+          "properties": {
+            "name": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 120
+            },
+            "location": {
+              "type": "object",
+              "properties": {
+                "lat": {
+                  "type": "number",
+                  "minimum": -90,
+                  "maximum": 90,
+                  "description": "Latitude (GCJ-02)"
+                },
+                "lng": {
+                  "type": "number",
+                  "minimum": -180,
+                  "maximum": 180,
+                  "description": "Longitude (GCJ-02)"
+                }
+              },
+              "required": [
+                "lat",
+                "lng"
+              ],
+              "additionalProperties": false
+            }
+          },
+          "required": [
+            "name",
+            "location"
+          ],
+          "additionalProperties": false
+        }
+      ],
+      "description": "A place from a search result, or a named point with coordinates"
+    },
+    "meetingAt": {
+      "type": "string",
+      "format": "date-time",
+      "pattern": "^(?:(?:\\d\\d[2468][048]|\\d\\d[13579][26]|\\d\\d0[48]|[02468][048]00|[13579][26]00)-02-29|\\d{4}-(?:(?:0[13578]|1[02])-(?:0[1-9]|[12]\\d|3[01])|(?:0[469]|11)-(?:0[1-9]|[12]\\d|30)|(?:02)-(?:0[1-9]|1\\d|2[0-8])))T(?:(?:[01]\\d|2[0-3]):[0-5]\\d:[0-5]\\d(?:\\.\\d+)?(?:Z|([+-](?:[01]\\d|2[0-3]):[0-5]\\d)))$",
+      "description": "Meeting time"
+    },
+    "applyDeadlineAt": {
+      "type": "string",
+      "format": "date-time",
+      "pattern": "^(?:(?:\\d\\d[2468][048]|\\d\\d[13579][26]|\\d\\d0[48]|[02468][048]00|[13579][26]00)-02-29|\\d{4}-(?:(?:0[13578]|1[02])-(?:0[1-9]|[12]\\d|3[01])|(?:0[469]|11)-(?:0[1-9]|[12]\\d|30)|(?:02)-(?:0[1-9]|1\\d|2[0-8])))T(?:(?:[01]\\d|2[0-3]):[0-5]\\d:[0-5]\\d(?:\\.\\d+)?(?:Z|([+-](?:[01]\\d|2[0-3]):[0-5]\\d)))$",
+      "description": "Sign-up deadline, not later than meetingAt"
+    },
+    "requirements": {
+      "description": "Sign-up conditions in plain words",
+      "type": "string",
+      "maxLength": 200
+    },
+    "requiresApproval": {
+      "default": true,
+      "description": "Whether the organizer approves each applicant",
+      "type": "boolean"
+    },
+    "meetingNote": {
+      "description": "Meeting note for members: what to bring, how to find the group",
+      "type": "string",
+      "maxLength": 500
+    },
+    "costMode": {
+      "default": "SELF_PAY",
+      "description": "SELF_PAY = everyone pays at the shop; ORGANIZER_PAYS = organizer buys the marked stops first and members split the cost (group forms only when full)",
+      "type": "string",
+      "enum": [
+        "SELF_PAY",
+        "ORGANIZER_PAYS"
+      ]
+    },
+    "prepaidStops": {
+      "description": "Only for ORGANIZER_PAYS: node sortOrder values the organizer buys for everyone",
+      "maxItems": 12,
+      "type": "array",
+      "items": {
+        "type": "integer",
+        "minimum": 0,
+        "maximum": 11
+      }
+    },
+    "pricePerPersonCents": {
+      "description": "Only for ORGANIZER_PAYS: amount each person pays the organizer, in cents; default = total paid ÷ maxParticipants",
+      "type": "integer",
+      "minimum": 0,
+      "maximum": 10000000
+    }
+  },
+  "required": [
+    "routeId",
+    "maxParticipants",
+    "meetingPlace",
+    "meetingAt",
+    "applyDeadlineAt"
+  ],
+  "additionalProperties": false
+}

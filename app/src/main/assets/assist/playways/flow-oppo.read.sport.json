@@ -1,0 +1,44 @@
+{
+  "id": "flow-oppo.read.sport",
+  "template": "OPPO 健康里我最近一次运动是什么时候，做的什么",
+  "packageName": "com.heytap.health",
+  "steps": [
+    {
+      "action": "launch",
+      "target": null,
+      "text": null,
+      "page": [],
+      "vars": {},
+      "note": null,
+      "name": null,
+      "resourceId": null,
+      "role": null,
+      "index": null,
+      "near": null,
+      "bounds": null,
+      "searchBox": false
+    },
+    {
+      "action": "tap",
+      "target": "运动",
+      "text": null,
+      "page": [],
+      "vars": {},
+      "note": "then read: the 「最近运动」 card shows the latest workout (date, type, duration). 「暂无运动记录」 means there is none: tell the user plainly OPPO 健康 has no workout record. That is a complete answer, not a blocker: no hand_to_user, no end_not_done",
+      "name": "运动",
+      "resourceId": "app_navigation_sport",
+      "role": "Button",
+      "index": null,
+      "near": null,
+      "bounds": [
+        294,
+        904,
+        488,
+        964
+      ],
+      "searchBox": false
+    }
+  ],
+  "followable": false,
+  "cardId": "oppo.read.sport"
+}

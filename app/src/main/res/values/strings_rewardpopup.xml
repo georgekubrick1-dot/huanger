@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- 奖励弹窗(0.6.16):注册送会员到账提醒 + 会员升级,共用 RewardDialog 外观 -->
+    <string name="signup_welcome_eyebrow">Your welcome gift has arrived</string>
+    <string name="signup_welcome_title">Welcome!</string>
+    <string name="signup_welcome_name_lite">%1$d days of Lite membership</string>
+    <string name="signup_welcome_name_member">%1$d days of membership</string>
+    <string name="signup_welcome_until">Valid until %1$s</string>
+    <string name="signup_welcome_hint">Enjoy your membership perks and monthly points</string>
+    <string name="signup_welcome_ok">Got it</string>
+    <string name="signup_welcome_benefits">See member perks</string>
+    <string name="signup_welcome_card_tier_lite">Lite</string>
+    <string name="signup_welcome_card_days">%1$d days</string>
+    <string name="levelup_eyebrow">A new milestone unlocked</string>
+    <string name="levelup_title">Level up!</string>
+    <string name="levelup_name">%1$s L%2$d</string>
+    <string name="levelup_desc">The road you blazed is becoming someone else\'s way</string>
+    <string name="levelup_also">Also leveled up: %1$s</string>
+    <string name="levelup_total">Overall level</string>
+    <string name="levelup_ok">OK</string>
+    <string name="levelup_open">Take a look</string>
+    <string name="levelup_separator">", "</string>
+</resources>

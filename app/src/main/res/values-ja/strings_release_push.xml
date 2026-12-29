@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 新版本提醒(app.release)的系统通知与 App 内提示 -->
+<resources>
+    <string name="release_channel">新バージョンのお知らせ</string>
+    <string name="release_channel_desc">Xianhuang の新バージョンが出たときにお知らせします</string>
+    <string name="release_notify_title">Xianhuang %1$s が利用可能です</string>
+    <string name="release_notify_body">タップして更新内容を見る</string>
+    <string name="release_notify_force">このバージョンはサポートを終了しました。アップデートしてご利用ください。</string>
+    <!-- 0.6.17 版本更新浮层 -->
+    <string name="release_sheet_current">現在 %1$s</string>
+    <string name="release_sheet_whats_new">更新内容</string>
+    <string name="release_sheet_no_notes">不具合の修正と改善。</string>
+    <string name="release_sheet_checking">アップデートを準備中…</string>
+    <string name="release_sheet_update_now">今すぐ更新</string>
+    <string name="release_sheet_later">後で</string>
+    <string name="release_sheet_downloading">ダウンロード中</string>
+    <string name="release_sheet_paused">一時停止中。自動で再開します</string>
+    <string name="release_sheet_install_now">今すぐインストール</string>
+    <string name="release_sheet_retry">再ダウンロード</string>
+    <string name="release_sheet_up_to_date_body">すでに %1$s 以降です。</string>
+    <string name="release_sheet_done">OK</string>
+    <string name="release_sheet_open_site">公式サイトからダウンロード</string>
+    <string name="release_sheet_notify_off">通知をオンにすると新しいバージョンをすぐお知らせします</string>
+    <string name="release_sheet_title">新しいバージョン %1$s</string>
+    <string name="release_sheet_size">インストーラー %1$s</string>
+    <string name="release_headsup_title">アップデート通知をポップアップ表示</string>
+    <string name="release_headsup_body">新しいバージョンが出ると、画面上部に通知がポップアップ表示されるので見逃しません。</string>
+</resources>

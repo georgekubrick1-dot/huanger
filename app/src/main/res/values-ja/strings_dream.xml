@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="dream_tab">あなたを知る</string>
+    <string name="dream_intro">While your phone is charging and idle, Huanger tidies up once a day: it sums up your habits from what you did (each with evidence), merges duplicate memories and clears ones unused for a long time. Every change can be undone.</string>
+    <string name="dream_off">Daily tidy-up is off. Turn it on in Settings › Memory.</string>
+    <string name="dream_no_points">Not enough points, so no tidy-up this time. It will try again the next time the phone is charging and idle.</string>
+    <string name="dream_profile_title">What I know about you</string>
+    <string name="dream_profile_empty">No habits summed up yet</string>
+    <string name="dream_evidence">Evidence: %1$s</string>
+    <string name="dream_profile_by_you">Saved by you or Huanger during a task</string>
+    <string name="dream_running">Tidying up…</string>
+    <string name="dream_now">Tidy up now</string>
+    <string name="dream_now_sub">Uses the light model and charges points for actual usage</string>
+    <string name="dream_records_title">Tidy-up history</string>
+    <string name="dream_records_empty">No tidy-up yet</string>
+    <string name="dream_dropped">Dropped %1$d without evidence, %2$d sensitive</string>
+    <string name="dream_hide_detail">Hide details</string>
+    <string name="dream_show_detail">Show details</string>
+    <string name="dream_undo_all">Undo all</string>
+    <string name="dream_undone_all">All undone</string>
+    <string name="dream_undone">Undone</string>
+    <string name="dream_undo_all_q">Undo every change from this tidy-up? Merged memories are split back, cleared ones restored and new profile lines removed.</string>
+    <string name="dream_trigger_manual">Manual</string>
+    <string name="dream_trigger_auto">While charging and idle</string>
+    <string name="dream_summary">%1$d profile lines added, %2$d merged, %3$d cleared</string>
+    <string name="dream_skipped_points">Skipped: not enough points</string>
+    <string name="dream_skipped_material">Nothing to tidy from the last 30 days</string>
+    <string name="dream_skipped_model">No model available</string>
+    <string name="dream_failed">Did not finish this time; will retry</string>
+    <string name="dream_points_own">Your own model; no Xianhuang points used</string>
+    <string name="dream_points_none">No points used</string>
+    <string name="dream_points_pending">Counting points…</string>
+    <string name="dream_points">Used %1$s points</string>
+    <string name="dream_change_profile">Profile added: %1$s</string>
+    <string name="dream_change_merge">Merged %1$d into: %2$s</string>
+    <string name="dream_change_cleanup">Cleared: %1$s</string>
+    <string name="dream_cleanup_never">Used %1$d times; no last-use time</string>
+    <string name="dream_cleanup_detail">Last used %1$s; used %2$d times</string>
+    <string name="memory_settings_title">メモリー</string>
+    <string name="memory_settings_sub">Switches for memory, learning and daily tidy-up</string>
+    <string name="dream_switch">定期整理</string>
+    <string name="dream_switch_sub">Once a day while charging and idle; uses a few points</string>
+    <string name="memory_tasks_off_in_settings">Remember what I did is off in Settings › Memory</string>
+</resources>

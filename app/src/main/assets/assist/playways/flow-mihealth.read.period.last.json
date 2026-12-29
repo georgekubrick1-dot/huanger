@@ -1,0 +1,101 @@
+{
+  "id": "flow-mihealth.read.period.last",
+  "template": "小米运动健康里看看我最近一次经期是哪天开始的，来了几天",
+  "packageName": "com.mi.health",
+  "steps": [
+    {
+      "action": "launch",
+      "target": null,
+      "text": null,
+      "page": [],
+      "vars": {},
+      "note": null,
+      "name": null,
+      "resourceId": null,
+      "role": null,
+      "index": null,
+      "near": null,
+      "bounds": null,
+      "searchBox": false
+    },
+    {
+      "action": "scroll",
+      "target": null,
+      "text": "down",
+      "page": [],
+      "vars": {},
+      "note": null,
+      "name": null,
+      "resourceId": null,
+      "role": null,
+      "index": null,
+      "near": null,
+      "bounds": null,
+      "searchBox": false
+    },
+    {
+      "action": "tap",
+      "target": "女性健康",
+      "text": null,
+      "page": [],
+      "vars": {},
+      "note": null,
+      "name": null,
+      "resourceId": null,
+      "role": "LinearLayoutCompat",
+      "index": null,
+      "near": null,
+      "bounds": [
+        31,
+        420,
+        500,
+        682
+      ],
+      "searchBox": false
+    },
+    {
+      "action": "tap",
+      "target": "更多 ⋮",
+      "text": null,
+      "page": [
+        "经期历史"
+      ],
+      "vars": {},
+      "note": null,
+      "name": null,
+      "resourceId": null,
+      "role": "ImageView",
+      "index": null,
+      "near": null,
+      "bounds": [
+        864,
+        13,
+        949,
+        50
+      ],
+      "searchBox": false
+    },
+    {
+      "action": "tap",
+      "target": "经期历史",
+      "text": null,
+      "page": [],
+      "vars": {},
+      "note": "then read: 经期历史第一行 tv_title「M月D日-M月D日」的起始日 = 最近一次经期开始，同行 tv_end「N天」= 来了几天；照抄，不看月历数格子（月历周六、周日两列容易漏）。不点添加经期、标记结束",
+      "name": "经期历史",
+      "resourceId": null,
+      "role": "LinearLayout",
+      "index": null,
+      "near": null,
+      "bounds": [
+        440,
+        50,
+        949,
+        113
+      ],
+      "searchBox": false
+    }
+  ],
+  "followable": false,
+  "cardId": "mihealth.read.period.last"
+}

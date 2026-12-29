@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- 路书授权升到 lushu-v5(0.7.3.9:不设步数门槛,一步办成的也算路书、自动发到广场)后的重新同意弹窗;口语、只说要点,细节放到「了解更多」打开的隐私政策第六部分。上一轮是 0.7.3.7 的 lushu-v4(办成即上传) -->
+    <string name="rb_reconsent_title">Cambia cómo se comparten las guías</string>
+    <string name="rb_reconsent_text">A partir de ahora, la guía de cada tarea completada irá sola a la plaza de guías siempre que se haya tocado o escrito algo en una app, aunque sea una sola vez. Antes de guardar nada se quitan tus datos personales, no se incluyen capturas de pantalla ni tus otros chats, y después de revisarlas, las guías compartidas también ayudan a que Huanger use mejor las apps.\n¿No quieres compartir? Desactívalo cuando quieras en Ajustes › Frecuentes › Compartir guías de ruta. Si tocas «Ahora no», las guías más cortas no se publicarán solas y te preguntaremos al terminar la tarea.</string>
+    <string name="rb_reconsent_more">Más información</string>
+    <string name="rb_reconsent_agree">Aceptar</string>
+    <string name="rb_reconsent_later">Ahora no</string>
+</resources>

@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 新版本提醒(app.release)的系统通知与 App 内提示 -->
+<resources>
+    <string name="release_channel">Notifikasi pembaruan</string>
+    <string name="release_channel_desc">Memberi tahu saat versi baru Xianhuang dirilis</string>
+    <string name="release_notify_title">Xianhuang %1$s tersedia</string>
+    <string name="release_notify_body">Ketuk untuk melihat yang baru dan memperbarui</string>
+    <string name="release_notify_force">Versi ini tidak lagi didukung. Perbarui untuk terus menggunakan Xianhuang.</string>
+    <!-- 0.6.17 版本更新浮层 -->
+    <string name="release_sheet_current">Saat ini %1$s</string>
+    <string name="release_sheet_whats_new">Yang baru</string>
+    <string name="release_sheet_no_notes">Perbaikan dan peningkatan.</string>
+    <string name="release_sheet_checking">Menyiapkan pembaruan…</string>
+    <string name="release_sheet_update_now">Perbarui sekarang</string>
+    <string name="release_sheet_later">Nanti</string>
+    <string name="release_sheet_downloading">Mengunduh</string>
+    <string name="release_sheet_paused">Dijeda, akan lanjut otomatis</string>
+    <string name="release_sheet_install_now">Pasang sekarang</string>
+    <string name="release_sheet_retry">Unduh lagi</string>
+    <string name="release_sheet_up_to_date_body">Anda sudah memakai %1$s atau lebih baru.</string>
+    <string name="release_sheet_done">Oke</string>
+    <string name="release_sheet_open_site">Unduh dari situs web</string>
+    <string name="release_sheet_notify_off">Aktifkan notifikasi agar langsung tahu versi baru</string>
+    <string name="release_sheet_title">Versi baru %1$s</string>
+    <string name="release_sheet_size">Penginstal %1$s</string>
+    <string name="release_headsup_title">Biarkan pemberitahuan pembaruan muncul di layar</string>
+    <string name="release_headsup_body">Saat versi baru keluar, pemberitahuan muncul di bagian atas layar agar tidak terlewat.</string>
+</resources>

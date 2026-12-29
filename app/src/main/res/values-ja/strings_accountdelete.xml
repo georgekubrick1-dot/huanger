@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- 注销最终确认里的权益作废提醒(0.6.17,后端 ADR 0054);拼法见 AccountDeleteCopy -->
+    <string name="account_delete_final_title">アカウントを削除しますか？</string>
+    <string name="account_delete_checking">会員とポイントを確認しています…</string>
+    <string name="account_delete_generic">削除すると、会員、すべてのポイント、新規登録特典は無効になり、復元できません。支払い済みの注文は返金されません。</string>
+    <string name="account_delete_item_member">%1$s（残り %2$d 日）</string>
+    <string name="account_delete_member_fallback">会員</string>
+    <string name="account_delete_item_points">すべての %1$s ポイント</string>
+    <string name="account_delete_item_gift">新規登録特典</string>
+    <string name="account_delete_separator">、</string>
+    <string name="account_delete_forfeit_one">削除すると、%1$sは無効になり、復元できません。</string>
+    <string name="account_delete_forfeit_many">削除すると、%1$sはすべて無効になり、復元できません。</string>
+    <string name="account_delete_purchased">うち購入したポイントは %1$s ポイントです。</string>
+    <string name="account_delete_no_refund">支払い済みの注文は返金されません。</string>
+    <string name="account_delete_nothing">現在、会員もポイントもないため、無効になるものはありません。</string>
+    <string name="account_delete_rejoin">同じ電話番号で再登録しても、新規登録特典はもらえません。</string>
+    <string name="account_delete_final_tail">7 日後にアカウントとクラウドのデータは完全に削除されます。</string>
+    <string name="account_delete_confirm_forfeit">特典を放棄して削除</string>
+    <string name="account_delete_confirm">削除する</string>
+</resources>

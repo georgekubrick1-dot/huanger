@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- 路书授权升到 lushu-v5(0.7.3.9:不设步数门槛,一步办成的也算路书、自动发到广场)后的重新同意弹窗;口语、只说要点,细节放到「了解更多」打开的隐私政策第六部分。上一轮是 0.7.3.7 的 lushu-v4(办成即上传) -->
+    <string name="rb_reconsent_title">ルートガイド共有が変わります</string>
+    <string name="rb_reconsent_text">これからは、やり遂げたことはアプリで 1 回でもタップや入力をしていれば、ルートガイドとして自動で広場に載ります。保存する前に個人情報を取り除き、スクリーンショットやほかの会話は含めません。共有したルートガイドは、私たちが確認したうえで Huanger がアプリを上手に使えるようにするためにも使います。\n共有したくなければ、「設定 › よく使う項目 › ルートガイドの共有」でいつでもオフにできます。「今はしない」を押すと、短いルートガイドは自動公開せず、終わったあとに確認します。</string>
+    <string name="rb_reconsent_more">詳しく見る</string>
+    <string name="rb_reconsent_agree">同意する</string>
+    <string name="rb_reconsent_later">今はしない</string>
+</resources>

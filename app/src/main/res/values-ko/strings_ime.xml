@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="ime_label">Xianhuang 대신 입력</string>
+    <string name="ime_not_a_keyboard">Xianhuang가 대신 입력할 때만 써요. 원래 키보드로 바꾸기:</string>
+    <string name="ime_switch_keyboard">키보드 바꾸기</string>
+</resources>

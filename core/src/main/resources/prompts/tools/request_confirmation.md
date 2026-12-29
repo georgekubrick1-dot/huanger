@@ -1,0 +1,1 @@
+Ask the user to approve an action refused with confirmation_required (e.g. a donation or spending they never asked for). Give the payee, the item and the amount shown; after approval do only that step.

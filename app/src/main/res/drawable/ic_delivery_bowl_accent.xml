@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 外卖结果卡 DeliveryResultCard 左上角餐碗图标的橙色碗沿弧线(Figma 5229:23174 task-lunch-32 SVG 原坐标,颜色由代码 tint #FD6715)。 -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="32dp" android:height="35dp" android:viewportWidth="32" android:viewportHeight="35">
+    <path android:strokeColor="#FF000000" android:strokeWidth="1.29" android:strokeLineCap="round"
+        android:pathData="M3.88,15.37 C4.95,17.02 11.44,17.98 15.52,17.98 C19.78,17.98 25.7,17.02 27.15,15.37" />
+</vector>

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="location_ask_title">¿Usar tu ubicación?</string>
+    <string name="location_ask_places">Xianhuang usa tu ubicación para elegir tu ciudad y calcular a qué distancia están las tiendas y los lugares para fotos, con los más cercanos primero. Puedes explorar sin ella y elegir la ciudad tú mismo.</string>
+    <string name="location_ask_task">La tarea que le diste a Xianhuang necesita saber dónde estás (lugares cercanos, rutas o el tiempo). Puedes omitirlo y decirle a Xianhuang dónde estás.</string>
+    <string name="location_ask_general">Este paso usa tu ubicación actual. Puedes seguir usando Xianhuang sin ella.</string>
+    <string name="location_ask_continue">Continuar</string>
+    <string name="location_ask_decline">No, gracias</string>
+</resources>

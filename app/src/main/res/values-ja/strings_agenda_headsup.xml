@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 0.6.17 生成安排时申请安排提醒的悬浮(横幅)通知 -->
+<resources>
+    <string name="channel_agenda">予定のリマインダー</string>
+    <string name="notif_agenda_when">予定の時刻になったとき</string>
+    <string name="agenda_headsup_title">予定のリマインダーをポップアップ表示</string>
+    <string name="agenda_headsup_body">予定の時刻になると、画面上部にリマインダーがポップアップ表示されるので見逃しません。</string>
+    <string name="agenda_headsup_hint_permission">「オンにする」をタップし、Xianhuang の通知を許可してください。</string>
+    <string name="agenda_headsup_hint_app">「オンにする」をタップし、Xianhuang の「通知を許可」をオンにしてください。</string>
+    <string name="agenda_headsup_hint_channel">「オンにする」をタップし、「%2$s」の「%1$s」をオンにしてください。</string>
+    <string name="agenda_headsup_hint_brand">予定の時刻に画面上部にポップアップしなかった場合は、「確認する」をタップし、Xianhuang の通知設定で「%1$s」をオンにしてください。すでにオンなら何もしなくて大丈夫です。</string>
+    <string name="agenda_headsup_go">オンにする</string>
+    <string name="agenda_headsup_later">後で</string>
+    <string name="headsup_switch_xiaomi">フローティング通知</string>
+    <string name="headsup_switch_huawei">バナー通知</string>
+    <string name="headsup_switch_oppo">バナー通知</string>
+    <string name="headsup_switch_vivo">フローティング通知</string>
+    <string name="headsup_switch_samsung">ポップアップ通知</string>
+    <string name="headsup_switch_other">画面にポップアップ表示</string>
+    <string name="agenda_headsup_alarm_title">予定のリマインダーを時間どおりに</string>
+    <string name="agenda_headsup_alarm_body">Xianhuang にはまだ「アラームとリマインダー」の権限がないため、予定のリマインダーや配達のフォローアップが遅れたり届かなかったりすることがあります。</string>
+    <string name="agenda_headsup_hint_alarm">「オンにする」をタップし、「アラームとリマインダーの設定を許可」をオンにしてください。通知の「%1$s」とは別のスイッチです。</string>
+    <string name="agenda_headsup_brand_title">予定のリマインダーはポップアップしましたか？</string>
+    <string name="agenda_headsup_brand_body">Xianhuang が確認できる通知設定はすべてオンです。「%1$s」のスイッチは確認できません。</string>
+    <string name="agenda_headsup_look">確認する</string>
+    <string name="agenda_headsup_ok">OK</string>
+    <!-- 跳系统设置后，无障碍浮层在要点的那一行旁边写的字（只画，不点） -->
+    <string name="settings_spot_hint">ここをタップ</string>
+    <string name="settings_spot_scroll_down">下にスクロール</string>
+    <string name="settings_spot_scroll_up">上にスクロール</string>
+    <string name="settings_spot_find">このページで「%1$s」を探してください</string>
+    <string name="settings_spot_missing">このページに「%1$s」が見つかりません。先に一つ上の階層でオンにする必要があるかもしれません。Xianhuang に戻ってもう一度タップすると、そこへ案内します。</string>
+</resources>

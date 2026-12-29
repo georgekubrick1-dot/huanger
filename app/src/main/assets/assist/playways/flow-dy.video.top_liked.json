@@ -1,0 +1,24 @@
+{
+  "id": "flow-dy.video.top_liked",
+  "template": "抖音上搜{query}，点赞最多的那个视频推荐的是哪家店",
+  "packageName": "com.ss.android.ugc.aweme",
+  "steps": [
+    {
+      "action": "launch",
+      "target": null,
+      "text": null,
+      "page": [],
+      "vars": {},
+      "note": "fastest: phone_open_link snssdk1128://search?keyword={keyword} (package com.ss.android.ugc.aweme, fill {keyword} with this request's query); it lands on the results directly. if phone_open_link answers invalid_link, do not try links again: phone_launch_app, tap 「搜索」 at the top right, type the keyword, tap 「搜索」 — same results page. After the link: tap 「视频」 → 搜索结果·视频; tap 「筛选，按钮」 → 视频筛选; tap 「最多点赞」 → 视频筛选; tap 「查看结果」 → 搜索结果·视频; then read: sorted by 最多点赞. The FIRST card is the answer. If its title names a shop, answer now. Else open it ONCE, tap 展开 once, read caption / 📍 tag / 「相关搜索 · 店名」, then answer at once even if no shop is named (say the video names no shop and give its place words). Video page reads are slow: max 2 actions there.",
+      "name": null,
+      "resourceId": null,
+      "role": null,
+      "index": null,
+      "near": null,
+      "bounds": null,
+      "searchBox": false
+    }
+  ],
+  "followable": false,
+  "cardId": "dy.video.top_liked"
+}

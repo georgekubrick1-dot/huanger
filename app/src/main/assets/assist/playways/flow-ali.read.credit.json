@@ -1,0 +1,44 @@
+{
+  "id": "flow-ali.read.credit",
+  "template": "支付宝上我芝麻分现在多少",
+  "packageName": "com.eg.android.AlipayGphone",
+  "steps": [
+    {
+      "action": "launch",
+      "target": null,
+      "text": null,
+      "page": [],
+      "vars": {},
+      "note": null,
+      "name": null,
+      "resourceId": null,
+      "role": null,
+      "index": null,
+      "near": null,
+      "bounds": null,
+      "searchBox": false
+    },
+    {
+      "action": "tap",
+      "target": "芝麻信用",
+      "text": null,
+      "page": [],
+      "vars": {},
+      "note": "then read: 芝麻信用页顶部卡片「芝麻名片」左边的大号三位数 = 自己的芝麻分；下方信息流里的分数是别人的，不算；直接回答",
+      "name": "芝麻信用",
+      "resourceId": null,
+      "role": "RelativeLayout",
+      "index": null,
+      "near": null,
+      "bounds": [
+        787,
+        202,
+        980,
+        282
+      ],
+      "searchBox": false
+    }
+  ],
+  "followable": false,
+  "cardId": "ali.read.credit"
+}

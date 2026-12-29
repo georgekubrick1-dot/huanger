@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="chat_read_aloud_on">Read aloud: on</string>
+    <string name="chat_read_aloud_off">Read aloud: off</string>
+    <string name="chat_history">History</string>
+    <string name="history_title">History</string>
+    <string name="history_new_topic">New chat</string>
+    <string name="history_new_topic_hint">Starts fresh: this chat\'s history is left out; memory, skills and tools stay.</string>
+    <string name="history_empty">No topics yet</string>
+    <string name="history_topics_count">%1$d topics</string>
+    <string name="history_delete_topic">Delete this topic</string>
+    <string name="history_delete_topic_title">Delete this topic?</string>
+    <string name="history_delete_topic_body">The messages in “%1$s” will be deleted from this phone. The rest of the chat stays.</string>
+    <string name="history_select">Select</string>
+    <string name="history_select_all">Select all</string>
+    <string name="history_select_none">Deselect all</string>
+    <string name="history_selected">%1$d selected</string>
+    <string name="history_delete_selected">Delete (%1$d)</string>
+    <string name="history_select_running">Task running. Stop it first</string>
+    <string name="history_search_hint">Search chats</string>
+    <string name="history_search_results">Search results</string>
+    <string name="history_search_empty">No chats match “%1$s”</string>
+    <string name="history_search_empty_hint">Searches titles and the messages shown in chats</string>
+    <string name="history_searching">Searching…</string>
+    <string name="history_search_clear">Clear search</string>
+    <string name="history_search_truncated">Showing the first %1$d results</string>
+</resources>

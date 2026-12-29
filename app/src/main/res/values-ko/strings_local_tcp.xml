@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="phone_local_tcp_title">활성화된 로컬 ADB 포트 연결</string>
+    <string name="phone_local_tcp_body">다른 기기로 이 휴대폰의 ADB TCP를 활성화한 경우에만 사용하세요. 해당 포트를 입력하고 휴대폰의 디버깅 승인 창에서 이 앱의 키를 허용하세요. 이 휴대폰에만 연결하며 원격 주소는 입력할 수 없습니다. 기존 ADB는 암호화되지 않습니다. 신뢰할 수 있는 네트워크에서 사용하고 완료 후 끄세요. 재부팅 후 다시 활성화해야 할 수 있습니다.</string>
+    <string name="phone_local_tcp_note">선택한 로컬 TCP 포트에 다시 연결합니다. 재부팅 후 포트가 닫히면 외부에서 다시 활성화하세요. Android 10에서도 보조 화면에 앱을 표시할 수 있지만, 화면 간 접근성 창에는 Android 11이 필요하므로 이 빌드는 보조 화면을 안전하게 자동 조작할 수 없습니다. 채팅, 웹, 샌드박스는 계속 사용할 수 있습니다.</string>
+    <string name="phone_local_tcp_port">활성화된 로컬 TCP 포트</string>
+    <string name="phone_local_tcp_connect">로컬 포트 연결</string>
+    <string name="phone_local_tcp_rejected">포트가 활성화되어 있고 USB 디버깅이 켜져 있으며 이 앱의 디버깅 키가 허용되었는지 확인한 뒤 여기서 다시 시도하세요. 무선 페어링 코드는 필요하지 않습니다.</string>
+    <string name="phone_local_tcp_ready">로컬 도우미 연결됨</string>
+    <string name="phone_local_tcp_use_wireless">로컬 연결을 지우고 무선 페어링 사용</string>
+    <string name="phone_local_tcp_disconnect">로컬 연결 삭제</string>
+    <string name="phone_local_tcp_disconnect_body">도우미를 중지하고 이 앱이 저장한 포트와 디버깅 키를 삭제합니다. 시스템의 ADB TCP 포트는 닫히지 않습니다. 완료 후 디버깅을 별도로 끄세요.</string>
+</resources>

@@ -1,0 +1,1 @@
+Read truncated result.

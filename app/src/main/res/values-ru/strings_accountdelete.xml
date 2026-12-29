@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- 注销最终确认里的权益作废提醒(0.6.17,后端 ADR 0054);拼法见 AccountDeleteCopy -->
+    <string name="account_delete_final_title">Удалить аккаунт?</string>
+    <string name="account_delete_checking">Проверяем подписку и баллы…</string>
+    <string name="account_delete_generic">После удаления подписка, все баллы и подарок новичка будут аннулированы без возможности восстановления. Оплаченные заказы не возвращаются.</string>
+    <string name="account_delete_item_member">%1$s (осталось дней: %2$d)</string>
+    <string name="account_delete_member_fallback">подписка</string>
+    <string name="account_delete_item_points">все баллы (%1$s)</string>
+    <string name="account_delete_item_gift">подарок новичка</string>
+    <string name="account_delete_separator">", "</string>
+    <string name="account_delete_forfeit_one">После удаления будет аннулировано: %1$s. Восстановить нельзя.</string>
+    <string name="account_delete_forfeit_many">После удаления будет аннулировано всё: %1$s. Восстановить нельзя.</string>
+    <string name="account_delete_purchased">В том числе купленные баллы: %1$s.</string>
+    <string name="account_delete_no_refund">Оплаченные заказы не возвращаются.</string>
+    <string name="account_delete_nothing">Сейчас у вас нет подписки и баллов, поэтому ничего не будет аннулировано.</string>
+    <string name="account_delete_rejoin">При повторной регистрации на тот же номер подарок новичка не выдаётся.</string>
+    <string name="account_delete_final_tail">Через 7 дней аккаунт и данные в облаке будут удалены навсегда.</string>
+    <string name="account_delete_confirm_forfeit">Отказаться и удалить</string>
+    <string name="account_delete_confirm">Удалить аккаунт</string>
+</resources>

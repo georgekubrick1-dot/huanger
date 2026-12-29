@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- 「晃儿代打」输入法只给安卓 11、12 用;13 起无障碍服务自带输入法能力(values-v33 关掉) -->
+    <bool name="typing_ime_enabled">true</bool>
+</resources>

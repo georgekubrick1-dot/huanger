@@ -1,0 +1,24 @@
+{
+  "id": "flow-pdd.flow.top_sales",
+  "template": "想买{query}，拼多多上卖得最多的三个各多少钱",
+  "packageName": "com.xunmeng.pinduoduo",
+  "steps": [
+    {
+      "action": "launch",
+      "target": null,
+      "text": null,
+      "page": [],
+      "vars": {},
+      "note": "fastest: phone_open_link pinduoduo://com.xunmeng.pinduoduo/search_result.html?search_key={keyword} (package com.xunmeng.pinduoduo, fill {keyword} with this request's query); it lands on the results directly. After the link: tap 「销量」; then read: after tapping 销量 the list is already the app's sales ranking. Answer the first three goods in on-screen order (top to bottom, left column before right in the same row), skipping cards marked 广告. Give each one's title and price (¥ and the number are separate texts). Do NOT re-rank by the 热销/已拼/总售 numbers and do not scroll past the second screen; the app's order is the answer.",
+      "name": null,
+      "resourceId": null,
+      "role": null,
+      "index": null,
+      "near": null,
+      "bounds": null,
+      "searchBox": false
+    }
+  ],
+  "followable": false,
+  "cardId": "pdd.flow.top_sales"
+}

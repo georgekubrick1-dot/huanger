@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- 路书授权升到 lushu-v5(0.7.3.9:不设步数门槛,一步办成的也算路书、自动发到广场)后的重新同意弹窗;口语、只说要点,细节放到「了解更多」打开的隐私政策第六部分。上一轮是 0.7.3.7 的 lushu-v4(办成即上传) -->
+    <string name="rb_reconsent_title">Berbagi panduan rute berubah</string>
+    <string name="rb_reconsent_text">Mulai sekarang, panduan dari setiap tugas yang selesai otomatis masuk plaza panduan asalkan ada yang diketuk atau diketik di aplikasi, meski hanya sekali. Info pribadimu dihapus sebelum disimpan, tangkapan layar dan obrolan lainmu tidak ikut, dan setelah kami periksa, panduan yang dibagikan juga membantu Huanger makin pandai memakai berbagai aplikasi.\nTidak mau berbagi? Matikan kapan saja di Pengaturan › Umum › Berbagi panduan rute. Ketuk “Nanti saja” dan panduan yang lebih pendek tidak diterbitkan otomatis; kami akan bertanya setelah tugas selesai.</string>
+    <string name="rb_reconsent_more">Pelajari lebih lanjut</string>
+    <string name="rb_reconsent_agree">Setuju</string>
+    <string name="rb_reconsent_later">Nanti saja</string>
+</resources>

@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 0.6.17 生成安排时申请安排提醒的悬浮(横幅)通知 -->
+<resources>
+    <string name="channel_agenda">日程提醒</string>
+    <string name="notif_agenda_when">日程到点时</string>
+    <string name="agenda_headsup_title">让日程提醒弹出来</string>
+    <string name="agenda_headsup_body">日程到点时在屏幕顶部弹出提醒，不会错过。</string>
+    <string name="agenda_headsup_hint_permission">点「去开启」，再允许闲晃发送通知。</string>
+    <string name="agenda_headsup_hint_app">点「去开启」，打开闲晃的「允许通知」。</string>
+    <string name="agenda_headsup_hint_channel">点「去开启」，打开「%2$s」的「%1$s」。</string>
+    <string name="agenda_headsup_hint_brand">如果日程到点时没在屏幕顶部弹出，点「去看看」，在闲晃的通知设置里打开「%1$s」；已经开着就不用管。</string>
+    <string name="agenda_headsup_go">去开启</string>
+    <string name="agenda_headsup_later">以后再说</string>
+    <string name="headsup_switch_xiaomi">悬浮通知</string>
+    <string name="headsup_switch_huawei">横幅通知</string>
+    <string name="headsup_switch_oppo">横幅通知</string>
+    <string name="headsup_switch_vivo">悬浮通知</string>
+    <string name="headsup_switch_samsung">显示为弹出窗口</string>
+    <string name="headsup_switch_other">在屏幕上弹出</string>
+    <string name="agenda_headsup_alarm_title">让日程提醒准时到</string>
+    <string name="agenda_headsup_alarm_body">闲晃还没有「闹钟和提醒」权限，日程提醒、外卖跟进到点可能晚到，甚至不提醒。</string>
+    <string name="agenda_headsup_hint_alarm">点「去开启」，打开「允许设置闹钟和提醒」。它和通知里的「%1$s」不是同一个开关。</string>
+    <string name="agenda_headsup_brand_title">日程提醒弹出来了吗？</string>
+    <string name="agenda_headsup_brand_body">闲晃能查到的通知设置都已开好；「%1$s」这个开关闲晃查不到。</string>
+    <string name="agenda_headsup_look">去看看</string>
+    <string name="agenda_headsup_ok">知道了</string>
+    <!-- 跳系统设置后，无障碍浮层在要点的那一行旁边写的字（只画，不点） -->
+    <string name="settings_spot_hint">点这里</string>
+    <!-- 要点的那一行在这一页上、但不在屏幕里：在屏幕边上提示往哪边滑（只提示，不替用户滑） -->
+    <string name="settings_spot_scroll_down">往下滑</string>
+    <string name="settings_spot_scroll_up">往上滑</string>
+    <string name="settings_spot_find">在这一页找「%1$s」</string>
+    <string name="settings_spot_missing">这一页没找到「%1$s」，可能要先在上一级打开。返回闲晃再点一次，会带你过去。</string>
+</resources>

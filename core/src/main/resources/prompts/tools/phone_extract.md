@@ -1,0 +1,1 @@
+Read screen text, rows or fields as text. Secret field values are omitted. It reads content; to find a control to act on, use phone_query. This reads one screen; use phone_collect for content across screens.

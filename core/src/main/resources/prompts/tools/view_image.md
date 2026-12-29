@@ -1,0 +1,1 @@
+Read an image file under /workspace (png, jpg or webp) with the vision model and report what it shows. Use this when the task needs text or content from an image file, for example an attachment the user sent, because you cannot see images yourself.

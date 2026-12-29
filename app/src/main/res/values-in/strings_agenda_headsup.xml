@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 0.6.17 生成安排时申请安排提醒的悬浮(横幅)通知 -->
+<resources>
+    <string name="channel_agenda">Pengingat rencana</string>
+    <string name="notif_agenda_when">Saat tiba waktu sesuatu yang kamu rencanakan</string>
+    <string name="agenda_headsup_title">Biarkan pengingat rencana muncul di layar</string>
+    <string name="agenda_headsup_body">Saat tiba waktu sesuatu yang kamu rencanakan, pengingat muncul di bagian atas layar agar tidak terlewat.</string>
+    <string name="agenda_headsup_hint_permission">Ketuk “Aktifkan”, lalu izinkan Xianhuang mengirim notifikasi.</string>
+    <string name="agenda_headsup_hint_app">Ketuk “Aktifkan”, lalu aktifkan “Izinkan notifikasi” untuk Xianhuang.</string>
+    <string name="agenda_headsup_hint_channel">Ketuk “Aktifkan”, lalu aktifkan “%1$s” untuk “%2$s”.</string>
+    <string name="agenda_headsup_hint_brand">Jika pengingat tidak muncul di bagian atas layar, ketuk “Lihat” dan aktifkan “%1$s” di pengaturan notifikasi Xianhuang. Jika sudah aktif, tidak perlu apa-apa lagi.</string>
+    <string name="agenda_headsup_go">Aktifkan</string>
+    <string name="agenda_headsup_later">Nanti saja</string>
+    <string name="headsup_switch_xiaomi">Notifikasi mengambang</string>
+    <string name="headsup_switch_huawei">Banner</string>
+    <string name="headsup_switch_oppo">Notifikasi banner</string>
+    <string name="headsup_switch_vivo">Notifikasi mengambang</string>
+    <string name="headsup_switch_samsung">Notifikasi pop-up</string>
+    <string name="headsup_switch_other">Muncul di layar</string>
+    <string name="agenda_headsup_alarm_title">Terima pengingat rencana tepat waktu</string>
+    <string name="agenda_headsup_alarm_body">Xianhuang belum punya izin “Alarm &amp; pengingat”, jadi pengingat rencana dan tindak lanjut pesanan bisa terlambat atau tidak muncul.</string>
+    <string name="agenda_headsup_hint_alarm">Ketuk “Aktifkan”, lalu aktifkan “Izinkan menyetel alarm dan pengingat”. Ini sakelar yang berbeda dari “%1$s” di notifikasi.</string>
+    <string name="agenda_headsup_brand_title">Apakah pengingat muncul di layar?</string>
+    <string name="agenda_headsup_brand_body">Pengaturan notifikasi yang bisa diperiksa Xianhuang sudah aktif semua; sakelar “%1$s” tidak bisa diperiksanya.</string>
+    <string name="agenda_headsup_look">Lihat</string>
+    <string name="agenda_headsup_ok">Oke</string>
+    <!-- 跳系统设置后，无障碍浮层在要点的那一行旁边写的字（只画，不点） -->
+    <string name="settings_spot_hint">Ketuk di sini</string>
+    <string name="settings_spot_scroll_down">Gulir ke bawah</string>
+    <string name="settings_spot_scroll_up">Gulir ke atas</string>
+    <string name="settings_spot_find">Cari “%1$s” di halaman ini</string>
+    <string name="settings_spot_missing">“%1$s” tidak ditemukan di halaman ini; mungkin perlu diaktifkan dulu satu tingkat di atasnya. Kembali ke Xianhuang dan ketuk lagi untuk diantar ke sana.</string>
+</resources>

@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- 账号与会员页「送点活动」(0.6.15):按后端 /me 的 pointsPromos 动态生成,不写死数额 -->
+    <string name="pointspromo_weekly_title">每周首次使用送 %1$s 点</string>
+    <string name="pointspromo_weekly_sub">每周第一次使用时到账，周日 24 点作废，不结转到下周</string>
+    <string name="pointspromo_weekly_left">本周还剩 %1$s 点</string>
+    <string name="pointspromo_weekly_pending">本周第一次使用时到账</string>
+    <string name="pointspromo_weekly_expires">%1$s 24:00 作废</string>
+    <string name="pointspromo_daily_title">每天首次使用送 %1$s 点</string>
+    <string name="pointspromo_daily_sub">每天第一次使用时到账，当天 24 点作废</string>
+    <string name="pointspromo_daily_left">今天还剩 %1$s 点</string>
+    <string name="pointspromo_signup_title">新用户注册送 %1$s 点</string>
+    <string name="pointspromo_signup_until">活动截至 %1$s</string>
+    <string name="pointspromo_signup_left">你的注册点数还剩 %1$s 点，%2$s到期</string>
+    <plurals name="pointspromo_signup_sub">
+        <item quantity="other">活动期间注册的新账号首次登录时到账，%1$d 天内有效</item>
+    </plurals>
+</resources>

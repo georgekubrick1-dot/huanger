@@ -1,0 +1,2 @@
+Manage background scheduled tasks (triggerId): repeating reminders, timed runs, condition watches (每天8点查天气发我 is one task).
+op=list first. One-time 提醒我 → plan_add; <1h/wake-up → phone_set_alarm. Fixed reminder: set reminder + short goal (no model). Use at or repeatAt/repeatTimes + repeatZone/weekdays (>=15m). Conditions are read-only (notifyWhen, cooldownMinutes, whenIdle). op=edit sends changed fields (repeatTimes replaces). Claim after ok; too_many_schedules → ask which to pause/delete; op=delete prompts card.

@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 录制路书(docs/dev/route-recording.md) -->
+<resources>
+    <string name="rb_recorded_share">分享</string>
+    <string name="rb_done_recorded">已分享錄製的路書</string>
+    <string name="rec_notice_busy">有任務正在跑，等它做完再錄</string>
+    <string name="rec_confirm_card">這是把你親手示範的步驟錄成路書。\n確認要錄的內容：\nApp：%1$s\n要做成：%2$s\n算完成：%3$s\n要停下確認：%4$s\n開始後會在閒晃的副屏上打開這個 App，你在副屏上自己操作；輸入的字和密碼、驗證碼不保存。錄製結束後點左上角「錄完了」。錄製是你親手示範，晃兒不會接手操作。</string>
+    <string name="rec_confirm_card_foreground">這是把你親手示範的步驟錄成路書。\n確認要錄的內容：\nApp：%1$s\n要做成：%2$s\n算完成：%3$s\n要停下確認：%4$s\n開始後會在手機螢幕上打開這個 App，你直接在手機上自己操作；輸入的字和密碼、驗證碼不保存。錄製結束後點左上角「錄完了」。錄製是你親手示範，晃兒不會接手操作。</string>
+    <string name="rec_offer_title">錄好了，分享成路書？</string>
+    <string name="rec_save_skill">把確認點存成我的技能</string>
+    <string name="rec_save_skill_note">起草一份技能放進「待確認」，你收下才會用</string>
+    <string name="rec_save_skill_done">已放進技能頁的「待確認」，你收下才會用</string>
+</resources>

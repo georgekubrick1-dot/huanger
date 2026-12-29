@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="location_ask_title">Use your location?</string>
+    <string name="location_ask_places">Xianhuang uses your location to pick your city and to show how far shops and photo spots are, nearest first. You can browse without it and choose a city yourself.</string>
+    <string name="location_ask_task">The task you gave Xianhuang needs to know where you are (nearby places, routes, weather). You can skip this and just tell Xianhuang where you are.</string>
+    <string name="location_ask_general">This step uses your current location. You can keep using Xianhuang without it.</string>
+    <string name="location_ask_continue">Continue</string>
+    <string name="location_ask_decline">No thanks</string>
+</resources>

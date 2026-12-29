@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="conversation_export">Exportar</string>
+    <string name="conversation_export_title">Exportar chat</string>
+    <string name="conversation_export_pdf">PDF</string>
+    <string name="conversation_export_pdf_note">Organiza los mensajes en páginas y abre la pantalla de impresión del sistema; elige «Guardar como PDF». Solo lo que dijisteis tú y Huanger, sin registros de acciones ni capturas. No se sube nada.</string>
+    <string name="conversation_export_zip">Registro completo (ZIP)</string>
+    <string name="conversation_export_go">Exportar</string>
+    <string name="conversation_export_you">Tú</string>
+    <string name="conversation_export_agent">Huanger</string>
+    <string name="conversation_export_at">Exportado el %1$s</string>
+    <string name="conversation_export_empty">Este chat aún no tiene mensajes para exportar</string>
+</resources>

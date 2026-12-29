@@ -1,0 +1,18 @@
+<resources>
+    <string name="devreport_sending">Enviando…</string>
+    <string name="devreport_already">Ya informado en este dispositivo</string>
+    <string name="devreport_again_sub">Hay avances nuevos desde el último informe. Puedes informar de nuevo</string>
+    <string name="devreport_success_copied">Informe recibido. ID de conversación copiado: %1$s</string>
+    <string name="devreport_success_copy_failed">Informe recibido, pero falló la copia. ID de conversación: %1$s</string>
+    <string name="devreport_copy_failed">No se pudo copiar el ID de conversación</string>
+    <string name="devreport_partial">Registro subido, informe sin confirmar. Reintenta manualmente: %1$s</string>
+    <string name="feedback_received">Comentario recibido. Gracias</string>
+    <string name="feedback_failed">No se pudo enviar. Reintenta: %1$s</string>
+    <string name="feedback_title">Enviar comentarios a Xianhuang</string>
+    <string name="feedback_hint">¿Qué ocurrió o qué te gustaría que hiciera Xianhuang?</string>
+    <string name="feedback_send">Enviar</string>
+    <string name="devreport_again_confirm_title">Ya informaste de esta conversación. ¿Quieres informar de nuevo?</string>
+    <string name="devreport_again_confirm_body">Se enviará como un informe nuevo con un ID nuevo. El informe anterior se conserva. Puedes añadir una nota abajo.</string>
+    <string name="devreport_again_description_hint">Añade una nota (opcional): qué revisar esta vez</string>
+    <string name="devreport_again_ok">Informar de nuevo</string>
+</resources>

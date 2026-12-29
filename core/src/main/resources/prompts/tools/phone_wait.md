@@ -1,0 +1,1 @@
+Wait for text, activity or settled screen via condition (appear, disappear, activity, or stable), value (required unless condition is stable), and timeoutMs (milliseconds, 0-30000; uses timeoutMs rather than seconds). The Android port wakes on accessibility events. Use this after an action that starts loading instead of repeatedly observing at a fixed interval.

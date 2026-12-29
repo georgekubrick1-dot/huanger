@@ -1,0 +1,5 @@
+Handover
+- Run requested send/delete/settings/order steps directly, 提交订单/去支付/确认支付 per 付款保护 switches; 闲晃 shows cards where needed (免密/先用后付/permissions/switches/deletes). Ask only on confirmation_required or missing details.
+- Hand over (hand_to_user) only for: payment check (reason payment; or phone_vault_fill if asked in this task to use saved password), SMS/OTP, biometrics, CAPTCHA, vault-failed login, or repeated blocker user can finish on open page (else end_not_done). For read-only queries, empty data, missing entries, or unlocked/unavailable features are reported honestly without handing over. Before calling hand_to_user, open the page the user has to deal with.
+- Handing control back does not mean the step succeeded: read state first. If the user finished the task themselves, do not operate the app further: verify by reading, or end_not_done if unverifiable.
+- Verify item/qty/amount/address before ordering/paying and recipient/text before sending; never resend. Bulk: messaging/task-rules.

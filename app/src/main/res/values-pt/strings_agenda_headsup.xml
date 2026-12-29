@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 0.6.17 生成安排时申请安排提醒的悬浮(横幅)通知 -->
+<resources>
+    <string name="channel_agenda">Lembretes de planos</string>
+    <string name="notif_agenda_when">Quando chega a hora de algo que você planejou</string>
+    <string name="agenda_headsup_title">Deixe os lembretes de planos aparecerem na tela</string>
+    <string name="agenda_headsup_body">Quando chega a hora de algo que você planejou, o lembrete aparece no topo da tela para você não perder.</string>
+    <string name="agenda_headsup_hint_permission">Toque em “Ativar” e permita que o Xianhuang envie notificações.</string>
+    <string name="agenda_headsup_hint_app">Toque em “Ativar” e ative “Permitir notificações” para o Xianhuang.</string>
+    <string name="agenda_headsup_hint_channel">Toque em “Ativar” e ative “%1$s” em “%2$s”.</string>
+    <string name="agenda_headsup_hint_brand">Se um lembrete não apareceu no topo da tela, toque em “Dar uma olhada” e ative “%1$s” nas configurações de notificação do Xianhuang. Se já estiver ativada, está tudo certo.</string>
+    <string name="agenda_headsup_go">Ativar</string>
+    <string name="agenda_headsup_later">Agora não</string>
+    <string name="headsup_switch_xiaomi">Notificações flutuantes</string>
+    <string name="headsup_switch_huawei">Banners</string>
+    <string name="headsup_switch_oppo">Notificações em banner</string>
+    <string name="headsup_switch_vivo">Notificações flutuantes</string>
+    <string name="headsup_switch_samsung">Notificações pop-up</string>
+    <string name="headsup_switch_other">Aparecer na tela</string>
+    <string name="agenda_headsup_alarm_title">Receba os lembretes de planos na hora</string>
+    <string name="agenda_headsup_alarm_body">O Xianhuang ainda não tem a permissão “Alarmes e lembretes”, então os lembretes de planos e o acompanhamento de pedidos podem atrasar ou não chegar.</string>
+    <string name="agenda_headsup_hint_alarm">Toque em “Ativar” e ative “Permitir a definição de alarmes e lembretes”. É uma chave diferente de “%1$s” nas notificações.</string>
+    <string name="agenda_headsup_brand_title">O lembrete apareceu na tela?</string>
+    <string name="agenda_headsup_brand_body">As configurações de notificação que o Xianhuang consegue verificar estão ativadas; a chave “%1$s” ele não consegue verificar.</string>
+    <string name="agenda_headsup_look">Dar uma olhada</string>
+    <string name="agenda_headsup_ok">Entendi</string>
+    <!-- 跳系统设置后，无障碍浮层在要点的那一行旁边写的字（只画，不点） -->
+    <string name="settings_spot_hint">Toque aqui</string>
+    <string name="settings_spot_scroll_down">Deslize para baixo</string>
+    <string name="settings_spot_scroll_up">Deslize para cima</string>
+    <string name="settings_spot_find">Procure “%1$s” nesta página</string>
+    <string name="settings_spot_missing">“%1$s” não foi encontrado nesta página; talvez seja preciso ativá-lo antes um nível acima. Volte ao Xianhuang e toque de novo para ir até lá.</string>
+</resources>

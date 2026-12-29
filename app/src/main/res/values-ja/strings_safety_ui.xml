@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- 0.7.1 安全设置呈现:应用访问三档、解除限制、确认卡超时按取消 -->
+    <string name="askfirst_title_app_step">このタスクで%1$sを操作してもよいですか？</string>
+    <string name="askfirst_detail_app_step">「安全センター › アプリの権限 › アプリのアクセス」で%1$sを「タスクごとに確認」に設定しています。同意すると、このタスクが終わるまでHuangerはこのアプリでのタップや入力を再確認しません。支払いなど、もともと事前に確認していた操作は従来どおり個別に確認します。次のタスクではもう一度確認します。</string>
+    <string name="askfirst_app_agree">同意する（このタスクのみ）</string>
+    <string name="askfirst_app_decline">同意しない（このタスクでは操作しない）</string>
+    <string name="askfirst_app_note">このタスクにのみ有効です。このルールは 安全センター › アプリの権限 › アプリのアクセス で変更できます。</string>
+    <string name="appaccess_tier_off">アクセス禁止</string>
+    <string name="appaccess_tier_step">タスクごとに確認</string>
+    <string name="appaccess_tier_normal">アクセス許可</string>
+    <string name="appaccess_tier_suggested">おすすめ：%1$s</string>
+    <string name="appaccess_tier_title">%1$sのルール</string>
+    <string name="appaccess_apply_advice">おすすめを適用</string>
+    <string name="appaccess_apply_advice_body">決済・銀行・証券アプリは「アクセス禁止」、チャットアプリは「タスクごとに確認」にします。すでに厳しく設定したアプリはそのままです。「適用」を押すまで何も変わりません。</string>
+    <string name="appaccess_apply">適用</string>
+    <string name="appaccess_loosen_title">このルールを緩めますか？</string>
+    <string name="appaccess_loosen_body">%1$s：%2$s → %3$s。緩めるとこのアプリでの確認が減り、送信や提出した内容は取り消せません。</string>
+    <string name="appaccess_loosen_confirm">それでも緩める</string>
+    <string name="unlock_risk_title">オンにする前に：%1$s</string>
+    <string name="unlock_risk_body">Huangerはこの種の操作を自分で進め、途中で確認しなくなります。\n• ページやチャット、ファイルにAIをだます指示が含まれていることがあります。\n• ここでの誤操作はアカウント、お金、データ、端末そのものに及ぶことがあります。\n• 必要な作業が終わったらオフにしてください。\n• 支払いの認証は常にご本人が行います。</string>
+    <string name="unlock_hold">長押しでオン</string>
+    <string name="unlock_hold_hint">約1.5秒押し続けてください</string>
+    <string name="card_expiry_title">未回答のカードはキャンセル扱い</string>
+    <string name="card_expiry_sub_off">オフ：選ぶまで待ちます（最大10分）</string>
+    <string name="card_expiry_sub_on">%1$d秒選ばないとその手順をキャンセル</string>
+</resources>

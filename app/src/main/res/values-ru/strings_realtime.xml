@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="realtime_channel">Подключение для сообщений</string>
+    <string name="realtime_channel_desc">Сохраняет соединение, чтобы новые сообщения приходили, когда приложение в фоне</string>
+    <string name="realtime_notif_title">Получение сообщений</string>
+    <string name="realtime_notif_body">Подключено для получения новых личных сообщений</string>
+    <string name="im_channel">Личные сообщения</string>
+    <string name="im_channel_desc">Новые личные сообщения от других людей</string>
+    <string name="im_send_failed">Не удалось отправить. Нажмите, чтобы повторить</string>
+    <string name="im_peer_unavailable">Пользователь недоступен. Сейчас нельзя отправить сообщение</string>
+    <string name="im_conversation_closed">Этот разговор закрыт</string>
+</resources>

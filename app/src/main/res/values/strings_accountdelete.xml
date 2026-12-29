@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- 注销最终确认里的权益作废提醒(0.6.17,后端 ADR 0054);拼法见 AccountDeleteCopy -->
+    <string name="account_delete_final_title">Delete account?</string>
+    <string name="account_delete_checking">Checking your membership and points…</string>
+    <string name="account_delete_generic">After deletion, your membership, all your points and your new-user gift will be voided and cannot be restored. Paid orders will not be refunded.</string>
+    <string name="account_delete_item_member">your %1$s (%2$d days left)</string>
+    <string name="account_delete_member_fallback">membership</string>
+    <string name="account_delete_item_points">all %1$s points</string>
+    <string name="account_delete_item_gift">your new-user gift</string>
+    <string name="account_delete_separator">", "</string>
+    <string name="account_delete_forfeit_one">After deletion, %1$s will be voided and cannot be restored.</string>
+    <string name="account_delete_forfeit_many">After deletion, %1$s will all be voided and cannot be restored.</string>
+    <string name="account_delete_purchased">This includes %1$s purchased points.</string>
+    <string name="account_delete_no_refund">Paid orders will not be refunded.</string>
+    <string name="account_delete_nothing">You have no membership or points right now, so nothing will be voided.</string>
+    <string name="account_delete_rejoin">Signing up again with the same phone number will not get the new-user gift again.</string>
+    <string name="account_delete_final_tail">Your account and cloud data will be permanently deleted after 7 days.</string>
+    <string name="account_delete_confirm_forfeit">Give up benefits and delete</string>
+    <string name="account_delete_confirm">Delete account</string>
+</resources>
